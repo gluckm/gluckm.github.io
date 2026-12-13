@@ -11,7 +11,7 @@ can be solved for $x$ whenever $a$ and $b$ are members of the field and $a$ is n
 \begin{equation*}
 	2x - 1 = 0
 \end{equation*}	
-has no solution $x\in \mathbb Z$. In particular $\mathbb Z$ is not a field. There is a standard construction of the field $\mathbb Q$ of rational numbers from $\mathbb Z$ that is a special case of the so-called ``field of fractions of an integral domain''. We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.
+has no solution $x\in \mathbb Z$. In particular $\mathbb Z$ is not a field. There is a standard construction of the field $\mathbb Q$ of rational numbers from $\mathbb Z$ that is a special case of the so-called "field of fractions of an integral domain". We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.
 
 # The Field Axioms and First Consequences
 
@@ -39,7 +39,7 @@ A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ a
 
 :::
 
-::: {#rem-continuity}
+::: {#rem-no subtraction}
 ## There is no subtraction
 In a field, there is no subtraction, there is only addition of the additive inverse. Similarly, there is no division, there is only multiplication by the multiplicative inverse. 
 :::

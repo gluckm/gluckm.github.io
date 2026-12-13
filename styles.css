@@ -1,7 +1,8 @@
 /* css styles */
 /* Add a right-aligned QED box at the end of proofs */
+/* Keep the QED box contained inside the proof block without overlapping */
 .proof {
-  position: relative;
+  display: flow-root;
   margin-bottom: 1.2em;
 }
 
@@ -10,7 +11,9 @@
   float: right;
   font-size: 1.1em;
   line-height: 1;
+  margin-top: 0.25em;
 }
+
 
 /* Shared base box layout for all math environments */
 .theorem {
