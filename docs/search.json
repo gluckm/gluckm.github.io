@@ -47,6 +47,34 @@
     "text": "About this site"
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Mathematical modeling, analysis, and applied mathematics."
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Research",
+    "section": "",
+    "text": "Mathematical modeling, analysis, and applied mathematics."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nPaper Title (Year). Journal Name, Volume(Issue), Pages. PDF | arXiv"
+  },
+  {
+    "objectID": "research.html#preprints-working-papers",
+    "href": "research.html#preprints-working-papers",
+    "title": "Research",
+    "section": "Preprints & Working Papers",
+    "text": "Preprints & Working Papers\n\nWorking Paper Title (Year). Submitted / In preparation."
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",

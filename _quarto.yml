@@ -3,11 +3,13 @@ project:
   output-dir: docs
 
 website:
-  title: "My Website"
+  title: "Mathew Gluck"
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - href: research.qmd
+        text: Research
       - text: Teaching
         menu:
           - href: teaching.qmd

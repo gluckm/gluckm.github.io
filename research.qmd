@@ -1,0 +1,12 @@
+---
+title: "Research"
+---
+
+## Research Interests
+* Mathematical modeling, analysis, and applied mathematics.
+
+## Publications
+1. **Paper Title** (Year). *Journal Name*, Volume(Issue), Pages. [PDF](link) | [arXiv](link)
+
+## Preprints & Working Papers
+1. **Working Paper Title** (Year). *Submitted / In preparation*.
