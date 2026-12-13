@@ -1,21 +1,26 @@
 {
   "index.qmd": {
-    "index.html": "6b8de61f"
+    "index.html": "6b8de61f",
+    "index.tex": "deac779e"
   },
   "about.qmd": {
-    "about.html": "da55506d"
+    "about.html": "da55506d",
+    "about.tex": "1fce8326"
   },
   "teaching.qmd": {
-    "teaching.html": "5b5647a6"
+    "teaching.html": "5b5647a6",
+    "teaching.tex": "38004250"
   },
   "courses/math352.qmd": {
-    "math352.html": "8f0c6306"
+    "math352.html": "8f0c6306",
+    "math352.tex": "05311235"
   },
   "courses/math352-notes/lecture01.qmd": {
     "lecture01.html": "e1df0495",
     "lecture01.tex": "0e43664c"
   },
   "research.qmd": {
-    "research.html": "958a8abc"
+    "research.html": "958a8abc",
+    "research.tex": "c55a7e52"
   }
 }

@@ -171,6 +171,176 @@ $$ {#eq-p2_2q2}
 and hence that $p^2$ is divisible by $2$. Since $2$ is prime and $p^2$ is divisible by $2$ we deduce that $p$ is divisible by $2$. Therefore, there is $k\in \mathbb Z$ for which $p = 2k$. Using this equality in @eq-p2_2q2 yields $2k^2 = q^2$. Thus $q^2$ is divisible by $2$. Again, since $2$ is prime we deduce that $q$ is divisible by $2$. Thus we have shown that both of $p$ and $q$ are divisible by $2$ and this contradicts the assumption that $\gcd(p, q) = 1$. 
 :::
 
+# Ordered Fields
+
+Many (but not all) fields of interest have, in addition to their algebraic structure, an *order structure*. 
+
+::: {#def-ordered_field}
+An *ordered field* is a field $F$ together with a relation $\leq$ for which each of the following hold:
+
+1. (Every two field elements can be compared) For every pair $a, b$ at least one of the relations $a\leq b$ or $b\leq a$ holds. In particular, for every $a\in F$ there holds $a\leq a$. 
+2. If $a\leq b$ and $b\leq a$ then $a = b$. 
+3. (Transitivity) If $a\leq b$ and $b\leq c$ then $a\leq c$. 
+4. (Translation preserves order relations) If $a\leq b$ then $a + c \leq b + c$.  
+5. (Scaling by nonnegative numbers preserves order relations) If $a\leq b$ and $0\leq c$ then $ac \leq bc$. 
+\end{enumerate}
+:::
+
+::: {#rem-inequalities}
+
+1. We call each of $a\leq b$ and $a<b$ \emph{inequalities}. In particular, we use the adjective inequality for $a\leq b$ despite the fact that $a\leq b$ does not prohibit the possibility that $a = b$. 
+2. We interpret $a\geq b$ to mean $b\leq a$. 
+3. We interpret $a<b$ to mean $a\leq b$ and $a\neq b$. The inequality $a>b$ is understood similarly.  
+\end{itemize}
+:::
+
+::: {#thm-order_axiom_consequences}
+If $F$ is an ordered field (with order relation $\leq$) and $a, b, c\in F$ then the following hold:
+1. If $a, b\in F$ then the order relation satisfied by $a$ and $b$ is the opposite of that satisfied by the additive inverses of $a$ and $b$ in the sense that if $a\leq b$ then $-b\leq -a$.
+2. Multiplication of an inequality by a nonpositive element reverses the inequality in the sense that if $a\leq b$ and $c\leq0$ then $bc \leq ac$.
+3. The product of any two nonnegative elements is nonnegative in the sense that if $0\leq a$ and $0\leq b$ then $0\leq ab$. 
+4. The product of any element with itself is nonnegative in the sense that $0\leq a^2$ for every $a\in F$. 
+5. The multiplicative identity is positive in the sense that $0< 1$. 
+6. The multiplicative inverse of any positive element is positive. That is, if $0< a$ then $0< a^{-1}$. 
+7. If $0< a< b$ then $0< b^{-1}< a^{-1}$. 
+:::
+
+::: {.proof}
+1. From commutativity, from the fact that order is preserved by translation (with $c = -b - a$) and from the assumed inequality $a\leq b$ we have
+\begin{equation*}
+    -b - a + a
+    = a - b - a
+    \leq b -b - a
+    = -b -a + b. 
+\end{equation*}
+Therefore, 
+\begin{equation*}
+\begin{split}
+    -b
+    & = -b + 0\\
+    & = -b - a + a\\
+    & \leq - b - a + b\\
+    & = -b + b - a\\
+    & = 0 - a\\
+    & = -a. 
+\end{split}
+\end{equation*}
+2. If $c\leq 0$ then item \ref{item:negation_flips_inequality} guarantees that $-c\geq 0$. Therefore, from \ref{item:nonneg_scaling_preserves_order} we have
+\begin{equation*}
+    -ac = a(-c) \leq b(-c) = - bc. 
+\end{equation*}
+Now applying item \ref{item:negation_flips_inequality} once more yields $ac\geq bc$. 
+3. Since $b\geq 0$, upon multiplying the inequality $0\leq a$ by $b$ and using item \ref{item:nonneg_scaling_preserves_order} gives
+\begin{equation*}
+    0 = 0\cdot b\leq ab. 
+\end{equation*}
+4. From \ref{item:all_comparable} we have either $a\geq 0$ or $a\leq 0$. we consider these cases separately. If $a\geq0$ then the inequality $a^2\geq 0$ follows immediately from item \ref{item:product_of_nonnegs_nonneg}. If $a\leq 0$ then item \ref{item:negation_flips_inequality} guarantees $-a\geq 0$, so item \ref{item:product_of_nonnegs_nonneg} gives
+\begin{equation*}
+    0
+    \leq (-a)(-a)
+    = -(a(-a))
+    = -(-a^2)
+    = a^2. 
+\end{equation*}
+5. From item \ref{item:square_nonnegative}, and since $1\cdot 1 = 1$ we have $0\leq 1^2 = 1$. Equality cannot hold since we assume $1\neq 0$ in a field. 
+6. Proceeding by way of contradiction, suppose $a>0$ and $a^{-1}\leq 0$. Item \ref{item:negation_flips_inequality} implies that $-a^{-1}\geq 0$. Therefore, since $a\geq 0$, by \ref{item:nonneg_scaling_preserves_order} we have
+\begin{equation*}
+    0
+    = 0(-a)^{-1}
+    \leq a(-a^{-1})
+    = -aa^{-1}
+    = 1. 
+\end{equation*}
+This, together with item \ref{item:negation_flips_inequality}, implies that $1\leq 0$, which contradicts item \ref{item:one_positive}. 
+7. We already know from item \ref{item:positve_has_positive_inverse} that $0< b^{-1}$ and $0< a^{-1}$. It remains to show that $b^{-1}< a^{-1}$. Since $a\leq b$ and since $b^{-1}a^{-1}\geq 0$, order axiom \ref{item:nonneg_scaling_preserves_order} guarantees that $ab^{-1}a^{-1}\leq bb^{-1}a^{-1}$. Therefore, 
+\begin{equation*}
+    b^{-1}
+    = b^{-1}a^{-1}a
+    = ab^{-1}a^{-1}
+    \leq bb^{-1}a^{-1}
+    = a^{-1}. 
+\end{equation*}
+Moreover, equality cannot hold in this inequality. Indeed, if equality holds the we have $b^{-1}= a^{-1}$ and thus
+\begin{equation*}
+    a 
+    = abb^{-1}
+    = b^{-1}ab
+    = a^{-1}ab
+    = b, 
+\end{equation*}
+which contradicts the assumption $a< b$. 
+:::
+
+In an ordered field we can use the order structure to define the absolute value function. I find it useful to think of the absolute value of a number as the distance from said number to the additive identity. 
+
+::: {#def-absolute_value}
+If $F$ is an ordered field and $a\in F$ then the absolute value of $a$ is denoted $|a|$ and is defined by 
+\begin{equation*}
+	|a| = \begin{cases}
+	a & \text{ if }a\geq 0\\
+	-a & \text{ if }a\leq 0. 
+	\end{cases}
+\end{equation*}
+:::
+
+::: {#def-distacne_between}
+If $a$ and $b$ are elements of an ordered field $F$, the \emph{distance between $a$ and $b$} is 
+\begin{equation*}
+	\dist(a,b) = |a - b|. 
+\end{equation*}
+:::
+
+::: {#thm-abs_stuff}
+Let $F$ be an ordered field and let $a, b\in F$. The following hold: 
+1. $|a|\geq 0$. 
+2. $|ab| = |a||b|$. 
+3. \label{item:triangle_inequality} $|a + b|\leq |a| + |b|$. 
+\end{enumerate}
+:::
+
+::: {.proof}
+1. If $a\geq 0$ then $|a| = a\geq 0$. If $a\leq 0$ then $-a\geq 0$ so $|a| = -a\geq 0$. 
+2. If $a\geq 0$ and $b\geq 0$ then $ab\geq 0$ and thus
+\begin{equation*}
+    |ab|
+    = ab
+    = |a||b|, 
+\end{equation*}
+where the final equality follows since both $a\geq 0$ and $b\geq 0$. If $a\leq 0$ and $b\geq 0$ then $-ab = (-a)b\geq 0$ so 
+\begin{equation*}
+    |ab|
+    = -ab
+    = (-a)b
+    = |a||b|
+\end{equation*}
+where the final equality follows since $-a\geq 0$ and $b\geq 0$. The verification that $|ab|= |a||b|$ in the case $a\geq0$ and $b\leq0$ and in the case $a\leq 0$ and $b\leq 0$ is similar. The details are left to the reader. 
+3.  Exercise. 
+\end{enumerate}
+:::
+
+::: {#cor-metric_triangle_inequality}
+## Triangle Inequality
+For every three (not necessarily distinct) elements $a, b$ and $c$ of an ordered field $F$, 
+$$
+	\dist(a,c)
+	\leq \dist(a,b)+ \dist(b, c). 
+$$ {#eq-metric_triangle_inequality}
+:::
+
+::: {.proof}
+This follows immediately from Definition @def-distacne_between and Theorem @thm-abs_stuff. 
+:::
+
+%
+::: {#rem-both_triangle_inequality}
+Both of item \ref{item:triangle_inequality} of Theorem \ref{theorem:abs_stuff} and  equation \eqref{eq:metric_triangle_inequality} are referred to as "the triangle inequality". 
+:::
+
+::: {#prp-Q_archimedean}
+The rational numbers are Archimedean in the sense that for every pair of positive rational numbers $p$ and $q$, there is a positive integer $n$ for which $np>q$. 
+:::
+
+To prove this proposition, we would have to understand the construction of $\mathbb Q$ from $\mathbb Z$, a topic that would take us too far astray from the main theme of the course. Thus, we will assume the validity of Proposition \ref{prop:Q_archimedean}. 
 
 # Practice Problems
 1. Evaluate $\lim_{x \to 2} (3x + 1)$.
