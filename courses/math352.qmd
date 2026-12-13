@@ -1,0 +1,19 @@
+---
+title: "MATH 352: Theory of Calculus"
+---
+
+## Course Information
+* **Term:** Spring 2027
+* **Schedule:** MWF 10:00 AM – 10:50 AM
+* **Location:** Room 101
+* **Office Hours:** Tuesdays & Thursdays, 2:00 PM – 3:30 PM
+
+## Syllabus & Resources
+* [Course Syllabus](syllabus.pdf) *(optional link once you add a PDF)*
+
+## Schedule & Lecture Notes
+
+| Week | Topic | Materials |
+| :--- | :--- | :--- |
+| 1 | Introduction & Review | Lecture 1 Notes |
+| 2 | Core Concepts | Lecture 2 Notes |

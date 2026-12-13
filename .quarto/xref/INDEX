@@ -1,0 +1,17 @@
+{
+  "index.qmd": {
+    "index.html": "6b8de61f"
+  },
+  "about.qmd": {
+    "about.html": "da55506d"
+  },
+  "teaching.qmd": {
+    "teaching.html": "5b5647a6"
+  },
+  "courses/math352.qmd": {
+    "math352.html": "8f0c6306"
+  },
+  "courses/math352-notes/lecture01.qmd": {
+    "lecture01.html": "e1df0495"
+  }
+}

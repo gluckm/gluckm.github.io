@@ -1,0 +1,14 @@
+---
+title: "Lecture 1: Introduction & Limits"
+---
+
+## Overview
+Today we review functions and introduce the concept of a limit.
+
+## Key Definitions
+A function $f(x)$ approaches a limit $L$ as $x$ approaches $c$, written as:
+
+$$\lim_{x \to c} f(x) = L$$
+
+## Practice Problems
+1. Evaluate $\lim_{x \to 2} (3x + 1)$.

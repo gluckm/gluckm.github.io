@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "courses/math352.html",
+    "href": "courses/math352.html",
+    "title": "MATH 352: Theory of Calculus",
+    "section": "",
+    "text": "Term: Spring 2027\nSchedule: MWF 10:00 AM – 10:50 AM\nLocation: Room 101\nOffice Hours: Tuesdays & Thursdays, 2:00 PM – 3:30 PM",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#course-information",
+    "href": "courses/math352.html#course-information",
+    "title": "MATH 352: Theory of Calculus",
+    "section": "",
+    "text": "Term: Spring 2027\nSchedule: MWF 10:00 AM – 10:50 AM\nLocation: Room 101\nOffice Hours: Tuesdays & Thursdays, 2:00 PM – 3:30 PM",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#syllabus-resources",
+    "href": "courses/math352.html#syllabus-resources",
+    "title": "MATH 352: Theory of Calculus",
+    "section": "Syllabus & Resources",
+    "text": "Syllabus & Resources\n\nCourse Syllabus (optional link once you add a PDF)",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#schedule-lecture-notes",
+    "href": "courses/math352.html#schedule-lecture-notes",
+    "title": "MATH 352: Theory of Calculus",
+    "section": "Schedule & Lecture Notes",
+    "text": "Schedule & Lecture Notes\n\n\n\nWeek\nTopic\nMaterials\n\n\n\n\n1\nIntroduction & Review\nLecture 1 Notes\n\n\n2\nCore Concepts\nLecture 2 Notes",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Course Name 1 – Syllabus, schedule, and lecture notes.\nCourse Name 2 – Syllabus, schedule, and lecture notes."
+  },
+  {
+    "objectID": "teaching.html#current-courses",
+    "href": "teaching.html#current-courses",
+    "title": "Teaching",
+    "section": "",
+    "text": "Course Name 1 – Syllabus, schedule, and lecture notes.\nCourse Name 2 – Syllabus, schedule, and lecture notes."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "my_site_2026_12_12",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "courses/math352-notes/lecture01.html",
+    "href": "courses/math352-notes/lecture01.html",
+    "title": "Lecture 1: Introduction & Limits",
+    "section": "",
+    "text": "Today we review functions and introduce the concept of a limit.",
+    "crumbs": [
+      "Lecture Notes",
+      "Lecture 1: Limits"
+    ]
+  },
+  {
+    "objectID": "courses/math352-notes/lecture01.html#overview",
+    "href": "courses/math352-notes/lecture01.html#overview",
+    "title": "Lecture 1: Introduction & Limits",
+    "section": "",
+    "text": "Today we review functions and introduce the concept of a limit.",
+    "crumbs": [
+      "Lecture Notes",
+      "Lecture 1: Limits"
+    ]
+  },
+  {
+    "objectID": "courses/math352-notes/lecture01.html#key-definitions",
+    "href": "courses/math352-notes/lecture01.html#key-definitions",
+    "title": "Lecture 1: Introduction & Limits",
+    "section": "Key Definitions",
+    "text": "Key Definitions\nA function \\(f(x)\\) approaches a limit \\(L\\) as \\(x\\) approaches \\(c\\), written as:\n\\[\\lim_{x \\to c} f(x) = L\\]",
+    "crumbs": [
+      "Lecture Notes",
+      "Lecture 1: Limits"
+    ]
+  },
+  {
+    "objectID": "courses/math352-notes/lecture01.html#practice-problems",
+    "href": "courses/math352-notes/lecture01.html#practice-problems",
+    "title": "Lecture 1: Introduction & Limits",
+    "section": "Practice Problems",
+    "text": "Practice Problems\n\nEvaluate \\(\\lim_{x \\to 2} (3x + 1)\\).",
+    "crumbs": [
+      "Lecture Notes",
+      "Lecture 1: Limits"
+    ]
+  }
+]

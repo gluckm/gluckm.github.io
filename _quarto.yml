@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "My Website"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Teaching
+        menu:
+          - href: teaching.qmd
+            text: Overview
+          - href: courses/math352.qmd
+            text: "MATH 352: Theory of Calculus"
+      - about.qmd
+
+  sidebar:
+    - title: "MATH 352"
+      style: "docked"
+      contents:
+        - href: courses/math352.qmd
+          text: "Course Home"
+        - section: "Lecture Notes"
+          contents:
+            - href: courses/math352-notes/lecture01.qmd
+              text: "Lecture 1: Limits"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
