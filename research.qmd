@@ -3,10 +3,11 @@ title: "Research"
 ---
 
 ## Research Interests
-* Mathematical modeling, analysis, and applied mathematics.
+* Elliptic partial differential equations, integral equations, geometric analysis.
 
 ## Publications
-1. **Paper Title** (Year). *Journal Name*, Volume(Issue), Pages. [PDF](link) | [arXiv](link)
+1. **Quantization for sequences of blow-up solutions to an elliptic equation having nonlocal exponential nonlinearity
+** (2027). *Journal of Differential Equations*, Volume 489 Part 1, 114863. [JDE](https://www.sciencedirect.com/science/article/abs/pii/S0022039626007709) | [arXiv](https://arxiv.org/abs/2512.19865)
 
 ## Preprints & Working Papers
 1. **Working Paper Title** (Year). *Submitted / In preparation*.

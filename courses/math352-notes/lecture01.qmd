@@ -36,11 +36,9 @@ A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ a
 **Distributive Axioms**
 
 1. $a(b + c) = ab + ac$ for all $a, b, c\in F$
-
 :::
 
 ::: {#rem-no subtraction}
-## There is no subtraction
 In a field, there is no subtraction, there is only addition of the additive inverse. Similarly, there is no division, there is only multiplication by the multiplicative inverse. 
 :::
 
