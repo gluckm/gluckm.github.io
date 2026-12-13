@@ -11,3 +11,44 @@
   font-size: 1.1em;
   line-height: 1;
 }
+
+/* Shared base box layout for all math environments */
+.theorem {
+  padding: 0.85em 1.1em;
+  margin: 1.2em 0;
+  border-radius: 0 6px 6px 0;
+}
+
+.theorem .theorem-title {
+  font-weight: 700;
+}
+
+/* 1. Definitions: Warm Maroon Accent */
+.theorem.definition {
+  background-color: #fbf7f7;
+  border-left: 4px solid #720000;
+}
+.theorem.definition .theorem-title {
+  color: #720000;
+}
+
+/* 2. Theorems: Deep Navy Accent */
+.theorem:not(.definition):not(.lemma):not(.proposition):not(.corollary):not(.example):not(.remark) {
+  background-color: #f4f7fa;
+  border-left: 4px solid #1b365d;
+}
+.theorem:not(.definition):not(.lemma):not(.proposition):not(.corollary):not(.example):not(.remark) .theorem-title {
+  color: #1b365d;
+}
+
+/* 3. Lemmas & Propositions: Slate Teal Accent (slightly lighter feel for supporting results) */
+.theorem.lemma,
+.theorem.proposition {
+  background-color: #f4f8f9;
+  border-left: 4px solid #2b6cb0;
+}
+.theorem.lemma .theorem-title,
+.theorem.proposition .theorem-title {
+  color: #2b6cb0;
+}
+

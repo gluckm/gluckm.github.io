@@ -4,3 +4,29 @@ format:
     documentclass: article
     geometry:
       - margin=1in
+    include-in-header:
+      text: |
+        \usepackage{tcolorbox}
+        \definecolor{defaccent}{HTML}{720000}
+        \definecolor{thmaccent}{HTML}{1B365D}
+        \definecolor{lemaccent}{HTML}{2B6CB0}
+        \tcolorboxenvironment{definition}{
+          colback=defaccent!5, colframe=defaccent,
+          boxrule=0pt, leftrule=3pt, arc=0pt,
+          left=8pt, right=8pt, top=6pt, bottom=6pt
+        }
+        \tcolorboxenvironment{theorem}{
+          colback=thmaccent!5, colframe=thmaccent,
+          boxrule=0pt, leftrule=3pt, arc=0pt,
+          left=8pt, right=8pt, top=6pt, bottom=6pt
+        }
+        \tcolorboxenvironment{lemma}{
+          colback=lemaccent!5, colframe=lemaccent,
+          boxrule=0pt, leftrule=3pt, arc=0pt,
+          left=8pt, right=8pt, top=6pt, bottom=6pt
+        }
+        \tcolorboxenvironment{proposition}{
+          colback=lemaccent!5, colframe=lemaccent,
+          boxrule=0pt, leftrule=3pt, arc=0pt,
+          left=8pt, right=8pt, top=6pt, bottom=6pt
+        }
