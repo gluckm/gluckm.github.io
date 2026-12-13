@@ -104,6 +104,7 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="../../styles.css">
 </head>
 
 <body class="nav-sidebar docked nav-fixed quarto-light">
@@ -262,7 +263,6 @@ window.Quarto = {
 <div id="exm-nonfields" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1</strong></span> Neither <span class="math inline">\(\mathbb N\)</span> nor <span class="math inline">\(\mathbb Z\)</span> are fields.</p>
 </div>
-<p>Reference the definition: By <strong>?@def-limit</strong>, we can evaluate the behavior of <span class="math inline">\(f(x)\)</span> near <span class="math inline">\(x = 2\)</span>.</p>
 <p>The following lemma guarantees that addition or multiplication of a number to both sides of an equality preserves the equality. It is a simple consequence of the fact that binary operations are functions (so the outputs of any two inputs that are the same must be the same).</p>
 <div id="lem-adding_preserves_equality" class="theorem lemma">
 <p><span class="theorem-title"><strong>Lemma 1</strong></span> If <span class="math inline">\(F\)</span> is a field (with binary operations <span class="math inline">\(+\)</span> and <span class="math inline">\(\cdot\)</span>) then and if <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a = b\)</span>, then for all <span class="math inline">\(c\in F\)</span> we have both <span class="math inline">\(a + c = b + c\)</span> and <span class="math inline">\(ac = bc\)</span>.</p>
@@ -277,7 +277,7 @@ window.Quarto = {
 <p><span class="theorem-title"><strong>Theorem 1 (First Consequences of the Field Axioms)</strong></span> If <span class="math inline">\(F\)</span> is a field then all of the following properties hold for all <span class="math inline">\(a, b, c\in F\)</span>:</p>
 <ol type="1">
 <li>(The additive cancelation property.) If <span class="math inline">\(a + c = b + c\)</span> then <span class="math inline">\(a = b\)</span>.</li>
-<li>(The annihilation property of the additive identity.) The equality <span class="math inline">\(a\cdot 0\)</span> holds for all <span class="math inline">\(a\in F\)</span>.</li>
+<li>(The annihilation property of the additive identity.) The equality <span class="math inline">\(a\cdot 0= 0\)</span> holds for all <span class="math inline">\(a\in F\)</span>.</li>
 <li>For every <span class="math inline">\(a, b\in F\)</span>, the product of the additive inverse of <span class="math inline">\(a\)</span> with <span class="math inline">\(b\)</span> is equal to the additive inverse of the product <span class="math inline">\(ab\)</span>. That is, <span class="math inline">\((-a)b = -ab\)</span></li>
 <li>For every <span class="math inline">\(a, b\in F\)</span> the product of the additive inverse of <span class="math inline">\(a\)</span> with the additive inverse of <span class="math inline">\(b\)</span> is equal to the product of <span class="math inline">\(a\)</span> with <span class="math inline">\(b\)</span>. That is, <span class="math inline">\((-a)(-b) = ab\)</span>.</li>
 <li>(The multiplicative cancellation property). If <span class="math inline">\(c\neq 0\)</span> and if <span class="math inline">\(ac = bc\)</span> then <span class="math inline">\(a = b\)</span>.</li>
@@ -287,7 +287,7 @@ window.Quarto = {
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span></p>
 <ol type="1">
-<li><span class="math display">\[\begin{equation*}
+<li>Starting with the equality <span class="math inline">\(a = b\)</span>, we add the additive inverse of <span class="math inline">\(c\)</span> to both sides of the equation, use the associativity of addition, the definition of the additive inverse and the fact that <span class="math inline">\(0\)</span> is additively neutral: <span class="math display">\[\begin{equation*}
 \begin{split}
      a + c = b + c
      &amp; \implies (a + c) + (-c)= (b + c) + (-c)\\
@@ -296,15 +296,17 @@ window.Quarto = {
      &amp; \implies a = b.
 \end{split}
 \end{equation*}\]</span></li>
-<li>For any <span class="math inline">\(a\in F\)</span> from <span class="math inline">\(\ref{item:addition_commutes}\)</span> and <span class="math inline">\(\ref{item:zero_additively_neutral}\)</span> we have <span class="math inline">\(0 + a\cdot 0 = a\cdot 0 + 0 = a\cdot 0\)</span>. Using this equality together with <span class="math inline">\(\ref{item:distributive}\)</span> and applying <span class="math inline">\(\ref{item:zero_additively_neutral}\)</span> once more gives <span class="math display">\[\begin{equation*}
+<li>For any <span class="math inline">\(a\in F\)</span> from the commutativity of addition and the fact that <span class="math inline">\(0\)</span> is additively neutral we have <span class="math display">\[\begin{equation*}
+0 + a\cdot 0 = a\cdot 0 + 0 = a\cdot 0.
+\end{equation*}\]</span> Using this equality together with the distributive axiom and using the fact that <span class="math inline">\(0\)</span> is additively neutral once more gives <span class="math display">\[\begin{equation*}
 \begin{split}
      0 + a\cdot0
      &amp; = a\cdot0\\
      &amp; = a\cdot(0 + 0)\\
      &amp; = a\cdot 0 + a\cdot 0.
 \end{split}
-\end{equation*}\]</span> Now applying item <span class="math inline">\(\ref{item:additive_cancelation}\)</span> with <span class="math inline">\(a, b\)</span> and <span class="math inline">\(c\)</span> replaced by <span class="math inline">\(0\)</span>, <span class="math inline">\(a\cdot0\)</span> and <span class="math inline">\(a\cdot 0\)</span> respectively yields the asserted equality.</li>
-<li>In view of the definition of <span class="math inline">\(-ab\)</span>, we need to show that <span class="math inline">\(ab + (-a)b = 0\)</span>. Accordingly, using <span class="math inline">\(\ref{item:multiplication_commutes}\)</span>, <span class="math inline">\(\ref{item:distributive}\)</span> and <span class="math inline">\(\ref{item:additive_inverse}\)</span> we have <span class="math display">\[\begin{equation*}
+\end{equation*}\]</span> Now applying the additive cancelation property with <span class="math inline">\(a, b\)</span> and <span class="math inline">\(c\)</span> replaced by <span class="math inline">\(0\)</span>, <span class="math inline">\(a\cdot0\)</span> and <span class="math inline">\(a\cdot 0\)</span> respectively yields the asserted equality.</li>
+<li>In view of the definition of <span class="math inline">\(-ab\)</span>, we need to show that <span class="math inline">\(ab + (-a)b = 0\)</span>. Accordingly, using the commutativity of multiplication, the distributive law and the defining property of the additive inverese of <span class="math inline">\(a\)</span> we have <span class="math display">\[\begin{equation*}
 \begin{split}
      ab + (-a)b
      &amp; = ba + b(-a)\\
@@ -312,9 +314,9 @@ window.Quarto = {
      &amp; = b\cdot 0\\
      &amp; = 0,
 \end{split}
-\end{equation*}\]</span> the final equality holding by item <span class="math inline">\(\ref{item:zero_kills}\)</span>.</li>
-<li>The proof is left as an exercise, see Exercise <span class="math inline">\(\ref{exercise:product_additive_inverses}\)</span>.</li>
-<li><span class="math display">\[\begin{equation*}
+\end{equation*}\]</span> where the final equality holds since <span class="math inline">\(o\)</span> is multiplicatively annihilating.</li>
+<li>The proof is left as an exercise.</li>
+<li>Starting with the equality <span class="math inline">\(ac = bc\)</span>, we multiply both sides of the equality by <span class="math inline">\(c^{-1}\)</span>, then use the associativity of multiplication, then use the definition property of the multiplicative inverse of <span class="math inline">\(c\)</span> and the fact that <span class="math inline">\(1\)</span> is multiplicatively neutral as follows: <span class="math display">\[\begin{equation*}
 \begin{split}
      ac = bc
      &amp; \implies (ac)c^{-1} = (bc)c^{-1}\\
@@ -323,7 +325,7 @@ window.Quarto = {
      &amp; \implies a = b.
 \end{split}
 \end{equation*}\]</span></li>
-<li>Suppose <span class="math inline">\(b\neq 0\)</span>. Item <span class="math inline">\(\ref{item:multiplicative_inverse}\)</span> ensures the existence of <span class="math inline">\(b^{-1}\in F\)</span> for which <span class="math inline">\(bb^{-1} = 1\)</span>. For any such <span class="math inline">\(b^{-1}\)</span>, using <span class="math inline">\(\ref{item:multiplication_associative}\)</span> and item <span class="math inline">\(\ref{item:zero_kills}\)</span> we have <span class="math display">\[\begin{equation*}
+<li>Suppose <span class="math inline">\(b\neq 0\)</span>. Multiplicative axiom 4. ensures the existence of <span class="math inline">\(b^{-1}\in F\)</span> for which <span class="math inline">\(bb^{-1} = 1\)</span>. For any such <span class="math inline">\(b^{-1}\)</span>, using the associativity of multiplication and the fact that <span class="math inline">\(0\)</span> is multiplicatively annihilating we have <span class="math display">\[\begin{equation*}
      a
      = a\cdot 1
      = a(bb^{-1})
@@ -336,7 +338,8 @@ window.Quarto = {
 <div id="prp-field_affine_equations" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 1 (Unique Solvability of Affine Equations)</strong></span> If <span class="math inline">\(F\)</span> is a field then for every <span class="math inline">\(a, b\in F\)</span> for which <span class="math inline">\(a\neq 0\)</span>, the equation <span class="math inline">\(ax + b = 0\)</span> has exactly one solution.</p>
 </div>
-<p>% ::: {.proof} Fix any <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a\neq 0\)</span>. By direct substitution, <span class="math inline">\(x = -a^{-1}b\)</span> is a solution to <span class="math inline">\(ax + b = 0\)</span>. To see that the solution is unique, observe that <span class="math inline">\(x, x'\in F\)</span> are both solutions then <span class="math inline">\(ax + b = ax' + b\)</span>. Therefore, <span class="math display">\[\begin{equation*}
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Fix any <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a\neq 0\)</span>. By direct substitution, <span class="math inline">\(x = -a^{-1}b\)</span> is a solution to <span class="math inline">\(ax + b = 0\)</span>. To see that the solution is unique, observe that <span class="math inline">\(x, x'\in F\)</span> are both solutions then <span class="math inline">\(ax + b = ax' + b\)</span>. Therefore, <span class="math display">\[\begin{equation*}
 \begin{split}
     0 &amp; = ax + b - (ax' + b)\\
     &amp; = ax + b - ax' - b\\
@@ -344,15 +347,19 @@ window.Quarto = {
     &amp; = a(x - x') + 0 \\
     &amp; = a(x - x').
 \end{split}
-\end{equation*}\]</span> The zero product property (item <span class="math inline">\(\ref{item:zero_product_property}\)</span> of Theorem <span class="math inline">\(\ref{theorem:field_axiom_consequences}\)</span>), together with the assumption that <span class="math inline">\(a\neq 0\)</span> implies that <span class="math inline">\(x = x'\)</span>. :::</p>
+\end{equation*}\]</span> The zero product property (see Theorem <a href="#thm-field_axiom_consequences" class="quarto-xref">Theorem&nbsp;1</a>), together with the assumption that <span class="math inline">\(a\neq 0\)</span> implies that <span class="math inline">\(x = x'\)</span>.</p>
+</div>
 <p>In general fields are not a suitable setting for doing analysis (i.e., discussing any constructions based on limits). One of the possible deficiencies of a field is that equations typified by the equation <span class="math display">\[\begin{equation*}
     x^2 - 2 = 0
-\end{equation*}\]</span> may not have a solution <span class="math inline">\(x\)</span> that is in the field. The following proposition verifies this fact for the field of rational numbers. % ::: {#prp-sqrt2_irrational} ## Irrationality of <span class="math inline">\(\sqrt 2\)</span> There is no rational number <span class="math inline">\(r\)</span> for which <span class="math inline">\(r^2 = 2\)</span>. :::</p>
+\end{equation*}\]</span> may not have a solution <span class="math inline">\(x\)</span> that is in the field. The following proposition verifies this fact for the field of rational numbers.</p>
+<div id="prp-sqrt2_irrational" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 2 (Irrationality of <span class="math inline">\(\sqrt 2\)</span>)</strong></span> There is no rational number <span class="math inline">\(r\)</span> for which <span class="math inline">\(r^2 = 2\)</span>.</p>
+</div>
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>Proceeding by way of contradiction suppose <span class="math inline">\(r\in \mathbb Q\)</span> with <span class="math inline">\(r^2 = 2\)</span> and write <span class="math inline">\(r = \frac pq\)</span> with <span class="math inline">\(p\in \mathbb Z\)</span>, <span class="math inline">\(q\in \mathbb Z\setminus\{0\}\)</span> and <span class="math inline">\(\gcd(p, q) =1\)</span>. The equality <span class="math inline">\(r^2 = 2\)</span> implies that <span class="math display">\[\begin{equation}
-\label{eq:p2_2q2}
+<p><span class="proof-title"><em>Proof</em>. </span>Proceeding by way of contradiction suppose <span class="math inline">\(r\in \mathbb Q\)</span> with <span class="math inline">\(r^2 = 2\)</span> and write <span class="math inline">\(r = \frac pq\)</span> with <span class="math inline">\(p\in \mathbb Z\)</span>, <span class="math inline">\(q\in \mathbb Z\setminus\{0\}\)</span> and <span class="math inline">\(\gcd(p, q) =1\)</span>. The equality <span class="math inline">\(r^2 = 2\)</span> implies that <span id="eq-p2_2q2"><span class="math display">\[
     p^2 = 2q^2
-\end{equation}\]</span> and hence that <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Since <span class="math inline">\(2\)</span> is prime and <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span> we deduce that <span class="math inline">\(p\)</span> is divisible by <span class="math inline">\(2\)</span>. Therefore, there is <span class="math inline">\(k\in \mathbb Z\)</span> for which <span class="math inline">\(p = 2k\)</span>. Using this equality in equation <span class="math inline">\(\eqref{eq:p2_2q2}\)</span> yields <span class="math inline">\(2k^2 = q^2\)</span>. Thus <span class="math inline">\(q^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Again, since <span class="math inline">\(2\)</span> is prime we deduce that <span class="math inline">\(q\)</span> is divisible by <span class="math inline">\(2\)</span>. Thus we have shown that both of <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span> are divisible by <span class="math inline">\(2\)</span> and this contradicts the assumption that <span class="math inline">\(\gcd(p, q) = 1\)</span>.</p>
+\tag{1}\]</span></span></p>
+<p>and hence that <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Since <span class="math inline">\(2\)</span> is prime and <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span> we deduce that <span class="math inline">\(p\)</span> is divisible by <span class="math inline">\(2\)</span>. Therefore, there is <span class="math inline">\(k\in \mathbb Z\)</span> for which <span class="math inline">\(p = 2k\)</span>. Using this equality in <a href="#eq-p2_2q2" class="quarto-xref">Equation&nbsp;1</a> yields <span class="math inline">\(2k^2 = q^2\)</span>. Thus <span class="math inline">\(q^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Again, since <span class="math inline">\(2\)</span> is prime we deduce that <span class="math inline">\(q\)</span> is divisible by <span class="math inline">\(2\)</span>. Thus we have shown that both of <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span> are divisible by <span class="math inline">\(2\)</span> and this contradicts the assumption that <span class="math inline">\(\gcd(p, q) = 1\)</span>.</p>
 </div>
 </section>
 <section id="practice-problems" class="level2">

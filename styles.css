@@ -1,1 +1,13 @@
 /* css styles */
+/* Add a right-aligned QED box at the end of proofs */
+.proof {
+  position: relative;
+  margin-bottom: 1.2em;
+}
+
+.proof::after {
+  content: "\25A1"; /* Hollow square □ (use "\25A0" for solid black ■) */
+  float: right;
+  font-size: 1.1em;
+  line-height: 1;
+}
