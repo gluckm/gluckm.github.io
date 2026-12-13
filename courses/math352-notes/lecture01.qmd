@@ -2,7 +2,7 @@
 title: "Lecture 1: Fields"
 ---
 
-## Overview
+# Overview
 Loosely speaking, a field is a number system in which equations of the form 
 \begin{equation*}
 	ax + b = 0
@@ -13,7 +13,7 @@ can be solved for $x$ whenever $a$ and $b$ are members of the field and $a$ is n
 \end{equation*}	
 has no solution $x\in \mathbb Z$. In particular $\mathbb Z$ is not a field. There is a standard construction of the field $\mathbb Q$ of rational numbers from $\mathbb Z$ that is a special case of the so-called ``field of fractions of an integral domain''. We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.
 
-## The Field Axioms and First Consequences
+# The Field Axioms and First Consequences
 
 ::: {#def-field}
 ## Field
@@ -174,5 +174,5 @@ and hence that $p^2$ is divisible by $2$. Since $2$ is prime and $p^2$ is divisi
 :::
 
 
-## Practice Problems
+# Practice Problems
 1. Evaluate $\lim_{x \to 2} (3x + 1)$.
