@@ -1,0 +1,6 @@
+format:
+  html: default
+  pdf:
+    documentclass: article
+    geometry:
+      - margin=1in
