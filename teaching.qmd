@@ -2,7 +2,15 @@
 title: "Teaching"
 ---
 
-## Current Courses
+## Current Courses (Spring 2027)
 
-* **Course Name 1** – Syllabus, schedule, and lecture notes.
-* **Course Name 2** – Syllabus, schedule, and lecture notes.
+* **MATH 352** – Theory of Calculus
+
+## Past Courses
+
+### Fall 2026
+* **MATH 405** - Intermediate Differential Equations
+
+### Spring 2026
+
+### Fall 2025

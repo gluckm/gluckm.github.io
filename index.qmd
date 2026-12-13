@@ -9,12 +9,9 @@ about:
     - icon: envelope
       text: Email
       href: mailto:mathew.gluck@siu.edu
-    - icon: github
-      text: GitHub
-      href: https://github.com
     - icon: mortarboard-fill
       text: Google Scholar
-      href: https://google.com
+      href: https://scholar.google.com/citations?user=FvMNOsEAAAAJ&hl=en
     - icon: file-earmark-pdf
       text: CV
       href: cv.pdf
