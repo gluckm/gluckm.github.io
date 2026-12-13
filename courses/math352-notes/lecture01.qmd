@@ -318,7 +318,7 @@ where the final equality follows since both $a\geq 0$ and $b\geq 0$. If $a\leq 0
 \end{equation*}
 where the final equality follows since $-a\geq 0$ and $b\geq 0$. The verification that $|ab|= |a||b|$ in the case $a\geq0$ and $b\leq0$ and in the case $a\leq 0$ and $b\leq 0$ is similar. The details are left to the reader. 
 3.  Exercise. 
-\end{enumerate}
+
 :::
 
 ::: {#cor-metric_triangle_inequality}
