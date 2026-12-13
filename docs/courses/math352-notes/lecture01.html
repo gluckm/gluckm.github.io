@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Lecture 1: Introduction &amp; Limits – Mathew Gluck</title>
+<title>Lecture 1: Fields – Mathew Gluck</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -207,7 +207,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../courses/math352-notes/lecture01.html">Lecture Notes</a></li><li class="breadcrumb-item"><a href="../../courses/math352-notes/lecture01.html">Lecture 1: Limits</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Lecture 1: Introduction &amp; Limits</h1>
+<h1 class="title">Lecture 1: Fields</h1>
 </div>
 
 
@@ -226,12 +226,133 @@ window.Quarto = {
 
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>Today we review functions and introduce the concept of a limit.</p>
+<p>Loosely speaking, a field is a number system in which equations of the form <span class="math display">\[\begin{equation*}
+    ax + b = 0
+\end{equation*}\]</span> can be solved for <span class="math inline">\(x\)</span> whenever <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> are members of the field and <span class="math inline">\(a\)</span> is nonzero. Notice that this is not possible in the integers <span class="math inline">\(\mathbb Z\)</span>. Indeed, the equation <span class="math display">\[\begin{equation*}
+    2x - 1 = 0
+\end{equation*}\]</span> has no solution <span class="math inline">\(x\in \mathbb Z\)</span>. In particular <span class="math inline">\(\mathbb Z\)</span> is not a field. There is a standard construction of the field <span class="math inline">\(\mathbb Q\)</span> of rational numbers from <span class="math inline">\(\mathbb Z\)</span> that is a special case of the so-called ``field of fractions of an integral domain’’. We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.</p>
 </section>
-<section id="key-definitions" class="level2">
-<h2 class="anchored" data-anchor-id="key-definitions">Key Definitions</h2>
-<p>A function <span class="math inline">\(f(x)\)</span> approaches a limit <span class="math inline">\(L\)</span> as <span class="math inline">\(x\)</span> approaches <span class="math inline">\(c\)</span>, written as:</p>
-<p><span class="math display">\[\lim_{x \to c} f(x) = L\]</span></p>
+<section id="the-field-axioms-and-first-consequences" class="level2">
+<h2 class="anchored" data-anchor-id="the-field-axioms-and-first-consequences">The Field Axioms and First Consequences</h2>
+<div id="def-field" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Field)</strong></span> A <em>field</em> is a set <span class="math inline">\(F\)</span> equipped with two binary operations <span class="math inline">\(+: F\times F\to F\)</span> and <span class="math inline">\(\cdot: F\times F\to F\)</span> that satisfy each of the following:</p>
+<p><strong>Additive Axioms</strong></p>
+<ol type="1">
+<li><span class="math inline">\(a + (b + c) = (a+ b) + c\)</span></li>
+<li><span class="math inline">\(a + b = b + a\)</span></li>
+<li>There exists an element <span class="math inline">\(0\in F\)</span> such that <span class="math inline">\(a + 0 = a\)</span> for all <span class="math inline">\(a\in F\)</span></li>
+<li>For each <span class="math inline">\(a\in F\)</span> there is an element <span class="math inline">\(-a\in F\)</span> such that <span class="math inline">\(a + (-a) = 0\)</span>.</li>
+</ol>
+<p><strong>Multiplication Axioms</strong></p>
+<ol type="1">
+<li><span class="math inline">\(a(bc) = (ab)c\)</span></li>
+<li><span class="math inline">\(ab = ba\)</span></li>
+<li>There exists an element <span class="math inline">\(1\in F\setminus\{0\}\)</span> such that <span class="math inline">\(a\cdot1 = a\)</span> for all <span class="math inline">\(a\in F\)</span></li>
+<li>For each <span class="math inline">\(a\in F\setminus\{0\}\)</span> there is an element <span class="math inline">\(a^{-1}\in F\)</span> such that <span class="math inline">\(a\cdot a^{-1}\)</span>.</li>
+</ol>
+<p><strong>Distributive Axioms</strong></p>
+<ol type="1">
+<li><span class="math inline">\(a(b + c) = ab + ac\)</span> for all <span class="math inline">\(a, b, c\in F\)</span></li>
+</ol>
+</div>
+<div id="rem-continuity" class="proof remark">
+<p><span class="proof-title"><em>Remark 1</em> (There is no subtraction). </span>In a field, there is no subtraction, there is only addition of the additive inverse. Similarly, there is no division, there is only multiplication by the multiplicative inverse.</p>
+</div>
+<div id="exm-nonfields" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1</strong></span> Neither <span class="math inline">\(\mathbb N\)</span> nor <span class="math inline">\(\mathbb Z\)</span> are fields.</p>
+</div>
+<p>Reference the definition: By <strong>?@def-limit</strong>, we can evaluate the behavior of <span class="math inline">\(f(x)\)</span> near <span class="math inline">\(x = 2\)</span>.</p>
+<p>The following lemma guarantees that addition or multiplication of a number to both sides of an equality preserves the equality. It is a simple consequence of the fact that binary operations are functions (so the outputs of any two inputs that are the same must be the same).</p>
+<div id="lem-adding_preserves_equality" class="theorem lemma">
+<p><span class="theorem-title"><strong>Lemma 1</strong></span> If <span class="math inline">\(F\)</span> is a field (with binary operations <span class="math inline">\(+\)</span> and <span class="math inline">\(\cdot\)</span>) then and if <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a = b\)</span>, then for all <span class="math inline">\(c\in F\)</span> we have both <span class="math inline">\(a + c = b + c\)</span> and <span class="math inline">\(ac = bc\)</span>.</p>
+</div>
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(c\in F\)</span>. The assumption <span class="math inline">\(a = b\)</span> implies that <span class="math inline">\((a, c) = (b, c)\)</span> as elements of <span class="math inline">\(F\times F\)</span>. Since <span class="math inline">\(+:F\times F\to F\)</span> is a function, we have <span class="math display">\[\begin{equation*}
+    a + c = +(a, c) = +(b, c) = b + c.
+\end{equation*}\]</span> The proof that <span class="math inline">\(ac = bc\)</span> is similar and is left as an exercise.</p>
+</div>
+<p>The following theorem gives some consequences of the field axioms.</p>
+<div id="thm-field_axiom_consequences" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 1 (First Consequences of the Field Axioms)</strong></span> If <span class="math inline">\(F\)</span> is a field then all of the following properties hold for all <span class="math inline">\(a, b, c\in F\)</span>:</p>
+<ol type="1">
+<li>(The additive cancelation property.) If <span class="math inline">\(a + c = b + c\)</span> then <span class="math inline">\(a = b\)</span>.</li>
+<li>(The annihilation property of the additive identity.) The equality <span class="math inline">\(a\cdot 0\)</span> holds for all <span class="math inline">\(a\in F\)</span>.</li>
+<li>For every <span class="math inline">\(a, b\in F\)</span>, the product of the additive inverse of <span class="math inline">\(a\)</span> with <span class="math inline">\(b\)</span> is equal to the additive inverse of the product <span class="math inline">\(ab\)</span>. That is, <span class="math inline">\((-a)b = -ab\)</span></li>
+<li>For every <span class="math inline">\(a, b\in F\)</span> the product of the additive inverse of <span class="math inline">\(a\)</span> with the additive inverse of <span class="math inline">\(b\)</span> is equal to the product of <span class="math inline">\(a\)</span> with <span class="math inline">\(b\)</span>. That is, <span class="math inline">\((-a)(-b) = ab\)</span>.</li>
+<li>(The multiplicative cancellation property). If <span class="math inline">\(c\neq 0\)</span> and if <span class="math inline">\(ac = bc\)</span> then <span class="math inline">\(a = b\)</span>.</li>
+<li>(The zero-product property.) If <span class="math inline">\(a, b\in F\)</span> satisfy <span class="math inline">\(ab = 0\)</span> then either <span class="math inline">\(a= 0\)</span> or <span class="math inline">\(b = 0\)</span>.</li>
+</ol>
+</div>
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span></p>
+<ol type="1">
+<li><span class="math display">\[\begin{equation*}
+\begin{split}
+     a + c = b + c
+     &amp; \implies (a + c) + (-c)= (b + c) + (-c)\\
+     &amp; \implies a + (c + (-c))= b + (c + (-c))\\
+     &amp; \implies a + 0= b + 0\\
+     &amp; \implies a = b.
+\end{split}
+\end{equation*}\]</span></li>
+<li>For any <span class="math inline">\(a\in F\)</span> from <span class="math inline">\(\ref{item:addition_commutes}\)</span> and <span class="math inline">\(\ref{item:zero_additively_neutral}\)</span> we have <span class="math inline">\(0 + a\cdot 0 = a\cdot 0 + 0 = a\cdot 0\)</span>. Using this equality together with <span class="math inline">\(\ref{item:distributive}\)</span> and applying <span class="math inline">\(\ref{item:zero_additively_neutral}\)</span> once more gives <span class="math display">\[\begin{equation*}
+\begin{split}
+     0 + a\cdot0
+     &amp; = a\cdot0\\
+     &amp; = a\cdot(0 + 0)\\
+     &amp; = a\cdot 0 + a\cdot 0.
+\end{split}
+\end{equation*}\]</span> Now applying item <span class="math inline">\(\ref{item:additive_cancelation}\)</span> with <span class="math inline">\(a, b\)</span> and <span class="math inline">\(c\)</span> replaced by <span class="math inline">\(0\)</span>, <span class="math inline">\(a\cdot0\)</span> and <span class="math inline">\(a\cdot 0\)</span> respectively yields the asserted equality.</li>
+<li>In view of the definition of <span class="math inline">\(-ab\)</span>, we need to show that <span class="math inline">\(ab + (-a)b = 0\)</span>. Accordingly, using <span class="math inline">\(\ref{item:multiplication_commutes}\)</span>, <span class="math inline">\(\ref{item:distributive}\)</span> and <span class="math inline">\(\ref{item:additive_inverse}\)</span> we have <span class="math display">\[\begin{equation*}
+\begin{split}
+     ab + (-a)b
+     &amp; = ba + b(-a)\\
+     &amp; = b(a + (-a))\\
+     &amp; = b\cdot 0\\
+     &amp; = 0,
+\end{split}
+\end{equation*}\]</span> the final equality holding by item <span class="math inline">\(\ref{item:zero_kills}\)</span>.</li>
+<li>The proof is left as an exercise, see Exercise <span class="math inline">\(\ref{exercise:product_additive_inverses}\)</span>.</li>
+<li><span class="math display">\[\begin{equation*}
+\begin{split}
+     ac = bc
+     &amp; \implies (ac)c^{-1} = (bc)c^{-1}\\
+     &amp; \implies a (cc^{-1}) = b(cc^{-1})\\
+     &amp; \implies a\cdot 1 = b\cdot 1\\
+     &amp; \implies a = b.
+\end{split}
+\end{equation*}\]</span></li>
+<li>Suppose <span class="math inline">\(b\neq 0\)</span>. Item <span class="math inline">\(\ref{item:multiplicative_inverse}\)</span> ensures the existence of <span class="math inline">\(b^{-1}\in F\)</span> for which <span class="math inline">\(bb^{-1} = 1\)</span>. For any such <span class="math inline">\(b^{-1}\)</span>, using <span class="math inline">\(\ref{item:multiplication_associative}\)</span> and item <span class="math inline">\(\ref{item:zero_kills}\)</span> we have <span class="math display">\[\begin{equation*}
+     a
+     = a\cdot 1
+     = a(bb^{-1})
+     = (ab)b^{-1}
+     = 0\cdot b^{-1}
+     = 0.
+\end{equation*}\]</span></li>
+</ol>
+</div>
+<div id="prp-field_affine_equations" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 1 (Unique Solvability of Affine Equations)</strong></span> If <span class="math inline">\(F\)</span> is a field then for every <span class="math inline">\(a, b\in F\)</span> for which <span class="math inline">\(a\neq 0\)</span>, the equation <span class="math inline">\(ax + b = 0\)</span> has exactly one solution.</p>
+</div>
+<p>% ::: {.proof} Fix any <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a\neq 0\)</span>. By direct substitution, <span class="math inline">\(x = -a^{-1}b\)</span> is a solution to <span class="math inline">\(ax + b = 0\)</span>. To see that the solution is unique, observe that <span class="math inline">\(x, x'\in F\)</span> are both solutions then <span class="math inline">\(ax + b = ax' + b\)</span>. Therefore, <span class="math display">\[\begin{equation*}
+\begin{split}
+    0 &amp; = ax + b - (ax' + b)\\
+    &amp; = ax + b - ax' - b\\
+    &amp; = ax - ax' + b - b \\
+    &amp; = a(x - x') + 0 \\
+    &amp; = a(x - x').
+\end{split}
+\end{equation*}\]</span> The zero product property (item <span class="math inline">\(\ref{item:zero_product_property}\)</span> of Theorem <span class="math inline">\(\ref{theorem:field_axiom_consequences}\)</span>), together with the assumption that <span class="math inline">\(a\neq 0\)</span> implies that <span class="math inline">\(x = x'\)</span>. :::</p>
+<p>In general fields are not a suitable setting for doing analysis (i.e., discussing any constructions based on limits). One of the possible deficiencies of a field is that equations typified by the equation <span class="math display">\[\begin{equation*}
+    x^2 - 2 = 0
+\end{equation*}\]</span> may not have a solution <span class="math inline">\(x\)</span> that is in the field. The following proposition verifies this fact for the field of rational numbers. % ::: {#prp-sqrt2_irrational} ## Irrationality of <span class="math inline">\(\sqrt 2\)</span> There is no rational number <span class="math inline">\(r\)</span> for which <span class="math inline">\(r^2 = 2\)</span>. :::</p>
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Proceeding by way of contradiction suppose <span class="math inline">\(r\in \mathbb Q\)</span> with <span class="math inline">\(r^2 = 2\)</span> and write <span class="math inline">\(r = \frac pq\)</span> with <span class="math inline">\(p\in \mathbb Z\)</span>, <span class="math inline">\(q\in \mathbb Z\setminus\{0\}\)</span> and <span class="math inline">\(\gcd(p, q) =1\)</span>. The equality <span class="math inline">\(r^2 = 2\)</span> implies that <span class="math display">\[\begin{equation}
+\label{eq:p2_2q2}
+    p^2 = 2q^2
+\end{equation}\]</span> and hence that <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Since <span class="math inline">\(2\)</span> is prime and <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span> we deduce that <span class="math inline">\(p\)</span> is divisible by <span class="math inline">\(2\)</span>. Therefore, there is <span class="math inline">\(k\in \mathbb Z\)</span> for which <span class="math inline">\(p = 2k\)</span>. Using this equality in equation <span class="math inline">\(\eqref{eq:p2_2q2}\)</span> yields <span class="math inline">\(2k^2 = q^2\)</span>. Thus <span class="math inline">\(q^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Again, since <span class="math inline">\(2\)</span> is prime we deduce that <span class="math inline">\(q\)</span> is divisible by <span class="math inline">\(2\)</span>. Thus we have shown that both of <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span> are divisible by <span class="math inline">\(2\)</span> and this contradicts the assumption that <span class="math inline">\(\gcd(p, q) = 1\)</span>.</p>
+</div>
 </section>
 <section id="practice-problems" class="level2">
 <h2 class="anchored" data-anchor-id="practice-problems">Practice Problems</h2>
