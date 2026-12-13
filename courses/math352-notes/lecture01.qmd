@@ -191,11 +191,12 @@ An *ordered field* is a field $F$ together with a relation $\leq$ for which each
 1. We call each of $a\leq b$ and $a<b$ \emph{inequalities}. In particular, we use the adjective inequality for $a\leq b$ despite the fact that $a\leq b$ does not prohibit the possibility that $a = b$. 
 2. We interpret $a\geq b$ to mean $b\leq a$. 
 3. We interpret $a<b$ to mean $a\leq b$ and $a\neq b$. The inequality $a>b$ is understood similarly.  
-\end{itemize}
+
 :::
 
 ::: {#thm-order_axiom_consequences}
 If $F$ is an ordered field (with order relation $\leq$) and $a, b, c\in F$ then the following hold:
+
 1. If $a, b\in F$ then the order relation satisfied by $a$ and $b$ is the opposite of that satisfied by the additive inverses of $a$ and $b$ in the sense that if $a\leq b$ then $-b\leq -a$.
 2. Multiplication of an inequality by a nonpositive element reverses the inequality in the sense that if $a\leq b$ and $c\leq0$ then $bc \leq ac$.
 3. The product of any two nonnegative elements is nonnegative in the sense that if $0\leq a$ and $0\leq b$ then $0\leq ab$. 
@@ -203,6 +204,7 @@ If $F$ is an ordered field (with order relation $\leq$) and $a, b, c\in F$ then 
 5. The multiplicative identity is positive in the sense that $0< 1$. 
 6. The multiplicative inverse of any positive element is positive. That is, if $0< a$ then $0< a^{-1}$. 
 7. If $0< a< b$ then $0< b^{-1}< a^{-1}$. 
+
 :::
 
 ::: {.proof}
@@ -292,10 +294,11 @@ If $a$ and $b$ are elements of an ordered field $F$, the \emph{distance between 
 
 ::: {#thm-abs_stuff}
 Let $F$ be an ordered field and let $a, b\in F$. The following hold: 
+
 1. $|a|\geq 0$. 
 2. $|ab| = |a||b|$. 
 3. \label{item:triangle_inequality} $|a + b|\leq |a| + |b|$. 
-\end{enumerate}
+
 :::
 
 ::: {.proof}
@@ -331,7 +334,6 @@ $$ {#eq-metric_triangle_inequality}
 This follows immediately from Definition @def-distacne_between and Theorem @thm-abs_stuff. 
 :::
 
-%
 ::: {#rem-both_triangle_inequality}
 Both of item \ref{item:triangle_inequality} of Theorem \ref{theorem:abs_stuff} and  equation \eqref{eq:metric_triangle_inequality} are referred to as "the triangle inequality". 
 :::

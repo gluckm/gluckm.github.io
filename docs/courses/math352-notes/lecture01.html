@@ -384,12 +384,20 @@ window.Quarto = {
 <ol type="1">
 <li>We call each of <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(a&lt;b\)</span> . In particular, we use the adjective inequality for <span class="math inline">\(a\leq b\)</span> despite the fact that <span class="math inline">\(a\leq b\)</span> does not prohibit the possibility that <span class="math inline">\(a = b\)</span>.</li>
 <li>We interpret <span class="math inline">\(a\geq b\)</span> to mean <span class="math inline">\(b\leq a\)</span>.</li>
-<li>We interpret <span class="math inline">\(a&lt;b\)</span> to mean <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(a\neq b\)</span>. The inequality <span class="math inline">\(a&gt;b\)</span> is understood similarly.<br>
-\end{itemize}</li>
+<li>We interpret <span class="math inline">\(a&lt;b\)</span> to mean <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(a\neq b\)</span>. The inequality <span class="math inline">\(a&gt;b\)</span> is understood similarly.</li>
 </ol>
 </div>
 <div id="thm-order_axiom_consequences" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2</strong></span> If <span class="math inline">\(F\)</span> is an ordered field (with order relation <span class="math inline">\(\leq\)</span>) and <span class="math inline">\(a, b, c\in F\)</span> then the following hold: 1. If <span class="math inline">\(a, b\in F\)</span> then the order relation satisfied by <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> is the opposite of that satisfied by the additive inverses of <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> in the sense that if <span class="math inline">\(a\leq b\)</span> then <span class="math inline">\(-b\leq -a\)</span>. 2. Multiplication of an inequality by a nonpositive element reverses the inequality in the sense that if <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(c\leq0\)</span> then <span class="math inline">\(bc \leq ac\)</span>. 3. The product of any two nonnegative elements is nonnegative in the sense that if <span class="math inline">\(0\leq a\)</span> and <span class="math inline">\(0\leq b\)</span> then <span class="math inline">\(0\leq ab\)</span>. 4. The product of any element with itself is nonnegative in the sense that <span class="math inline">\(0\leq a^2\)</span> for every <span class="math inline">\(a\in F\)</span>. 5. The multiplicative identity is positive in the sense that <span class="math inline">\(0&lt; 1\)</span>. 6. The multiplicative inverse of any positive element is positive. That is, if <span class="math inline">\(0&lt; a\)</span> then <span class="math inline">\(0&lt; a^{-1}\)</span>. 7. If <span class="math inline">\(0&lt; a&lt; b\)</span> then <span class="math inline">\(0&lt; b^{-1}&lt; a^{-1}\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 2</strong></span> If <span class="math inline">\(F\)</span> is an ordered field (with order relation <span class="math inline">\(\leq\)</span>) and <span class="math inline">\(a, b, c\in F\)</span> then the following hold:</p>
+<ol type="1">
+<li>If <span class="math inline">\(a, b\in F\)</span> then the order relation satisfied by <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> is the opposite of that satisfied by the additive inverses of <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> in the sense that if <span class="math inline">\(a\leq b\)</span> then <span class="math inline">\(-b\leq -a\)</span>.</li>
+<li>Multiplication of an inequality by a nonpositive element reverses the inequality in the sense that if <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(c\leq0\)</span> then <span class="math inline">\(bc \leq ac\)</span>.</li>
+<li>The product of any two nonnegative elements is nonnegative in the sense that if <span class="math inline">\(0\leq a\)</span> and <span class="math inline">\(0\leq b\)</span> then <span class="math inline">\(0\leq ab\)</span>.</li>
+<li>The product of any element with itself is nonnegative in the sense that <span class="math inline">\(0\leq a^2\)</span> for every <span class="math inline">\(a\in F\)</span>.</li>
+<li>The multiplicative identity is positive in the sense that <span class="math inline">\(0&lt; 1\)</span>.</li>
+<li>The multiplicative inverse of any positive element is positive. That is, if <span class="math inline">\(0&lt; a\)</span> then <span class="math inline">\(0&lt; a^{-1}\)</span>.</li>
+<li>If <span class="math inline">\(0&lt; a&lt; b\)</span> then <span class="math inline">\(0&lt; b^{-1}&lt; a^{-1}\)</span>.</li>
+</ol>
 </div>
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span></p>
@@ -461,7 +469,12 @@ a
 \end{equation*}\]</span></p>
 </div>
 <div id="thm-abs_stuff" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3</strong></span> Let <span class="math inline">\(F\)</span> be an ordered field and let <span class="math inline">\(a, b\in F\)</span>. The following hold: 1. <span class="math inline">\(|a|\geq 0\)</span>. 2. <span class="math inline">\(|ab| = |a||b|\)</span>. 3. <span class="math inline">\(|a + b|\leq |a| + |b|\)</span>. \end{enumerate}</p>
+<p><span class="theorem-title"><strong>Theorem 3</strong></span> Let <span class="math inline">\(F\)</span> be an ordered field and let <span class="math inline">\(a, b\in F\)</span>. The following hold:</p>
+<ol type="1">
+<li><span class="math inline">\(|a|\geq 0\)</span>.</li>
+<li><span class="math inline">\(|ab| = |a||b|\)</span>.</li>
+<li> <span class="math inline">\(|a + b|\leq |a| + |b|\)</span>.</li>
+</ol>
 </div>
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span></p>
@@ -489,7 +502,9 @@ a
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>This follows immediately from Definition <a href="#def-distacne_between" class="quarto-xref">Definition&nbsp;4</a> and Theorem <a href="#thm-abs_stuff" class="quarto-xref">Theorem&nbsp;3</a>.</p>
 </div>
-<p>% ::: {#rem-both_triangle_inequality} Both of item <span class="math inline">\(\ref{item:triangle_inequality}\)</span> of Theorem <span class="math inline">\(\ref{theorem:abs_stuff}\)</span> and equation <span class="math inline">\(\eqref{eq:metric_triangle_inequality}\)</span> are referred to as “the triangle inequality”. :::</p>
+<div id="rem-both_triangle_inequality" class="proof remark">
+<p><span class="proof-title"><em>Remark 2</em>. </span>Both of item <span class="math inline">\(\ref{item:triangle_inequality}\)</span> of Theorem <span class="math inline">\(\ref{theorem:abs_stuff}\)</span> and equation <span class="math inline">\(\eqref{eq:metric_triangle_inequality}\)</span> are referred to as “the triangle inequality”.</p>
+</div>
 <div id="prp-Q_archimedean" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 3</strong></span> The rational numbers are Archimedean in the sense that for every pair of positive rational numbers <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span>, there is a positive integer <span class="math inline">\(n\)</span> for which <span class="math inline">\(np&gt;q\)</span>.</p>
 </div>
