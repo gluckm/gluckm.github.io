@@ -1,7 +1,33 @@
 ---
-title: "Mathew Gluck's Website"
+title: "Your Name"
+image: profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:mathew.gluck@siu.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://google.com
+    - icon: file-earmark-pdf
+      text: CV
+      href: cv.pdf
 ---
 
-This is a Quarto website.
+## About Me
+I am an Associate Professor in the School of Mathematical and Statistical Sciences at Southern Illinois University Carbondale. My research focuses on [brief description of research areas]. 
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Research Interests
+* Applied Mathematics & Modeling
+* Analysis & Differential Equations
+
+## Education
+* **Ph.D. in Mathematics**, University of Florida, 2014
+* **M.S. in Mathematics**, Arizona State University, 2007
+* **B.A. in Applied Mathematics**, University of California Riverside, 2005

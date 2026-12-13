@@ -91,9 +91,30 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Mathew Gluck’s Website",
+    "title": "Your Name",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "I am an Associate Professor in the School of Mathematical and Statistical Sciences at Southern Illinois University Carbondale. My research focuses on [brief description of research areas]."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Your Name",
+    "section": "",
+    "text": "I am an Associate Professor in the School of Mathematical and Statistical Sciences at Southern Illinois University Carbondale. My research focuses on [brief description of research areas]."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Your Name",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nApplied Mathematics & Modeling\nAnalysis & Differential Equations"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Your Name",
+    "section": "Education",
+    "text": "Education\n\nPh.D. in Mathematics, University of Florida, 2014\nM.S. in Mathematics, Arizona State University, 2007\nB.A. in Applied Mathematics, University of California Riverside, 2005"
   },
   {
     "objectID": "courses/math352-notes/lecture01.html",
