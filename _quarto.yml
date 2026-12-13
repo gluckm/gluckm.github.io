@@ -28,6 +28,8 @@ website:
           contents:
             - href: courses/math352-notes/lecture01.qmd
               text: "Lecture 1: Fields"
+crossref:
+  chapters: false
 
 format:
   html:
