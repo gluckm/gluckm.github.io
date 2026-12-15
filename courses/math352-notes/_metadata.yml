@@ -1,5 +1,6 @@
 format:
-  html: default
+  html:
+    css: ../../styles.css
   pdf:
     documentclass: article
     geometry:

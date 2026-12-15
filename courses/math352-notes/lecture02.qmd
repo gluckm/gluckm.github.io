@@ -1,0 +1,227 @@
+---
+title: "Lecture 2: Completeness Axiom & the Real Numbers"
+filters:
+  - tikz
+tikz:
+  renderer: tikzjax
+---
+
+# Overview
+
+# Maxima and Minima of Sets
+
+::: {#def-max_min}
+## Maximum and minimum of a set
+Let $F$ be an ordered field and let $S\subset F$ be nonempty. 
+
+1. A *maximum* of $S$ is any $M\in S$ for which the relation $s\leq M$ holds for all $s\in S$. 
+2. A *minimum* of $S$ is any $m\in S$ for which the relation $s\leq M$ holds for all $s\in S$. 
+:::
+
+
+::: {#exr-max_min_uniqueness}
+## Uniqueness of Maximum and Minimum
+Prove that if $F$ is an ordered field and if $S$ is a nonempty subset of $F$ for which a maximum of $S$ exists then there is only one maximum of $S$. Prove the analagous uniqueness result for minimum values of $S$. 
+:::
+
+Because of the maximum of a set is unique whenever it exists, the phrase *the* maximum (as opposed to the phrase *a* maximum) is justified. 
+
+::: {#exm-finite_set_max_min}
+## Finite, Nonempty Sets Have Maxima and Minima
+Let $F$ be an ordered field. Every nonempty finite subset of $F$ has both a maximum and a minimum. It what follows I will verify that every such set has a maximum. The verification that every such set has a minimum is left to the reader. Let $S\subset F$ be nonempty finite set. Since $S$ is finite, we may list the elements of $S$ as $S = \{s_1, \ldots, s_n\}$ for some $n \in \mathbb N$. Moreover, there exists a permutation $\sigma$ on $\{1, \ldots, n\}$ (i.e., $\sigma:\{1, \ldots, n\}\to \{1, \ldots, n\}$ is bijective) such that 
+\begin{equation*}
+	s_{\sigma(1)}< s_{\sigma(2)}< \ldots< s_{\sigma(n)}. 
+\end{equation*}
+For any such permutation we have $s_{\sigma(n)} = \max S$. 
+:::
+
+One drawback of the concept of the maximum of a set is that it may not always exist. 
+
+::: {#rem-max_negation}
+By considering the logical negation of the definition of the maximum element of a set (item 1. of @def-max_min) we find that if $S$ is a nonempty subseet of an ordered field then $\max S$ fails to exist if and only if for every $s\in S$ there exists $s'\in S$ for which $s'> s$. There is an analogous condition for the failure of existence of the minimum of a nonempty subset $S$ of an ordered field the formulation of which is left as an exercise. 
+:::
+
+It turns out that the requirement that the maximum of a set belong to the set for which it is the maximum is too strict. Similar statements hold with the maximum replaced by the minimum. The following simple example illustrates a setting where the maximum of a set does not exist. 
+
+::: {#exm-non_existence_of_max}
+## Non Existence of a Maximum
+Consider the ordered field $\mathbb Q$ and the non empty subset 
+$$
+S = \{x\in \mathbb Q: -1\leq x< 1\}.
+$$
+The minimum of $S$ is $\min S = -1$, but the maximum of $S$ does not exist. To see that $S$ has no maximum, it suffices to show that for every $s\in S$ there is $t\in S$ for which $t> s$ (see @rem-max_negation). Accordingly fix $s\in S$ and consider $(s + 1)/2$. Since both of $s$ and $1$ are rational, $(s+ 1)/2$ is also rational. Moreover, 
+\begin{equation*}
+s = \frac{s + s}2< \frac{s + 1}2< \frac{1 + 1}2 = 1. 
+\end{equation*}
+In particular, $(s + 1)/2$ is an element of $S$ that strictly exceeds $s$ so $s$ is not a maximum of $S$. 
+
+:::
+
+
+
+::: {#def-upper_lower_bound}
+# Upper and Lower Bounds
+Let $F$ be an ordered field and let $S\subset F$ be a nonempty subset. 
+
+1. An *upper bound* for $S$ is any $M\in F$ for which the relation $s\leq M$ holds for all $s\in S$. If such an $M$ exists, $S$ is said to be *bounded above*. If no such $M$ exists, $S$ is said to be *unbounded from above*. 
+2. A *lower bound* for $S$ is any $m\in F$ for which the relation $m\leq s$ holds for all $s\in S$. If such an $m$ exists, $S$ is said to be *bounded below*. If no such $m$ exists, $S$ is said to be *unbounded from below*.
+3. The set $S$ is called *bounded* if it is both bounded above and bounded below. In this case, if $m$ and $M$ are a lower bound and an upper bound for $S$ respectively, then we have $m\leq s\leq M$ for all $s\in S$. We say $S$ is *unbounded* if $S$ is either unbounded from above or unbounded from below (or both). 
+:::
+
+::: {#rem-max_vs_upper_bound}
+
+Let $S$ be a nonempty subset of an ordered field $F$.
+
+* The primary difference between the maximum of $S$ (if it exists) and an upper bound for $S$ (if one exists) is that the maximum of $S$ is an upper bound for $S$ that is a member of $S$, whereas an upper bound for $S$ need not be a member of $S$. The difference between the minimum of $S$ (when it exists) and a lower bound for $S$ is similar. 
+* Another difference between the concept of maximum and the concept of upper bound is that the maximum is unique whenever it exists, but upper bounds are not unique. For example, the single element subset $S = \{0\}\subset \mathbb Q$ has $\max S= 0$, yet every one of $1, 2, 3, \ldots$ is an upper bound for $S$. 
+* By using the condition in @rem-max_negation, it can be shown that if $S$ is unbounded from above then $\max S$ does not exist. By using the analogous condition for the failure of existence of $\min S$, one can show that if $S$ is unbounded from below then $\min S$ does not exist. 
+:::
+
+::: {#exm-non_existence_of_max}
+
+1. Neither of the sets $\mathbb Z$ or $\mathbb Q$ has a maximum and neither of these sets has a minimum. The set $\mathbb N$ has no maximum but $\min \mathbb N = 1$. 
+2. The set 
+\begin{equation*}
+\begin{split}
+    \{n^{((-1)^n)}: n\in \mathbb N\}
+    & = \{1^{-1}, 2, 3^{-1}, 4, 5^{-1}, 6, 7^{-1}, \ldots\}\\
+    & = \left\{1, 2, \frac 13, 4, \frac 15, 6, \frac 17, \ldots\right\}
+\end{split}
+\end{equation*}
+has neither a maximum nor a minimum. 
+:::
+
+The following example...
+
+::: {#exm-no_max_advanced}
+The set 
+\begin{equation*}
+	S = \{r\in \mathbb Q: r\geq 1 \text{ and }r^2\leq 2\}
+\end{equation*}
+satisfies $\min S = 1$. However, $\max S$ does not exist despite the fact that $S$ is bounded above. To verify that $S$ is bounded above, we show by way of contradiction that $2$ is an upper bound for $S$. Accordingly suppose $r\in S$ with $r> 2$. For any such $r$ we have
+\begin{equation*}
+	2^2< r^2 < 2, 
+\end{equation*}
+which is a contradiction. To see that $S$ has no maximum, in view of @rem-max_negation, it suffices to show that for every $r\in S$ there is $s\in S$ for which $s> r$. Accordingly let $r\in S$. Because there are no rational solutions to $r^2 = 2$, we have $r^2< 2$. Define $s = s(r)$ by 
+\begin{equation*}
+	s = \frac{4}{r + \frac 2r}. 
+\end{equation*}
+We proceed to show that $r<s$ and $s^2< 2$ (and thus $r$ cannot be the maximum of $S$). A routine algebraic manipulation shows that the inequality $r<s$ follows from the strict inequality $r^2< 2$. In particular, since $r\geq 1$ we have $1\leq r< s$. To show that $s^2< 2$, first observe that 
+$$
+	\frac{s^2}{16}
+	= \frac{1}{r^2 + 4 + \frac{4}{r^2}}
+	= \frac{r^2}{(r^2 + 2)^2}
+	= f(r^2), 
+$${#eq-s2_16_setup}
+where $f:\mathbb Q\setminus\{-2\}\to \mathbb Q$ is defined by 
+\begin{equation*}
+	f(t) = \frac t{(t + 2)^2}. 
+\end{equation*}
+Next observe that $f$ is increasing on $(0, 2)$. Indeed, if $0< t_1< t_2< 2$ then setting $D = (t_1 + 2)^2(t_2 + 2)^2>0$ we have
+\begin{equation*}
+\begin{split}
+	\frac{t_2}{(t_2 + 2)^2}&  - \frac{t_1}{(t_1 + 2)^2}\\
+	& = \frac 1D\left(t_2\left(t_1^2 + 4t_1 + 4\right) - t_1\left(t_2^2 + 4t_2 + 4\right)\right)\\
+	& = \frac1D\left(t_1t_2\left(t_1 + 4\right) - t_1t_2\left(t_2 + 4\right) + 4(t_2 - t_1)\right)\\
+	& = \frac 1D\left(4(t_2 - t_1) - t_1t_2(t_2 - t_1)\right)\\
+	& = \frac{(t_2 - t_1)\left(4 - t_1t_2\right)}D\\
+	& > 0.
+\end{split}
+\end{equation*}
+Now since $f$ is increasing on $(0, 2)$ and since $r^2<2$ returning to @eq-s2_16_setup we obtain 
+\begin{equation*}
+	\frac{s^2}{16} = f(r^2) < f(2) = \frac 18, 
+\end{equation*}
+from which we deduce that $s^2< 2$. 
+:::
+
+# Suprema and Infima
+
+::: {#def-lub_glb}
+Let $S$ be a nonempty subset of an ordered field $F$. 
+
+1. If $S$ is bounded above, a *least upper bound* for $S$ is any upper bound $M$ for $S$ such that the relation $M\leq M_1$ holds for all upper bounds $M_1$ for $S$. 
+2. If $S$ is bounded below, a *greatest lower bound* for $S$ is any lower bound $m$ for $S$ such that the relation $m_1\leq m$ holds for all lower bounds $m_1$ for $S$. 
+:::
+
+::: {#exr-sup_inf_uniqueness}
+Let $F$ be an ordered field and let $S$ be a nonempty subset of $F$. Prove that if $S$ is bounded above then $S$ has at most one least upper bound. Prove that if $S$ is bounded from below then $S$ has at most one greatest lower bound. 
+:::
+
+In view of @exr-sup_inf_uniqueness, we can make the following definition. 
+
+::: {#def-sup_inf}
+Let $S$ be a nonempty subset of an ordered field $F$. 
+
+1. If $S$ is bounded above and has a least upper bound, then the least upper bound is called the *supremum* of $S$ and is denoted $\sup S$. 
+2. If $S$ is bounded below and has a greatest lower bound, then the greatest lower bound is called the *infimum* of $S$ and is denoted $\inf S$. 
+:::
+
+::: {#exm-max_sup_min_inf}
+If $S$ is a subset of an ordered set $F$ for which $\max S$ exists, then $\sup S = \max S$. Similarly, if $\min S$ exists then $\inf S = \min S$. 
+:::
+
+::: {#exm-N_min_no_max}
+Since $\min \mathbb N  = 1$, @exm-max_sup_min_inf guarantees that $\inf \mathbb N = 1$. Since $\mathbb N$ is unbounded from above, it has ho upper bound and hence no supremum. 
+:::
+
+
+# The Completeness Axiom and Some Consequences
+The advantage that the supremum has over the maximum is that it is easier for the supremum of a set to exist than it is for the maximum of a set to exist. The conditions under which the supremum of a set is guaranteed to exist are specified in *the Completeness Axiom*.
+ 
+
+::: {#def-completeness_axiom}
+An ordered field $F$ is said to satisfy the *completeness axiom* (also known as the *least upper bound property*) if every nonempty subset of $F$ that is bounded above has a least upper bound in $F$. In symbols, for every $\emptyset\neq S\subset F$ that is bounded above, there holds $\sup S\in F$. 
+:::
+
+::: {.callout-note}
+## The Real Numbers
+In this course we assume the existence and uniqueness of an ordered field $\mathbb R$ that that satisfies the completeness axiom and for which $\mathbb Q\subset \mathbb R$. We call $\mathbb R$ the *real numbers*. 
+:::
+
+::: {#exm-interval_sup_infs}
+If $a, b\in \mathbb R$ with $a< b$ then 
+\begin{equation*}
+    \sup[a, b] = \sup[a, b) = \sup(a, b] = \sup(a, b) = b 
+\end{equation*} 
+and 
+\begin{equation*}
+    \inf[a,b] = \inf[a,b) = \inf(a,b] = \inf(a, b) = a. 
+\end{equation*}
+For the sake of completeness, we verify that $b = \sup[a,b)$. The verification of the remaining equalities is left to the reader. First observe that if $x\in [a,b)$ then $x< b$, so $b$ is an upper bound for $[a,b)$. It remains to show that there is no smaller upper bound for $[a,b)$. To do so it suffices to show that if $c\in \mathbb R$ satisfies $c< b$ then $c$ is not an upper bound for $[a,b)$. Accordingly, fix any such $c$ and consider
+\begin{equation*}
+    c' = \frac 12\left(\max\{a, c\} + b\right). 
+\end{equation*}
+Since $b>c$ and $\max\{a, c\}\geq c$ we have
+\begin{equation*}
+    c' > \frac 12\left(\max \{a, c\} + c\right)
+    \geq \frac 12(c + c) = c. 
+\end{equation*}
+Moreover, since $\max\{a,c\}\geq a$ and since $b>a$ we have 
+$$
+    c' \geq \frac12(a + b)\geq \frac 12(a + a) = a. 
+$${#eq-cprime_geq_a}
+Similarly, since $\max\{a, c\}< b$ we have
+$$
+    c' < \frac 12(b +b) = b. 
+$${#eq-cprime_less_b}
+Combining inequalities (-@eq-cprime_geq_a) and (-@eq-cprime_less_b) we find that $c\in [a,b)$. Finally, since $c'$ strictly exceeds $c$ and $c'\in [a,b)$, we deduce that $c$ is not an upper bound for $[a,b)$. 
+:::
+
+::: {#exm-rationals_not_complete}
+## $\mathbb Q$ does not satisfy the completeness axiom. 
+INCOMPLETE
+
+:::
+
+```{.tikz}
+\begin{tikzpicture}[scale=1.2]
+  \draw[thick] (0,0) -- (3,0) node[midway, below] {$a$}
+                     -- (3,2) node[midway, right] {$b$}
+                     -- cycle node[midway, above left] {$c$};
+  \draw (2.7,0) -- (2.7,0.3) -- (3,0.3);
+\end{tikzpicture}
+```
+
+
+less less words

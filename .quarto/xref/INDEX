@@ -22,5 +22,9 @@
   "research.qmd": {
     "research.html": "958a8abc",
     "research.tex": "c55a7e52"
+  },
+  "courses/math352-notes/lecture02.qmd": {
+    "lecture02.html": "d6dd2700",
+    "lecture02.tex": "3c5e33d0"
   }
 }

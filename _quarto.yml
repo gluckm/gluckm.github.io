@@ -16,7 +16,6 @@ website:
             text: Overview
           - href: courses/math352.qmd
             text: "MATH 352: Theory of Calculus"
-      - about.qmd
 
   sidebar:
     - title: "MATH 352"
@@ -28,6 +27,8 @@ website:
           contents:
             - href: courses/math352-notes/lecture01.qmd
               text: "Lecture 1: Fields"
+            - href: courses/math352-notes/lecture02.qmd
+              text: "Lecture 2: Completeness Axiom & the Real Numbers"
 crossref:
   chapters: false
 
@@ -47,3 +48,5 @@ format:
     documentclass: article
     include-in-header:
       - macros.tex
+filters:
+  - tikz
