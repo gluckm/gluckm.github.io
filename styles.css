@@ -55,31 +55,6 @@
   color: #2b6cb0;
 }
 
-/* Ensure any parent paragraph or wrapper around TikZJax spans full page width */
-p:has(div.page),
-div:has(> div.page) {
-  display: block !important;
-  width: 100% !important;
-  text-align: center !important;
-}
-
-/* Center TikZJax diagrams and reserve vertical space */
-div.page:has(> svg) {
-  display: block !important;
-  width: 100% !important;
-  height: auto !important;
-  margin: 1.5em auto !important;
-  text-align: center !important;
-}
-
-div.page > svg {
-  position: relative !important;
-  top: auto !important;
-  left: auto !important;
-  display: inline-block !important;
-  margin: 0 auto !important;
-  overflow: visible !important;
-}
 
 
 

@@ -1,30 +1,30 @@
 {
-  "index.qmd": {
-    "index.html": "6b8de61f",
-    "index.tex": "deac779e"
-  },
-  "about.qmd": {
-    "about.html": "da55506d",
-    "about.tex": "1fce8326"
-  },
   "teaching.qmd": {
-    "teaching.html": "5b5647a6",
-    "teaching.tex": "38004250"
-  },
-  "courses/math352.qmd": {
-    "math352.html": "8f0c6306",
-    "math352.tex": "05311235"
-  },
-  "courses/math352-notes/lecture01.qmd": {
-    "lecture01.html": "e1df0495",
-    "lecture01.tex": "0e43664c"
+    "teaching.html": "6aef3049",
+    "teaching.tex": "f334afbb"
   },
   "research.qmd": {
-    "research.html": "958a8abc",
-    "research.tex": "c55a7e52"
+    "research.html": "ac2f84fe",
+    "research.tex": "4299207b"
+  },
+  "index.qmd": {
+    "index.html": "4a46a3d0",
+    "index.tex": "20cfb6a1"
+  },
+  "about.qmd": {
+    "about.html": "de89c777",
+    "about.tex": "26329351"
   },
   "courses/math352-notes/lecture02.qmd": {
-    "lecture02.html": "d6dd2700",
-    "lecture02.tex": "3c5e33d0"
+    "lecture02.html": "67a02a06",
+    "lecture02.tex": "255ee37f"
+  },
+  "courses/math352-notes/lecture01.qmd": {
+    "lecture01.html": "66ca3072",
+    "lecture01.tex": "b655a16d"
+  },
+  "courses/math352.qmd": {
+    "math352.html": "41f43faa",
+    "math352.tex": "251d1878"
   }
 }

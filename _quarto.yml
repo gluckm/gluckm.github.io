@@ -48,5 +48,3 @@ format:
     documentclass: article
     include-in-header:
       - macros.tex
-filters:
-  - tikz

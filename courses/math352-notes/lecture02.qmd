@@ -1,9 +1,5 @@
 ---
 title: "Lecture 2: Completeness Axiom & the Real Numbers"
-filters:
-  - tikz
-tikz:
-  renderer: tikzjax
 ---
 
 # Overview
@@ -213,15 +209,3 @@ Combining inequalities (-@eq-cprime_geq_a) and (-@eq-cprime_less_b) we find that
 INCOMPLETE
 
 :::
-
-```{.tikz}
-\begin{tikzpicture}[scale=1.2]
-  \draw[thick] (0,0) -- (3,0) node[midway, below] {$a$}
-                     -- (3,2) node[midway, right] {$b$}
-                     -- cycle node[midway, above left] {$c$};
-  \draw (2.7,0) -- (2.7,0.3) -- (3,0.3);
-\end{tikzpicture}
-```
-
-
-less less words

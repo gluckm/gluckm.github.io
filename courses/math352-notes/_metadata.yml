@@ -7,7 +7,7 @@ format:
       - margin=1in
     include-in-header:
       text: |
-        \usepackage{tcolorbox}
+        \usepackage[most]{tcolorbox}
         \definecolor{defaccent}{HTML}{720000}
         \definecolor{thmaccent}{HTML}{1B365D}
         \definecolor{lemaccent}{HTML}{2B6CB0}
