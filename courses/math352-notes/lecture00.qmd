@@ -1,0 +1,150 @@
+---
+title: "Lecture 0: Review (UNDER CONSTRUCTION)"
+---
+
+# Sets and Functions
+
+
+
+# Logic and Negation
+
+$P\implies Q$ is logically equivalent to "if $P$ then $Q$" or "$Q$ whenever $P$". The logical negation of the implication $P\implies Q$ is $P\land(\neg Q)$ 
+
+::: {#exm-logical_negation}
+Write the logical negation of the following statement: For every $M> 0$ there is $N\in \mathbb N$ such that if $n\geq N$ then $a_n> M$. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+(Put in some intermediate steps like rewriting the given statement and/or symbolic manipulation of the rewritten version of the statement.)
+
+There exists $M>0$ such that for every $N\in \mathbb N$ there is $n\geq N$ for which $a_n\leq M$. 
+:::
+
+Hidden occurrences of for all. 
+
+# Proof Techniques
+The vast majority of statements that you will prove are of the form $P\implies Q$ (equivalently of the form "if $P$ then $Q$") for some statments $P$ and $Q$. Example statments of this form are
+
+1. If $n\in \mathbb N$ then $\sum_{i = 1}^n i = \frac{n(n + 1)}2$. 
+2. If $f$ is differentiable at $a$ then $f$ is continous at $a$. 
+3. 
+
+Some standard proof techniques are listed below. 
+
+## Direct Proof
+Assume the validity of $P$ and use the relevant assumptions, definitions and axioms to deduce that $Q$ is also true. 
+
+::: {#exm-direct_proof}
+
+:::
+
+## Proof by Contrapositive
+The contrapositive of the implication $P\implies Q$ is the implication $\neg Q\implies \neg P$. Because the implications $P\implies Q$ and the corresponding contrapositive are logically equivalent, if one proves that $\neg Q\implies \neg P$ then the implication $P\implies Q$ is also proven. 
+
+::: {#exm-easy_proof_by_contrapositive}
+Prove that if $n$ is an integer whose square is even then $n$ is even. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+Suppose $n$ is not even. Since every integer is either even or odd, $n$ is odd. Choose $k\in \mathbb Z$ for which $n = 2k + 1$ and observe that 
+\begin{equation*}
+\begin{split}
+    n^2 
+    & = (2k + 1)^2\\ 
+    & = 4k^2 + 4k + 1\\
+    & = 2m + 1, 
+\end{split}
+\end{equation*}
+where $m=2k^2 + 2k\in \mathbb Z$. In particular $n^2$ is not even. 
+:::
+
+::: {#exm-proof_by_contrapositive}
+Prove that if $x$ is a real number for which $x< \epsilon$ whenever $\epsilon> 0$ then $x = 0$. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+The assertion to be proven is of the form $P\implies Q$, where $P$ is the statement $x< \epsilon$ whenever $\epsilon>0$ and $Q$ is the statement $x \leq 0$. Thus the contrapositive of the assertion to be proven is 
+
+> If $x> 0$ then there is $\epsilon>0$ for which $x\geq \epsilon$. 
+
+Let us prove the given assertion by wy of contrapositive. Suppose $x>0$. Choose $\epsilon = x/2$. For this $x$ and $\epsilon$ we have $0< \epsilon< x$. 
+:::
+
+## Proof by Contradiction
+To prove the implication $P\implies Q$ by way of contradiction, you assume the implication is false (i.e., assume $P$ is true and $Q$ is simultaneously false) and then derive either a logical impossibility such as $1< 0$ or $x\in A\cap A^c$. 
+
+::: {#exm-proof_by_contradiction}
+Prove that $\sqrt 2$ is not a rational number. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+The assertion that $\sqrt 2$ is not a rational number can be rephrased as follows: 
+
+> For every $q\in \mathbb Q$, $q^2\neq 2$. 
+
+To prove this statment by way of contradiction, assume there is $q\in \mathbb Q$ for which $q^2= 2$ and fix any such $q$. Since $q\in \mathbb Q$ there are integers $m, n\in\mathbb Z$ with $n\neq 0$ for which $q = \frac mn$. Moreover, by canceling common factors among $m$ and $n$ if necessary we may assume that $\gcd(m, n) = 1$. Thus, we have 
+$$
+    2 = q^2 = \frac{m^2}{n^2}. 
+$$
+Upon multiplication of this equality by $n^2$ we find that 
+$$
+m^2 = 2n^2
+$${#eq-2_divides_msquared}
+and hence $2|m^2$ (here and throughout the proof we use the notation $a|b$ to indicate that $a$ divides $b$). Since $2$ is prime, and $2|m^2$, we find that 
+$$
+2|m.
+$${#eq-two_divides_m} 
+This equality ensures the existence of $k\in \mathbb Z$ for which $m = 2k$. Fixing any such $k$, then bringing the equality $m = 2k$ back to @eq-2_divides_msquared and simplifying (a factor of $2$ will cancel from both sides) yields
+$$
+    2k^2 = n^2. 
+$$
+This equality implies that $2|n^2$. Again, since $2$ is prime and $2|n^2$, it must be that $2|n$. In view of this fact and in view of (-@eq-two_divides_m), we have shown that $2$ is a common divisor of $m$ and $n$. This contradicts the assumption that $\gcd(m, n) = 1$. 
+:::
+
+## Proof by Mathematical Induction
+Mathematical induction is a technique used to prove that each statement in a collection of statements indexed by $\mathbb N$ is valid. To describe the technique, suppose $P(1), P(2), \ldots$ are statements. First, for the base case, prove that $P(1)$ is true. Then, having proven $P(1)$, assume that $P(k)$ is true for fixed but arbitrary $k\in \mathbb N$ and then prove that $P(k +1)$ is true. The principal of mathematical induction then guarantees that $P(n)$ is true for all $n\in \mathbb N$. 
+
+::: {#exm-proof_by_contradiction}
+Prove that the equality 
+$$
+\sum_{i = 1}^n i = \frac{n(n + 1)}2
+$${#eq-first_n_sum} 
+holds whenever $n\in \mathbb N$. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+We are asked to prove that every statment in the $\mathbb N$-indexed collection of statements $P(1), P(2), \ldots$ is true, where for each $n\in \mathbb N$, $P(n)$ is the assertion that equality (-@eq-first_n_sum) holds. We proceed by way of induction. 
+
+**Base case.** We need to prove $P(1)$ which is that assertion that the equality 
+$$
+\sum_{i = 1}^1i = \frac{1(1 + 1)}2
+$$
+holds. There is virtually no work to be done here since a quick inspection shows that both sides of this equality are equal to $1$. 
+
+**Inductive step.** (Assume that $P(k)$ is true for some fixed but arbitrary $k\in \mathbb N$ and show that $P(k + 1)$ is also true.) 
+
+Let $k\in \mathbb N$ and suppose the equality 
+$$
+\sum_{i = 1}^k i = \frac{k(k + 1)}2
+$${#eq-inductive_hypothesis}
+is valid. We need to show that the equality
+$$
+\sum_{i = 1}^{k + 1} i = \frac{(k + 1)(k + 2)}2
+$$
+is valid. Starting with the sum on the left-hand side of this equality, splitting off the $(k + 1)^{\text{st}}$ summand then using the inductive hypothesis (@eq-inductive_hypothesis) we have
+\begin{equation*}
+\begin{split}
+    \sum_{i = 1}^{k + 1}i 
+    & = \sum_{i = 1}^k i + k + 1\\
+    & = \frac{k(k + 1)}2 + k + 1\\
+    & = (k + 1)\left(\frac k 2 + 1\right)\\
+    & = \frac{(k + 1)(k + 2)}2. 
+\end{split}
+\end{equation*}
+
+:::

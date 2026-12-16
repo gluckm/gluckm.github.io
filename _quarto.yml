@@ -25,6 +25,8 @@ website:
           text: "Course Home"
         - section: "Lecture Notes"
           contents:
+            - href: courses/math352-notes/lecture00.qmd
+              text: "Lecture 0: Review"
             - href: courses/math352-notes/lecture01.qmd
               text: "Lecture 1: Fields"
             - href: courses/math352-notes/lecture02.qmd

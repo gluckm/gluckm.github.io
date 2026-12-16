@@ -26,5 +26,9 @@
   "courses/math352.qmd": {
     "math352.html": "41f43faa",
     "math352.tex": "251d1878"
+  },
+  "courses/math352-notes/lecture00.qmd": {
+    "lecture00.html": "e74a811a",
+    "lecture00.tex": "a0824298"
   }
 }
