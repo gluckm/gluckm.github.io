@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>MATH 352: Theory of Calculus – Mathew Gluck</title>
+<title>MATH 352: Theory of Calculus (UNDER CONSTRUCTION) – Mathew Gluck</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -79,6 +79,35 @@ $$
 $$
 </div>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 
@@ -193,7 +222,8 @@ $$
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">MATH 352: Theory of Calculus</h1>
+<h1 class="title">MATH 352: Theory of Calculus (UNDER CONSTRUCTION)</h1>
+<p class="subtitle lead">Syllabus — Spring 2027</p>
 </div>
 
 
@@ -213,11 +243,341 @@ $$
 <section id="course-information" class="level2">
 <h2 class="anchored" data-anchor-id="course-information">Course Information</h2>
 <ul>
-<li><strong>Term:</strong> Spring 2027</li>
-<li><strong>Schedule:</strong> MWF 10:00 AM – 10:50 AM</li>
-<li><strong>Location:</strong> Room 101</li>
-<li><strong>Office Hours:</strong> Tuesdays &amp; Thursdays, 2:00 PM – 3:30 PM</li>
+<li><strong>Credit Hours:</strong> 3</li>
+<li><strong>Course Modality:</strong> In-person</li>
+<li><strong>Course Portal:</strong> <a href="#">Link to D2L Course</a> <em>(update with your D2L course URL)</em></li>
+<li><strong>Meeting Time and Location:</strong> MWF 10:00–10:50 in ENGR A 220</li>
 </ul>
+</section>
+<section id="instructor-and-contact-information" class="level2">
+<h2 class="anchored" data-anchor-id="instructor-and-contact-information">Instructor and Contact Information</h2>
+<ul>
+<li><strong>Instructor Name:</strong> Mathew Gluck</li>
+<li><strong>E-mail Address:</strong> <a href="mailto:mathew.gluck@siu.edu" class="email">mathew.gluck@siu.edu</a></li>
+<li><strong>Office Location:</strong> NKRS 0391</li>
+<li><strong>Office Hours:</strong> MW 11:00–11:50 and by appointment</li>
+<li><strong>Office Phone:</strong> (618) 453-2121</li>
+</ul>
+<p><strong>Student Engagement Policy.</strong> I will be in my office and available for drop-in meetings during scheduled office hours (see above). Emails will typically be responded to within two business days. The best way to have substantive conversation with me is in person (e.g., in office hours or in the minutes immediately before or immediately after class).</p>
+<hr>
+</section>
+<section id="catalog-description" class="level2">
+<h2 class="anchored" data-anchor-id="catalog-description">Catalog Description</h2>
+<p>An introduction to understanding and writing proofs in mathematical analysis, through a careful study of limits, continuity, the derivative, and the integral.</p>
+<ul>
+<li><strong>Prerequisites:</strong> MATH 302 with C or better.</li>
+</ul>
+<hr>
+</section>
+<section id="student-learning-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="student-learning-outcomes">Student Learning Outcomes</h2>
+<p>This course emphasizes the theoretical and computational approaches to the study of systems of first-order ordinary differential equations. Upon completing the course, you will be able to:</p>
+<ol type="1">
+<li>Determine whether a given system of first-order ODEs, together with prescribed initial data, has a solution. In the case that a solution exists and, independently of whether it is explicitly computable, use visualization techniques (both analytical and computer-based) to deduce qualitative properties of solutions. In the case that a solution exists and is computable, apply suitable analytical techniques to produce an explicit solution.</li>
+<li>Explain all possible qualitative behaviors for solutions to autonomous systems of linear first-order ODEs. Further, you will be able to identify when each behavior occurs.</li>
+<li>For systems of first-order nonlinear ODEs, apply appropriate linearization methods to ascertain qualitative dynamics of solutions to systems of nonlinear ODEs.</li>
+</ol>
+<hr>
+</section>
+<section id="course-materials" class="level2">
+<h2 class="anchored" data-anchor-id="course-materials">Course Materials</h2>
+<section id="required-texts" class="level3">
+<h3 class="anchored" data-anchor-id="required-texts">Required Texts</h3>
+<ul>
+<li><em>Elementary Differential Equations</em>, 10th ed., by Boyce and DiPrima.</li>
+</ul>
+</section>
+<section id="technology-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="technology-requirements">Technology Requirements</h3>
+<p>To do some of the visualization activities you will need either a Google account or enough coding fluency to install and maintain a Jupyter Notebook environment on your personal computing device.</p>
+<hr>
+</section>
+</section>
+<section id="evaluation-grading" class="level2">
+<h2 class="anchored" data-anchor-id="evaluation-grading">Evaluation &amp; Grading</h2>
+<section id="course-assignment-categories" class="level3">
+<h3 class="anchored" data-anchor-id="course-assignment-categories">Course Assignment Categories</h3>
+<ul>
+<li><strong>Quizzes:</strong> With some exceptions, a fifteen-minute, in-class quiz will be administered each week where there is no exam scheduled. The quizzes with the two lowest scores will not be used in the computation of your grade.</li>
+<li><strong>Midterm Exams:</strong> There will be three in-class midterm exams on dates that will be announced. Tentatively, Exam 1 will occur in Week 5, Exam 2 will occur in Week 10, and Exam 3 will occur in Week 16 (see timeline below).</li>
+<li><strong>Final Exam:</strong> The final exam will be a two-hour comprehensive assessment. The date and time of the final exam will be released within four weeks of the start of the semester; see the final exam schedule maintained by the SIU Office of the Registrar.</li>
+</ul>
+</section>
+<section id="grading-scale" class="level3">
+<h3 class="anchored" data-anchor-id="grading-scale">Grading Scale</h3>
+<p>You will be evaluated based on your submissions in each of the three above-described assignment categories (again, submission of written solutions to the suggested HW exercises is not mandatory). The proportion of the overall course points for each assignment type is summarized in <a href="#tbl-weights" class="quarto-xref">Table&nbsp;1</a>.</p>
+<div id="tbl-weights" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Distribution of Points by Assignment Category
+</figcaption>
+<div aria-describedby="tbl-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Assignment Category</th>
+<th style="text-align: center;">Percentage of Total Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Quizzes</td>
+<td style="text-align: center;">25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Midterm Exams</td>
+<td style="text-align: center;">45 (3 <span class="math inline">\(\times\)</span> 15)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Final Exam</td>
+<td style="text-align: center;">30</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The overall percentage of points earned in the course is computed as a weighted sum (using the weights from <a href="#tbl-weights" class="quarto-xref">Table&nbsp;1</a>) of the percentages of points earned in each of the assignment type categories. Letter grades will be assigned based on the overall percentage of points earned according to <a href="#tbl-grades" class="quarto-xref">Table&nbsp;2</a>.</p>
+<div id="tbl-grades" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-grades-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Assignment of Letter Grades Based on Overall Weighted Proportion of Points Earned
+</figcaption>
+<div aria-describedby="tbl-grades-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Letter Grade</th>
+<th style="text-align: center;">Percentage of Points</th>
+<th style="text-align: center;"></th>
+<th style="text-align: center;">Letter Grade</th>
+<th style="text-align: center;">Percentage of Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">100–93</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">C+</td>
+<td style="text-align: center;">79.9–77</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">A-</td>
+<td style="text-align: center;">92.9–90</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">76.9–70</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">B+</td>
+<td style="text-align: center;">89.9–87</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">D+</td>
+<td style="text-align: center;">69.9–67</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">86.9–83</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">66.9–60</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">B-</td>
+<td style="text-align: center;">82.9–80</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">59.9–0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="tentative-course-timeline" class="level2">
+<h2 class="anchored" data-anchor-id="tentative-course-timeline">Tentative Course Timeline</h2>
+<div id="tbl-timeline" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-timeline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Tentative Course Timeline
+</figcaption>
+<div aria-describedby="tbl-timeline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 29%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Week</th>
+<th style="text-align: left;">Dates</th>
+<th style="text-align: left;">Coverage</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">8/17–8/21</td>
+<td style="text-align: left;">Get to know you questionnaire and quiz; §7.2 Review of matrices; Where do systems of ODEs come from?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">8/24–8/28</td>
+<td style="text-align: left;">Solving constant-coefficient linear systems of ODEs—how it ought to work and motivating the computations to come; §7.3 Systems of Linear Algebraic Equations</td>
+<td style="text-align: left;">Quiz 1 Fri. 8/28 at the beginning of class covering §7.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">8/31–9/4</td>
+<td style="text-align: left;">§7.4 Basic Theory of Systems of First-Order Linear Equations; §7.5 Homogeneous Linear Systems with Constant Coefficients</td>
+<td style="text-align: left;">Quiz 2 Fri. 9/4 at the beginning of class covering §7.3–7.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">9/7–9/11</td>
+<td style="text-align: left;">§7.6 Complex Eigenvalues; §7.7 Fundamental Matrices (and matrix exponential)</td>
+<td style="text-align: left;">Labor Day Mon. 9/7*</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">9/14–9/18</td>
+<td style="text-align: left;">Matrix exponential; Exam 1 Q&amp;A</td>
+<td style="text-align: left;">Exam 1 Fri. 9/18 in class</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;">9/21–9/25</td>
+<td style="text-align: left;">§7.9 Repeated Eigenvalues; §7.10 Nonhomogeneous Linear Systems</td>
+<td style="text-align: left;">Quiz 4 Fri. 9/25 at the beginning of class</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: left;">9/28–10/2</td>
+<td style="text-align: left;">§7.10 Nonhomogeneous Linear Systems (continued); Existence and Uniqueness for Nonlinear systems</td>
+<td style="text-align: left;">Fall Break Fri. 10/2*</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: left;">10/5–10/9</td>
+<td style="text-align: left;">§9.1 The Phase Plane: Linear Systems; §9.2 Autonomous systems and Stability</td>
+<td style="text-align: left;">Quiz 5 Fri. 10/9 at the beginning of class</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: left;">10/12–10/16</td>
+<td style="text-align: left;">§9.3 Locally Linear Systems</td>
+<td style="text-align: left;">Quiz 6 Fri. 10/16 at the beginning of class</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: left;">10/19–10/23</td>
+<td style="text-align: left;">§9.4 Competing Species</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: left;">10/26–10/30</td>
+<td style="text-align: left;">Exam 2 Q&amp;A</td>
+<td style="text-align: left;">Exam 2 Fri. 10/30</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">12</td>
+<td style="text-align: left;">11/2–11/6</td>
+<td style="text-align: left;">§9.5 Predator-Prey Models</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">13</td>
+<td style="text-align: left;">11/9–11/13</td>
+<td style="text-align: left;">§9.6 Lyapunov’s Second Method</td>
+<td style="text-align: left;">Veterans Day Wed. 11/11*</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">14</td>
+<td style="text-align: left;">11/16–11/20</td>
+<td style="text-align: left;">§9.7 Periodic Solutions and Limit Cycles; §9.8 Chaos and Strange Attractors</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">15</td>
+<td style="text-align: left;">11/23–11/27</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Thanksgiving break Sat. 11/21–Sun. 11/29*</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">16</td>
+<td style="text-align: left;">11/30–12/4</td>
+<td style="text-align: left;">Exam 3 Q&amp;A; Final Exam Q&amp;A</td>
+<td style="text-align: left;">Exam 3 Wed. 12/2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">17</td>
+<td style="text-align: left;">12/7–12/11</td>
+<td style="text-align: left;">Final Exam Week</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><em>*Indicates university holidays/breaks with no class meetings.</em></p>
+<hr>
+</section>
+<section id="course-policies" class="level2">
+<h2 class="anchored" data-anchor-id="course-policies">Course Policies</h2>
+<section id="inclusive-excellence-and-disability-support-services" class="level3">
+<h3 class="anchored" data-anchor-id="inclusive-excellence-and-disability-support-services">Inclusive Excellence and Disability Support Services</h3>
+<p>SIU contains people from all walks of life. Learning from and working with people who differ from you is an important part of your education in this class, as well as essential preparation for any career. SIU is committed to providing an inclusive and accessible experience for all students. Please inform me about specific accommodations you may have or need at the start of the course. You can also reach out to the Office of Access and Accommodations if needed.</p>
+</section>
+<section id="attendance-policy" class="level3">
+<h3 class="anchored" data-anchor-id="attendance-policy">Attendance Policy</h3>
+<p>Regular class attendance, including showing up prepared and on time, will drastically reduce the effort you must expend to succeed in the course. Make your life easy by coming to class every day. It is your responsibility to be sure that excused absences are documented.</p>
+<p>Students who wish to observe their religious holidays shall notify the faculty member by the tenth day of the semester of the date when they will be absent unless the religious holiday is observed on or before the tenth day of the semester. In such cases, the student shall notify the faculty member at least five days in advance of the date when he/she will be absent. The faculty member shall make every reasonable effort to honor the request, not penalize the student for missing the class, and if an examination or project is due during the absence, give the student an exam or assignment equivalent to the one completed by those students in attendance.</p>
+</section>
+<section id="policy-for-missed-or-late-work" class="level3">
+<h3 class="anchored" data-anchor-id="policy-for-missed-or-late-work">Policy for Missed or Late Work</h3>
+<p>The first two missed quizzes will be used as your dropped quizzes independently of the reason for missing the quizzes. If you must miss more than two quizzes for documented and university-approved reasons (within reason, for example not all quizzes), the additional missed quizzes will be exempted from your grade. If you have a documented excused absence for an exam, I will work with you to find a reasonable alternative accommodation.</p>
+</section>
+<section id="course-mobile-technology-policy" class="level3">
+<h3 class="anchored" data-anchor-id="course-mobile-technology-policy">Course Mobile Technology Policy</h3>
+<p>In-class use of technological devices, including phones and laptops, for activities unrelated to the course is prohibited. If you must use your device for a reason unrelated to the course while in class (e.g., to send or receive a message), please step outside of the classroom to do so.</p>
+</section>
+<section id="technical-support" class="level3">
+<h3 class="anchored" data-anchor-id="technical-support">Technical Support</h3>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>D2L Help Desk
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you are having D2L issues, you can access the SalukiTech Help Desk:</p>
+<ul>
+<li><strong>Phone:</strong> 618-453-5155</li>
+<li><strong>Email:</strong> <a href="mailto:salukitech@siu.edu" class="email">salukitech@siu.edu</a></li>
+</ul>
+</div>
+</div>
+</section>
 </section>
 <section id="syllabus-resources" class="level2">
 <h2 class="anchored" data-anchor-id="syllabus-resources">Syllabus &amp; Resources</h2>

@@ -2,9 +2,9 @@
   {
     "objectID": "courses/math352.html",
     "href": "courses/math352.html",
-    "title": "MATH 352: Theory of Calculus",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
     "section": "",
-    "text": "Term: Spring 2027\nSchedule: MWF 10:00 AM – 10:50 AM\nLocation: Room 101\nOffice Hours: Tuesdays & Thursdays, 2:00 PM – 3:30 PM",
+    "text": "Credit Hours: 3\nCourse Modality: In-person\nCourse Portal: Link to D2L Course (update with your D2L course URL)\nMeeting Time and Location: MWF 10:00–10:50 in ENGR A 220",
     "crumbs": [
       "Course Home"
     ]
@@ -12,9 +12,79 @@
   {
     "objectID": "courses/math352.html#course-information",
     "href": "courses/math352.html#course-information",
-    "title": "MATH 352: Theory of Calculus",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
     "section": "",
-    "text": "Term: Spring 2027\nSchedule: MWF 10:00 AM – 10:50 AM\nLocation: Room 101\nOffice Hours: Tuesdays & Thursdays, 2:00 PM – 3:30 PM",
+    "text": "Credit Hours: 3\nCourse Modality: In-person\nCourse Portal: Link to D2L Course (update with your D2L course URL)\nMeeting Time and Location: MWF 10:00–10:50 in ENGR A 220",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#instructor-and-contact-information",
+    "href": "courses/math352.html#instructor-and-contact-information",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Instructor and Contact Information",
+    "text": "Instructor and Contact Information\n\nInstructor Name: Mathew Gluck\nE-mail Address: mathew.gluck@siu.edu\nOffice Location: NKRS 0391\nOffice Hours: MW 11:00–11:50 and by appointment\nOffice Phone: (618) 453-2121\n\nStudent Engagement Policy. I will be in my office and available for drop-in meetings during scheduled office hours (see above). Emails will typically be responded to within two business days. The best way to have substantive conversation with me is in person (e.g., in office hours or in the minutes immediately before or immediately after class).",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#catalog-description",
+    "href": "courses/math352.html#catalog-description",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Catalog Description",
+    "text": "Catalog Description\nAn introduction to understanding and writing proofs in mathematical analysis, through a careful study of limits, continuity, the derivative, and the integral.\n\nPrerequisites: MATH 302 with C or better.",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#student-learning-outcomes",
+    "href": "courses/math352.html#student-learning-outcomes",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Student Learning Outcomes",
+    "text": "Student Learning Outcomes\nThis course emphasizes the theoretical and computational approaches to the study of systems of first-order ordinary differential equations. Upon completing the course, you will be able to:\n\nDetermine whether a given system of first-order ODEs, together with prescribed initial data, has a solution. In the case that a solution exists and, independently of whether it is explicitly computable, use visualization techniques (both analytical and computer-based) to deduce qualitative properties of solutions. In the case that a solution exists and is computable, apply suitable analytical techniques to produce an explicit solution.\nExplain all possible qualitative behaviors for solutions to autonomous systems of linear first-order ODEs. Further, you will be able to identify when each behavior occurs.\nFor systems of first-order nonlinear ODEs, apply appropriate linearization methods to ascertain qualitative dynamics of solutions to systems of nonlinear ODEs.",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#course-materials",
+    "href": "courses/math352.html#course-materials",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Course Materials",
+    "text": "Course Materials\n\nRequired Texts\n\nElementary Differential Equations, 10th ed., by Boyce and DiPrima.\n\n\n\nTechnology Requirements\nTo do some of the visualization activities you will need either a Google account or enough coding fluency to install and maintain a Jupyter Notebook environment on your personal computing device.",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#evaluation-grading",
+    "href": "courses/math352.html#evaluation-grading",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Evaluation & Grading",
+    "text": "Evaluation & Grading\n\nCourse Assignment Categories\n\nQuizzes: With some exceptions, a fifteen-minute, in-class quiz will be administered each week where there is no exam scheduled. The quizzes with the two lowest scores will not be used in the computation of your grade.\nMidterm Exams: There will be three in-class midterm exams on dates that will be announced. Tentatively, Exam 1 will occur in Week 5, Exam 2 will occur in Week 10, and Exam 3 will occur in Week 16 (see timeline below).\nFinal Exam: The final exam will be a two-hour comprehensive assessment. The date and time of the final exam will be released within four weeks of the start of the semester; see the final exam schedule maintained by the SIU Office of the Registrar.\n\n\n\nGrading Scale\nYou will be evaluated based on your submissions in each of the three above-described assignment categories (again, submission of written solutions to the suggested HW exercises is not mandatory). The proportion of the overall course points for each assignment type is summarized in Table 1.\n\n\n\nTable 1: Distribution of Points by Assignment Category\n\n\n\n\n\nAssignment Category\nPercentage of Total Points\n\n\n\n\nQuizzes\n25\n\n\nMidterm Exams\n45 (3 \\(\\times\\) 15)\n\n\nFinal Exam\n30\n\n\n\n\n\n\nThe overall percentage of points earned in the course is computed as a weighted sum (using the weights from Table 1) of the percentages of points earned in each of the assignment type categories. Letter grades will be assigned based on the overall percentage of points earned according to Table 2.\n\n\n\nTable 2: Assignment of Letter Grades Based on Overall Weighted Proportion of Points Earned\n\n\n\n\n\n\n\n\n\n\n\n\nLetter Grade\nPercentage of Points\n\nLetter Grade\nPercentage of Points\n\n\n\n\nA\n100–93\n\nC+\n79.9–77\n\n\nA-\n92.9–90\n\nC\n76.9–70\n\n\nB+\n89.9–87\n\nD+\n69.9–67\n\n\nB\n86.9–83\n\nD\n66.9–60\n\n\nB-\n82.9–80\n\nF\n59.9–0",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#tentative-course-timeline",
+    "href": "courses/math352.html#tentative-course-timeline",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Tentative Course Timeline",
+    "text": "Tentative Course Timeline\n\n\n\nTable 3: Tentative Course Timeline\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDates\nCoverage\nNotes\n\n\n\n\n1\n8/17–8/21\nGet to know you questionnaire and quiz; §7.2 Review of matrices; Where do systems of ODEs come from?\n\n\n\n2\n8/24–8/28\nSolving constant-coefficient linear systems of ODEs—how it ought to work and motivating the computations to come; §7.3 Systems of Linear Algebraic Equations\nQuiz 1 Fri. 8/28 at the beginning of class covering §7.2\n\n\n3\n8/31–9/4\n§7.4 Basic Theory of Systems of First-Order Linear Equations; §7.5 Homogeneous Linear Systems with Constant Coefficients\nQuiz 2 Fri. 9/4 at the beginning of class covering §7.3–7.4\n\n\n4\n9/7–9/11\n§7.6 Complex Eigenvalues; §7.7 Fundamental Matrices (and matrix exponential)\nLabor Day Mon. 9/7*\n\n\n5\n9/14–9/18\nMatrix exponential; Exam 1 Q&A\nExam 1 Fri. 9/18 in class\n\n\n6\n9/21–9/25\n§7.9 Repeated Eigenvalues; §7.10 Nonhomogeneous Linear Systems\nQuiz 4 Fri. 9/25 at the beginning of class\n\n\n7\n9/28–10/2\n§7.10 Nonhomogeneous Linear Systems (continued); Existence and Uniqueness for Nonlinear systems\nFall Break Fri. 10/2*\n\n\n8\n10/5–10/9\n§9.1 The Phase Plane: Linear Systems; §9.2 Autonomous systems and Stability\nQuiz 5 Fri. 10/9 at the beginning of class\n\n\n9\n10/12–10/16\n§9.3 Locally Linear Systems\nQuiz 6 Fri. 10/16 at the beginning of class\n\n\n10\n10/19–10/23\n§9.4 Competing Species\n\n\n\n11\n10/26–10/30\nExam 2 Q&A\nExam 2 Fri. 10/30\n\n\n12\n11/2–11/6\n§9.5 Predator-Prey Models\n\n\n\n13\n11/9–11/13\n§9.6 Lyapunov’s Second Method\nVeterans Day Wed. 11/11*\n\n\n14\n11/16–11/20\n§9.7 Periodic Solutions and Limit Cycles; §9.8 Chaos and Strange Attractors\n\n\n\n15\n11/23–11/27\n\nThanksgiving break Sat. 11/21–Sun. 11/29*\n\n\n16\n11/30–12/4\nExam 3 Q&A; Final Exam Q&A\nExam 3 Wed. 12/2\n\n\n17\n12/7–12/11\nFinal Exam Week\n\n\n\n\n\n\n\n*Indicates university holidays/breaks with no class meetings.",
+    "crumbs": [
+      "Course Home"
+    ]
+  },
+  {
+    "objectID": "courses/math352.html#course-policies",
+    "href": "courses/math352.html#course-policies",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
+    "section": "Course Policies",
+    "text": "Course Policies\n\nInclusive Excellence and Disability Support Services\nSIU contains people from all walks of life. Learning from and working with people who differ from you is an important part of your education in this class, as well as essential preparation for any career. SIU is committed to providing an inclusive and accessible experience for all students. Please inform me about specific accommodations you may have or need at the start of the course. You can also reach out to the Office of Access and Accommodations if needed.\n\n\nAttendance Policy\nRegular class attendance, including showing up prepared and on time, will drastically reduce the effort you must expend to succeed in the course. Make your life easy by coming to class every day. It is your responsibility to be sure that excused absences are documented.\nStudents who wish to observe their religious holidays shall notify the faculty member by the tenth day of the semester of the date when they will be absent unless the religious holiday is observed on or before the tenth day of the semester. In such cases, the student shall notify the faculty member at least five days in advance of the date when he/she will be absent. The faculty member shall make every reasonable effort to honor the request, not penalize the student for missing the class, and if an examination or project is due during the absence, give the student an exam or assignment equivalent to the one completed by those students in attendance.\n\n\nPolicy for Missed or Late Work\nThe first two missed quizzes will be used as your dropped quizzes independently of the reason for missing the quizzes. If you must miss more than two quizzes for documented and university-approved reasons (within reason, for example not all quizzes), the additional missed quizzes will be exempted from your grade. If you have a documented excused absence for an exam, I will work with you to find a reasonable alternative accommodation.\n\n\nCourse Mobile Technology Policy\nIn-class use of technological devices, including phones and laptops, for activities unrelated to the course is prohibited. If you must use your device for a reason unrelated to the course while in class (e.g., to send or receive a message), please step outside of the classroom to do so.\n\n\nTechnical Support\n\n\n\n\n\n\nNoteD2L Help Desk\n\n\n\nIf you are having D2L issues, you can access the SalukiTech Help Desk:\n\nPhone: 618-453-5155\nEmail: salukitech@siu.edu",
     "crumbs": [
       "Course Home"
     ]
@@ -22,7 +92,7 @@
   {
     "objectID": "courses/math352.html#syllabus-resources",
     "href": "courses/math352.html#syllabus-resources",
-    "title": "MATH 352: Theory of Calculus",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
     "section": "Syllabus & Resources",
     "text": "Syllabus & Resources\n\nCourse Syllabus (optional link once you add a PDF)",
     "crumbs": [
@@ -32,7 +102,7 @@
   {
     "objectID": "courses/math352.html#schedule-lecture-notes",
     "href": "courses/math352.html#schedule-lecture-notes",
-    "title": "MATH 352: Theory of Calculus",
+    "title": "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)",
     "section": "Schedule & Lecture Notes",
     "text": "Schedule & Lecture Notes\n\n\n\nWeek\nTopic\nMaterials\n\n\n\n\n1\nIntroduction & Review\nLecture 1 Notes\n\n\n2\nCore Concepts\nLecture 2 Notes",
     "crumbs": [

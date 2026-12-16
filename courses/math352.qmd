@@ -1,15 +1,149 @@
 ---
-title: "MATH 352: Theory of Calculus"
+title: "MATH 352: Theory of Calculus (UNDER CONSTRUCTION)"
+subtitle: "Syllabus — Spring 2027"
 ---
 
 ## Course Information
-* **Term:** Spring 2027
-* **Schedule:** MWF 10:00 AM – 10:50 AM
-* **Location:** Room 101
-* **Office Hours:** Tuesdays & Thursdays, 2:00 PM – 3:30 PM
+
+* **Credit Hours:** 3
+* **Course Modality:** In-person
+* **Course Portal:** [Link to D2L Course](#) *(update with your D2L course URL)*
+* **Meeting Time and Location:** MWF 10:00–10:50 in ENGR A 220
+
+## Instructor and Contact Information
+
+* **Instructor Name:** Mathew Gluck
+* **E-mail Address:** <mathew.gluck@siu.edu>
+* **Office Location:** NKRS 0391
+* **Office Hours:** MW 11:00–11:50 and by appointment
+* **Office Phone:** (618) 453-2121
+
+**Student Engagement Policy.** I will be in my office and available for drop-in meetings during scheduled office hours (see above). Emails will typically be responded to within two business days. The best way to have substantive conversation with me is in person (e.g., in office hours or in the minutes immediately before or immediately after class).
+
+---
+
+## Catalog Description
+
+An introduction to understanding and writing proofs in mathematical analysis, through a careful study of limits, continuity, the derivative, and the integral.
+
+* **Prerequisites:** MATH 302 with C or better.
+
+---
+
+## Student Learning Outcomes
+
+This course emphasizes the theoretical and computational approaches to the study of systems of first-order ordinary differential equations. Upon completing the course, you will be able to:
+
+1. Determine whether a given system of first-order ODEs, together with prescribed initial data, has a solution. In the case that a solution exists and, independently of whether it is explicitly computable, use visualization techniques (both analytical and computer-based) to deduce qualitative properties of solutions. In the case that a solution exists and is computable, apply suitable analytical techniques to produce an explicit solution.
+2. Explain all possible qualitative behaviors for solutions to autonomous systems of linear first-order ODEs. Further, you will be able to identify when each behavior occurs.
+3. For systems of first-order nonlinear ODEs, apply appropriate linearization methods to ascertain qualitative dynamics of solutions to systems of nonlinear ODEs.
+
+---
+
+## Course Materials
+
+### Required Texts
+* *Elementary Differential Equations*, 10th ed., by Boyce and DiPrima.
+
+### Technology Requirements
+To do some of the visualization activities you will need either a Google account or enough coding fluency to install and maintain a Jupyter Notebook environment on your personal computing device.
+
+---
+
+## Evaluation & Grading
+
+### Course Assignment Categories
+
+* **Quizzes:** With some exceptions, a fifteen-minute, in-class quiz will be administered each week where there is no exam scheduled. The quizzes with the two lowest scores will not be used in the computation of your grade.
+* **Midterm Exams:** There will be three in-class midterm exams on dates that will be announced. Tentatively, Exam 1 will occur in Week 5, Exam 2 will occur in Week 10, and Exam 3 will occur in Week 16 (see timeline below).
+* **Final Exam:** The final exam will be a two-hour comprehensive assessment. The date and time of the final exam will be released within four weeks of the start of the semester; see the final exam schedule maintained by the SIU Office of the Registrar.
+
+### Grading Scale
+
+You will be evaluated based on your submissions in each of the three above-described assignment categories (again, submission of written solutions to the suggested HW exercises is not mandatory). The proportion of the overall course points for each assignment type is summarized in @tbl-weights.
+
+| Assignment Category | Percentage of Total Points |
+| :--- | :---: |
+| Quizzes | 25 |
+| Midterm Exams | 45 (3 $\times$ 15) |
+| Final Exam | 30 |
+
+: Distribution of Points by Assignment Category {#tbl-weights}
+
+The overall percentage of points earned in the course is computed as a weighted sum (using the weights from @tbl-weights) of the percentages of points earned in each of the assignment type categories. Letter grades will be assigned based on the overall percentage of points earned according to @tbl-grades.
+
+| Letter Grade | Percentage of Points | | Letter Grade | Percentage of Points |
+| :---: | :---: | :---: | :---: | :---: |
+| A | 100–93 | | C+ | 79.9–77 |
+| A- | 92.9–90 | | C | 76.9–70 |
+| B+ | 89.9–87 | | D+ | 69.9–67 |
+| B | 86.9–83 | | D | 66.9–60 |
+| B- | 82.9–80 | | F | 59.9–0 |
+
+: Assignment of Letter Grades Based on Overall Weighted Proportion of Points Earned {#tbl-grades}
+
+---
+
+## Tentative Course Timeline
+
+| Week | Dates | Coverage | Notes |
+| :---: | :--- | :--- | :--- |
+| 1 | 8/17–8/21 | Get to know you questionnaire and quiz; §7.2 Review of matrices; Where do systems of ODEs come from? | |
+| 2 | 8/24–8/28 | Solving constant-coefficient linear systems of ODEs—how it ought to work and motivating the computations to come; §7.3 Systems of Linear Algebraic Equations | Quiz 1 Fri. 8/28 at the beginning of class covering §7.2 |
+| 3 | 8/31–9/4 | §7.4 Basic Theory of Systems of First-Order Linear Equations; §7.5 Homogeneous Linear Systems with Constant Coefficients | Quiz 2 Fri. 9/4 at the beginning of class covering §7.3–7.4 |
+| 4 | 9/7–9/11 | §7.6 Complex Eigenvalues; §7.7 Fundamental Matrices (and matrix exponential) | Labor Day Mon. 9/7* |
+| 5 | 9/14–9/18 | Matrix exponential; Exam 1 Q&A | Exam 1 Fri. 9/18 in class |
+| 6 | 9/21–9/25 | §7.9 Repeated Eigenvalues; §7.10 Nonhomogeneous Linear Systems | Quiz 4 Fri. 9/25 at the beginning of class |
+| 7 | 9/28–10/2 | §7.10 Nonhomogeneous Linear Systems (continued); Existence and Uniqueness for Nonlinear systems | Fall Break Fri. 10/2* |
+| 8 | 10/5–10/9 | §9.1 The Phase Plane: Linear Systems; §9.2 Autonomous systems and Stability | Quiz 5 Fri. 10/9 at the beginning of class |
+| 9 | 10/12–10/16 | §9.3 Locally Linear Systems | Quiz 6 Fri. 10/16 at the beginning of class |
+| 10 | 10/19–10/23 | §9.4 Competing Species | |
+| 11 | 10/26–10/30 | Exam 2 Q&A | Exam 2 Fri. 10/30 |
+| 12 | 11/2–11/6 | §9.5 Predator-Prey Models | |
+| 13 | 11/9–11/13 | §9.6 Lyapunov’s Second Method | Veterans Day Wed. 11/11* |
+| 14 | 11/16–11/20 | §9.7 Periodic Solutions and Limit Cycles; §9.8 Chaos and Strange Attractors | |
+| 15 | 11/23–11/27 | | Thanksgiving break Sat. 11/21–Sun. 11/29* |
+| 16 | 11/30–12/4 | Exam 3 Q&A; Final Exam Q&A | Exam 3 Wed. 12/2 |
+| 17 | 12/7–12/11 | Final Exam Week | |
+
+: Tentative Course Timeline {#tbl-timeline}
+
+*\*Indicates university holidays/breaks with no class meetings.*
+
+---
+
+## Course Policies
+
+### Inclusive Excellence and Disability Support Services
+SIU contains people from all walks of life. Learning from and working with people who differ from you is an important part of your education in this class, as well as essential preparation for any career. SIU is committed to providing an inclusive and accessible experience for all students. Please inform me about specific accommodations you may have or need at the start of the course. You can also reach out to the Office of Access and Accommodations if needed.
+
+### Attendance Policy
+Regular class attendance, including showing up prepared and on time, will drastically reduce the effort you must expend to succeed in the course. Make your life easy by coming to class every day. It is your responsibility to be sure that excused absences are documented.
+
+Students who wish to observe their religious holidays shall notify the faculty member by the tenth day of the semester of the date when they will be absent unless the religious holiday is observed on or before the tenth day of the semester. In such cases, the student shall notify the faculty member at least five days in advance of the date when he/she will be absent. The faculty member shall make every reasonable effort to honor the request, not penalize the student for missing the class, and if an examination or project is due during the absence, give the student an exam or assignment equivalent to the one completed by those students in attendance.
+
+### Policy for Missed or Late Work
+The first two missed quizzes will be used as your dropped quizzes independently of the reason for missing the quizzes. If you must miss more than two quizzes for documented and university-approved reasons (within reason, for example not all quizzes), the additional missed quizzes will be exempted from your grade. If you have a documented excused absence for an exam, I will work with you to find a reasonable alternative accommodation.
+
+### Course Mobile Technology Policy
+In-class use of technological devices, including phones and laptops, for activities unrelated to the course is prohibited. If you must use your device for a reason unrelated to the course while in class (e.g., to send or receive a message), please step outside of the classroom to do so.
+
+### Technical Support
+::: {.callout-note icon="false"}
+## D2L Help Desk
+If you are having D2L issues, you can access the SalukiTech Help Desk:
+
+* **Phone:** 618-453-5155
+* **Email:** <salukitech@siu.edu>
+:::
 
 ## Syllabus & Resources
 * [Course Syllabus](syllabus.pdf) *(optional link once you add a PDF)*
+
+
+
+
+
 
 ## Schedule & Lecture Notes
 
