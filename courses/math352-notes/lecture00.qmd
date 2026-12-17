@@ -2,11 +2,140 @@
 title: "Lecture 0: Review (UNDER CONSTRUCTION)"
 ---
 
+This course emphasizes the development of mathematical reasoning and proof-writing skills. In order to become fluent in writing proofs you will need to understand some basic concepts from logic and some basic proof techniques. This lecture is a review of these concepts and techniques.
+
 # Sets and Functions
 
-test push 2
+INCOMPLETE. 
 
 # Logic and Negation
+
+In my experience, negating logical statements is among the most difficult skills for students to master. The following exercises, presented in increasing order of difficulty, are designed to help you develop this skill.
+
+## Level 1: Simple Statements
+
+::: {#exm-logical_negation_level1}
+Write the logical negation of each of the following statements
+
+1. Today is Tuesday. 
+2. The car is not blue. 
+3. $x> 5$. 
+4. $\pi$ is a rational number. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+1. Today is not Tuesday.
+2. The car is blue.
+3. $x\leq 5$.
+4. $\pi$ is not a rational number.
+:::
+
+## Level 2: Compound Statements (involving "all", "some" or "no")
+
+::: {#exm-logical_negation_level2}
+Write the logical negation of each of the following statements
+
+1. All cats purr. 
+2. Some students wear glasses. 
+3. No prime number is even. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+1. Since the negation of $\forall$ is $\exists$, the negation of the given statement is: There is a cat that does not purr.
+2. The given statement is equivalently expressed as *There exists a student that wears glasses*. Since the logical negation of $\exists$ is $\forall$, the negation of the given statement is: For all students, it is not the case that they wear glasses. We can clean up the wording a bit to make it sound smoother: There are no students who wear glasses.
+3. The given statement is equivalently expressed as *For every prime number $p$, $p$ is not even*. Since the logical negation of $\forall$ is $\exists$, the negation of the given statement is: There exists a prime number that is even.
+:::
+
+## Level 3: Compund Statements (involving "and" or "if-then")
+
+::: {#exm-logical_negation_level3}
+Write the logical negation of each of the following statements
+
+1. It is raining and it is cold. 
+2. I will pass the exam or I will study hard.
+3. If it snows then campus is closed. 
+4. If $x> 0$ then $x^2> 0$.
+
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+1. Since the negation of $P \land Q$ is $\neg P \lor \neg Q$, the negation of the given statement is: Either it is not raining or it is not cold (or both).
+2. Since the negation of $P \lor Q$ is $\neg P \land \neg Q$, the negation of the given statement is: I will not pass the exam and I will not study hard.
+3. Since the negation of $P \implies Q$ is $P \land \neg Q$, the negation of the given statement is: It is possible that it snows and yet campus is not closed.
+4. Since the negation of $P \implies Q$ is $P \land \neg Q$, the negation of the given statement is: $x> 0$ and $x^2\leq 0$.
+:::
+
+## Level 4: Statements with multiple quantifiers
+Since the examples in this section are more complicated than those in the previous sections, we will split each example into its own environment. 
+
+::: {#exm-logical_negation_level4_1}
+Write the logical negation of the following statements: *For every integer $n$, there exists an integer $m$ such that $n + m = 0$*. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+Here we use both the fact that the negation of $\forall$ is $\exists$ and the fact that the negation of $\exists$ is $\forall$. The negation of the given statement is: There is an integer $n$ such that for all integers $m$, $n + m \neq 0$.
+:::
+
+::: {#exm-logical_negation_level4_2}
+Write the logical negation of the following statement: *There is a person who likes every flavor of ice cream*.  
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+As in the solution to @exm-logical_negation_level4_1, we use both the fact that the negation of $\forall$ is $\exists$ and the fact that the negation of $\exists$ is $\forall$ to find that the negation of the given statement is: *There is an integer $n$ such that for all integers $m$, $n + m \neq 0$*.
+:::
+
+::: {#exm-logical_negation_level4_3}
+Write the logical negation of the following statement: *If $x$ and $y$ are rational numbers for which $x< y$ then $x^2< y^2$*. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+The given statement can be rewritten as: *for every pair of rational numbers $x$ and $y$, if $x< y$ then $x^2< y^2$*. Since the negation of $\forall$ is $\exists$, and since the negation of $P\implies Q$ is $P\land(\neg Q)$, the negation of the given statement is: There exist rational numbers $x$ and $y$ such that $x < y$ but $x^2 \geq y^2$.
+:::
+
+## Level 5: Nested Conditionals and Compound Quantifiers
+
+::: {#exm-logical_negation_level5_1}
+Write the logical negation of each of the following statement: If a function is differentiable then it is continuous and its graph has no corners.
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+The given statement is of the form $P\implies (Q\land R)$. The negation of this statement is $\neg(P\implies (Q\land R))$, which is logically equivalent to $P\land(\neg(Q\land R))$. Therefore, the negation of the given statement is: There is a function that is differentiable but either it is not continuous or its graph has corners.
+:::
+
+::: {#exm-logical_negation_level5_2}
+Write the logical negation of the following statement: If it rains and the game is cancelled then we will either go the movies or stay home. 
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+The given statement is of the form $(P\land Q)\implies (R\lor S)$. The negation of this statement is $(P\land Q)\land\neg(R\lor S)$, which is logically equivalent to $(P\land Q)\land(\neg R\land \neg S)$. Therefore, the negation of the given statement is: It is possible that it rains and the game is cancelled but we will neither go to the movies nor stay home. 
+:::
+
+::: {#exm-logical_negation_level5_3}
+Write the logical negation of the following statement: For every $\epsilon> 0$ there is $\delta> 0$ such that if $|x - a|< \delta$ then $|f(x) - L|< \epsilon$.
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+The given statement is of the form $\forall \epsilon > 0, \exists \delta > 0 : (|x - a| < \delta \implies |f(x) - L| < \epsilon)$, so the negation of this statement is $\exists \epsilon > 0 : \forall \delta > 0, \exists x : (|x - a| < \delta \land |f(x) - L| \geq \epsilon)$. Therefore, the negation of the given statement is: There is $\epsilon> 0$ such that for every $\delta> 0$ there is $x$ for which $|x - a|< \delta$ but $|f(x) - L|\geq \epsilon$.
+:::
+
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+1. The given statement is of the form $P\implies (Q\land R)$. The negation of this statement is $\neg(P\implies (Q\land R))$, which is logically equivalent to $P\land(\neg(Q\land R))$. Therefore, the negation of the given statement is: There is a function that is differentiable but either it is not continuous or its graph has corners.
+2. The given statement is of the form $(P\land Q)\implies (R\lor S)$. The negation of this statement is $(P\land Q)\land\neg(R\lor S)$, which is logically equivalent to $(P\land Q)\land(\neg R\land \neg S)$. Therefore, the negation of the given statement is: It is possible that it rains and the game is cancelled but we will neither go to the movies nor stay home. 
+3. The given statement is of the form $\forall \epsilon > 0, \exists \delta > 0 : (|x - a| < \delta \implies |f(x) - L| < \epsilon)$, so the negation of this statement is $\exists \epsilon > 0 : \forall \delta > 0, \exists x : (|x - a| < \delta \land |f(x) - L| \geq \epsilon)$. Therefore, the negation of the given statement is: There is $\epsilon> 0$ such that for every $\delta> 0$ there is $x$ for which $|x - a|< \delta$ but $|f(x) - L|\geq \epsilon$.
+:::
+
+
 
 $P\implies Q$ is logically equivalent to "if $P$ then $Q$" or "$Q$ whenever $P$". The logical negation of the implication $P\implies Q$ is $P\land(\neg Q)$ 
 
@@ -76,6 +205,15 @@ Let us prove the given assertion by wy of contrapositive. Suppose $x>0$. Choose 
 ## Proof by Contradiction
 To prove the implication $P\implies Q$ by way of contradiction, you assume the implication is false (i.e., assume $P$ is true and $Q$ is simultaneously false) and then derive either a logical impossibility such as $1< 0$ or $x\in A\cap A^c$. 
 
+::: {#exm-proof_by_contradiction1}
+Prove that the equation $x^2 + y^2 = 3$ has no solutions in integers $x$ and $y$.
+:::
+
+::: {.callout-tip collapse="false" icon="false"}
+## Solution
+INCOMPLETE
+:::
+
 ::: {#exm-proof_by_contradiction}
 Prove that $\sqrt 2$ is not a rational number. 
 :::
@@ -105,10 +243,11 @@ $$
 This equality implies that $2|n^2$. Again, since $2$ is prime and $2|n^2$, it must be that $2|n$. In view of this fact and in view of (-@eq-two_divides_m), we have shown that $2$ is a common divisor of $m$ and $n$. This contradicts the assumption that $\gcd(m, n) = 1$. 
 :::
 
+
 ## Proof by Mathematical Induction
 Mathematical induction is a technique used to prove that each statement in a collection of statements indexed by $\mathbb N$ is valid. To describe the technique, suppose $P(1), P(2), \ldots$ are statements. First, for the base case, prove that $P(1)$ is true. Then, having proven $P(1)$, assume that $P(k)$ is true for fixed but arbitrary $k\in \mathbb N$ and then prove that $P(k +1)$ is true. The principal of mathematical induction then guarantees that $P(n)$ is true for all $n\in \mathbb N$. 
 
-::: {#exm-proof_by_contradiction}
+::: {#exm-proof_by_induction}
 Prove that the equality 
 $$
 \sum_{i = 1}^n i = \frac{n(n + 1)}2

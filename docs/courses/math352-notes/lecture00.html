@@ -239,15 +239,24 @@ window.Quarto = {
 </header>
 
 
+<p>This course emphasizes the development of mathematical reasoning and proof-writing skills. In order to become fluent in writing proofs you will need to understand some basic concepts from logic and some basic proof techniques. This lecture is a review of these concepts and techniques.</p>
 <section id="sets-and-functions" class="level1">
 <h1>Sets and Functions</h1>
-<p>test push 2</p>
+<p>INCOMPLETE.</p>
 </section>
 <section id="logic-and-negation" class="level1">
 <h1>Logic and Negation</h1>
-<p><span class="math inline">\(P\implies Q\)</span> is logically equivalent to “if <span class="math inline">\(P\)</span> then <span class="math inline">\(Q\)</span>” or “<span class="math inline">\(Q\)</span> whenever <span class="math inline">\(P\)</span>”. The logical negation of the implication <span class="math inline">\(P\implies Q\)</span> is <span class="math inline">\(P\land(\neg Q)\)</span></p>
-<div id="exm-logical_negation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1</strong></span> Write the logical negation of the following statement: For every <span class="math inline">\(M&gt; 0\)</span> there is <span class="math inline">\(N\in \mathbb N\)</span> such that if <span class="math inline">\(n\geq N\)</span> then <span class="math inline">\(a_n&gt; M\)</span>.</p>
+<p>In my experience, negating logical statements is among the most difficult skills for students to master. The following exercises, presented in increasing order of difficulty, are designed to help you develop this skill.</p>
+<section id="level-1-simple-statements" class="level2">
+<h2 class="anchored" data-anchor-id="level-1-simple-statements">Level 1: Simple Statements</h2>
+<div id="exm-logical_negation_level1" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1</strong></span> Write the logical negation of each of the following statements</p>
+<ol type="1">
+<li>Today is Tuesday.</li>
+<li>The car is not blue.</li>
+<li><span class="math inline">\(x&gt; 5\)</span>.</li>
+<li><span class="math inline">\(\pi\)</span> is a rational number.</li>
+</ol>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
@@ -261,12 +270,243 @@ window.Quarto = {
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
+<ol type="1">
+<li>Today is not Tuesday.</li>
+<li>The car is blue.</li>
+<li><span class="math inline">\(x\leq 5\)</span>.</li>
+<li><span class="math inline">\(\pi\)</span> is not a rational number.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="level-2-compound-statements-involving-all-some-or-no" class="level2">
+<h2 class="anchored" data-anchor-id="level-2-compound-statements-involving-all-some-or-no">Level 2: Compound Statements (involving “all”, “some” or “no”)</h2>
+<div id="exm-logical_negation_level2" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2</strong></span> Write the logical negation of each of the following statements</p>
+<ol type="1">
+<li>All cats purr.</li>
+<li>Some students wear glasses.</li>
+<li>No prime number is even.</li>
+</ol>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Since the negation of <span class="math inline">\(\forall\)</span> is <span class="math inline">\(\exists\)</span>, the negation of the given statement is: There is a cat that does not purr.</li>
+<li>The given statement is equivalently expressed as <em>There exists a student that wears glasses</em>. Since the logical negation of <span class="math inline">\(\exists\)</span> is <span class="math inline">\(\forall\)</span>, the negation of the given statement is: For all students, it is not the case that they wear glasses. We can clean up the wording a bit to make it sound smoother: There are no students who wear glasses.</li>
+<li>The given statement is equivalently expressed as <em>For every prime number <span class="math inline">\(p\)</span>, <span class="math inline">\(p\)</span> is not even</em>. Since the logical negation of <span class="math inline">\(\forall\)</span> is <span class="math inline">\(\exists\)</span>, the negation of the given statement is: There exists a prime number that is even.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="level-3-compund-statements-involving-and-or-if-then" class="level2">
+<h2 class="anchored" data-anchor-id="level-3-compund-statements-involving-and-or-if-then">Level 3: Compund Statements (involving “and” or “if-then”)</h2>
+<div id="exm-logical_negation_level3" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3</strong></span> Write the logical negation of each of the following statements</p>
+<ol type="1">
+<li>It is raining and it is cold.</li>
+<li>I will pass the exam or I will study hard.</li>
+<li>If it snows then campus is closed.</li>
+<li>If <span class="math inline">\(x&gt; 0\)</span> then <span class="math inline">\(x^2&gt; 0\)</span>.</li>
+</ol>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Since the negation of <span class="math inline">\(P \land Q\)</span> is <span class="math inline">\(\neg P \lor \neg Q\)</span>, the negation of the given statement is: Either it is not raining or it is not cold (or both).</li>
+<li>Since the negation of <span class="math inline">\(P \lor Q\)</span> is <span class="math inline">\(\neg P \land \neg Q\)</span>, the negation of the given statement is: I will not pass the exam and I will not study hard.</li>
+<li>Since the negation of <span class="math inline">\(P \implies Q\)</span> is <span class="math inline">\(P \land \neg Q\)</span>, the negation of the given statement is: It is possible that it snows and yet campus is not closed.</li>
+<li>Since the negation of <span class="math inline">\(P \implies Q\)</span> is <span class="math inline">\(P \land \neg Q\)</span>, the negation of the given statement is: <span class="math inline">\(x&gt; 0\)</span> and <span class="math inline">\(x^2\leq 0\)</span>.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="level-4-statements-with-multiple-quantifiers" class="level2">
+<h2 class="anchored" data-anchor-id="level-4-statements-with-multiple-quantifiers">Level 4: Statements with multiple quantifiers</h2>
+<p>Since the examples in this section are more complicated than those in the previous sections, we will split each example into its own environment.</p>
+<div id="exm-logical_negation_level4_1" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4</strong></span> Write the logical negation of the following statements: <em>For every integer <span class="math inline">\(n\)</span>, there exists an integer <span class="math inline">\(m\)</span> such that <span class="math inline">\(n + m = 0\)</span></em>.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>Here we use both the fact that the negation of <span class="math inline">\(\forall\)</span> is <span class="math inline">\(\exists\)</span> and the fact that the negation of <span class="math inline">\(\exists\)</span> is <span class="math inline">\(\forall\)</span>. The negation of the given statement is: There is an integer <span class="math inline">\(n\)</span> such that for all integers <span class="math inline">\(m\)</span>, <span class="math inline">\(n + m \neq 0\)</span>.</p>
+</div>
+</div>
+</div>
+<div id="exm-logical_negation_level4_2" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5</strong></span> Write the logical negation of the following statement: <em>There is a person who likes every flavor of ice cream</em>.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>As in the solution to <a href="#exm-logical_negation_level4_1" class="quarto-xref">Example&nbsp;4</a>, we use both the fact that the negation of <span class="math inline">\(\forall\)</span> is <span class="math inline">\(\exists\)</span> and the fact that the negation of <span class="math inline">\(\exists\)</span> is <span class="math inline">\(\forall\)</span> to find that the negation of the given statement is: <em>There is an integer <span class="math inline">\(n\)</span> such that for all integers <span class="math inline">\(m\)</span>, <span class="math inline">\(n + m \neq 0\)</span></em>.</p>
+</div>
+</div>
+</div>
+<div id="exm-logical_negation_level4_3" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6</strong></span> Write the logical negation of the following statement: <em>If <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> are rational numbers for which <span class="math inline">\(x&lt; y\)</span> then <span class="math inline">\(x^2&lt; y^2\)</span></em>.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>The given statement can be rewritten as: <em>for every pair of rational numbers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span>, if <span class="math inline">\(x&lt; y\)</span> then <span class="math inline">\(x^2&lt; y^2\)</span></em>. Since the negation of <span class="math inline">\(\forall\)</span> is <span class="math inline">\(\exists\)</span>, and since the negation of <span class="math inline">\(P\implies Q\)</span> is <span class="math inline">\(P\land(\neg Q)\)</span>, the negation of the given statement is: There exist rational numbers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> such that <span class="math inline">\(x &lt; y\)</span> but <span class="math inline">\(x^2 \geq y^2\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="level-5-nested-conditionals-and-compound-quantifiers" class="level2">
+<h2 class="anchored" data-anchor-id="level-5-nested-conditionals-and-compound-quantifiers">Level 5: Nested Conditionals and Compound Quantifiers</h2>
+<div id="exm-logical_negation_level5_1" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7</strong></span> Write the logical negation of each of the following statement: If a function is differentiable then it is continuous and its graph has no corners.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>The given statement is of the form <span class="math inline">\(P\implies (Q\land R)\)</span>. The negation of this statement is <span class="math inline">\(\neg(P\implies (Q\land R))\)</span>, which is logically equivalent to <span class="math inline">\(P\land(\neg(Q\land R))\)</span>. Therefore, the negation of the given statement is: There is a function that is differentiable but either it is not continuous or its graph has corners.</p>
+</div>
+</div>
+</div>
+<div id="exm-logical_negation_level5_2" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8</strong></span> Write the logical negation of the following statement: If it rains and the game is cancelled then we will either go the movies or stay home.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>The given statement is of the form <span class="math inline">\((P\land Q)\implies (R\lor S)\)</span>. The negation of this statement is <span class="math inline">\((P\land Q)\land\neg(R\lor S)\)</span>, which is logically equivalent to <span class="math inline">\((P\land Q)\land(\neg R\land \neg S)\)</span>. Therefore, the negation of the given statement is: It is possible that it rains and the game is cancelled but we will neither go to the movies nor stay home.</p>
+</div>
+</div>
+</div>
+<div id="exm-logical_negation_level5_3" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9</strong></span> Write the logical negation of the following statement: For every <span class="math inline">\(\epsilon&gt; 0\)</span> there is <span class="math inline">\(\delta&gt; 0\)</span> such that if <span class="math inline">\(|x - a|&lt; \delta\)</span> then <span class="math inline">\(|f(x) - L|&lt; \epsilon\)</span>.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>The given statement is of the form <span class="math inline">\(\forall \epsilon &gt; 0, \exists \delta &gt; 0 : (|x - a| &lt; \delta \implies |f(x) - L| &lt; \epsilon)\)</span>, so the negation of this statement is <span class="math inline">\(\exists \epsilon &gt; 0 : \forall \delta &gt; 0, \exists x : (|x - a| &lt; \delta \land |f(x) - L| \geq \epsilon)\)</span>. Therefore, the negation of the given statement is: There is <span class="math inline">\(\epsilon&gt; 0\)</span> such that for every <span class="math inline">\(\delta&gt; 0\)</span> there is <span class="math inline">\(x\)</span> for which <span class="math inline">\(|x - a|&lt; \delta\)</span> but <span class="math inline">\(|f(x) - L|\geq \epsilon\)</span>.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>The given statement is of the form <span class="math inline">\(P\implies (Q\land R)\)</span>. The negation of this statement is <span class="math inline">\(\neg(P\implies (Q\land R))\)</span>, which is logically equivalent to <span class="math inline">\(P\land(\neg(Q\land R))\)</span>. Therefore, the negation of the given statement is: There is a function that is differentiable but either it is not continuous or its graph has corners.</li>
+<li>The given statement is of the form <span class="math inline">\((P\land Q)\implies (R\lor S)\)</span>. The negation of this statement is <span class="math inline">\((P\land Q)\land\neg(R\lor S)\)</span>, which is logically equivalent to <span class="math inline">\((P\land Q)\land(\neg R\land \neg S)\)</span>. Therefore, the negation of the given statement is: It is possible that it rains and the game is cancelled but we will neither go to the movies nor stay home.</li>
+<li>The given statement is of the form <span class="math inline">\(\forall \epsilon &gt; 0, \exists \delta &gt; 0 : (|x - a| &lt; \delta \implies |f(x) - L| &lt; \epsilon)\)</span>, so the negation of this statement is <span class="math inline">\(\exists \epsilon &gt; 0 : \forall \delta &gt; 0, \exists x : (|x - a| &lt; \delta \land |f(x) - L| \geq \epsilon)\)</span>. Therefore, the negation of the given statement is: There is <span class="math inline">\(\epsilon&gt; 0\)</span> such that for every <span class="math inline">\(\delta&gt; 0\)</span> there is <span class="math inline">\(x\)</span> for which <span class="math inline">\(|x - a|&lt; \delta\)</span> but <span class="math inline">\(|f(x) - L|\geq \epsilon\)</span>.</li>
+</ol>
+</div>
+</div>
+</div>
+<p><span class="math inline">\(P\implies Q\)</span> is logically equivalent to “if <span class="math inline">\(P\)</span> then <span class="math inline">\(Q\)</span>” or “<span class="math inline">\(Q\)</span> whenever <span class="math inline">\(P\)</span>”. The logical negation of the implication <span class="math inline">\(P\implies Q\)</span> is <span class="math inline">\(P\land(\neg Q)\)</span></p>
+<div id="exm-logical_negation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10</strong></span> Write the logical negation of the following statement: For every <span class="math inline">\(M&gt; 0\)</span> there is <span class="math inline">\(N\in \mathbb N\)</span> such that if <span class="math inline">\(n\geq N\)</span> then <span class="math inline">\(a_n&gt; M\)</span>.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
 <p>(Put in some intermediate steps like rewriting the given statement and/or symbolic manipulation of the rewritten version of the statement.)</p>
 <p>There exists <span class="math inline">\(M&gt;0\)</span> such that for every <span class="math inline">\(N\in \mathbb N\)</span> there is <span class="math inline">\(n\geq N\)</span> for which <span class="math inline">\(a_n\leq M\)</span>.</p>
 </div>
 </div>
 </div>
 <p>Hidden occurrences of for all.</p>
+</section>
 </section>
 <section id="proof-techniques" class="level1">
 <h1>Proof Techniques</h1>
@@ -281,17 +521,17 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="direct-proof">Direct Proof</h2>
 <p>Assume the validity of <span class="math inline">\(P\)</span> and use the relevant assumptions, definitions and axioms to deduce that <span class="math inline">\(Q\)</span> is also true.</p>
 <div id="exm-direct_proof" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11</strong></span> &nbsp;</p>
 </div>
 </section>
 <section id="proof-by-contrapositive" class="level2">
 <h2 class="anchored" data-anchor-id="proof-by-contrapositive">Proof by Contrapositive</h2>
 <p>The contrapositive of the implication <span class="math inline">\(P\implies Q\)</span> is the implication <span class="math inline">\(\neg Q\implies \neg P\)</span>. Because the implications <span class="math inline">\(P\implies Q\)</span> and the corresponding contrapositive are logically equivalent, if one proves that <span class="math inline">\(\neg Q\implies \neg P\)</span> then the implication <span class="math inline">\(P\implies Q\)</span> is also proven.</p>
 <div id="exm-easy_proof_by_contrapositive" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3</strong></span> Prove that if <span class="math inline">\(n\)</span> is an integer whose square is even then <span class="math inline">\(n\)</span> is even.</p>
+<p><span class="theorem-title"><strong>Example 12</strong></span> Prove that if <span class="math inline">\(n\)</span> is an integer whose square is even then <span class="math inline">\(n\)</span> is even.</p>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -300,7 +540,7 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse show">
+<div id="callout-12" class="callout-12-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
 <p>Suppose <span class="math inline">\(n\)</span> is not even. Since every integer is either even or odd, <span class="math inline">\(n\)</span> is odd. Choose <span class="math inline">\(k\in \mathbb Z\)</span> for which <span class="math inline">\(n = 2k + 1\)</span> and observe that <span class="math display">\[\begin{equation*}
 \begin{split}
@@ -314,10 +554,10 @@ window.Quarto = {
 </div>
 </div>
 <div id="exm-proof_by_contrapositive" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4</strong></span> Prove that if <span class="math inline">\(x\)</span> is a real number for which <span class="math inline">\(x&lt; \epsilon\)</span> whenever <span class="math inline">\(\epsilon&gt; 0\)</span> then <span class="math inline">\(x = 0\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 13</strong></span> Prove that if <span class="math inline">\(x\)</span> is a real number for which <span class="math inline">\(x&lt; \epsilon\)</span> whenever <span class="math inline">\(\epsilon&gt; 0\)</span> then <span class="math inline">\(x = 0\)</span>.</p>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -326,7 +566,7 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse show">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
 <p>The assertion to be proven is of the form <span class="math inline">\(P\implies Q\)</span>, where <span class="math inline">\(P\)</span> is the statement <span class="math inline">\(x&lt; \epsilon\)</span> whenever <span class="math inline">\(\epsilon&gt;0\)</span> and <span class="math inline">\(Q\)</span> is the statement <span class="math inline">\(x \leq 0\)</span>. Thus the contrapositive of the assertion to be proven is</p>
 <blockquote class="blockquote">
@@ -340,11 +580,11 @@ window.Quarto = {
 <section id="proof-by-contradiction" class="level2">
 <h2 class="anchored" data-anchor-id="proof-by-contradiction">Proof by Contradiction</h2>
 <p>To prove the implication <span class="math inline">\(P\implies Q\)</span> by way of contradiction, you assume the implication is false (i.e., assume <span class="math inline">\(P\)</span> is true and <span class="math inline">\(Q\)</span> is simultaneously false) and then derive either a logical impossibility such as <span class="math inline">\(1&lt; 0\)</span> or <span class="math inline">\(x\in A\cap A^c\)</span>.</p>
-<div id="exm-proof_by_contradiction" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5</strong></span> Prove that <span class="math inline">\(\sqrt 2\)</span> is not a rational number.</p>
+<div id="exm-proof_by_contradiction1" class="theorem example">
+<p><span class="theorem-title"><strong>Example 14</strong></span> Prove that the equation <span class="math inline">\(x^2 + y^2 = 3\)</span> has no solutions in integers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span>.</p>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -353,7 +593,26 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse show">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>INCOMPLETE</p>
+</div>
+</div>
+</div>
+<div id="exm-proof_by_contradiction" class="theorem example">
+<p><span class="theorem-title"><strong>Example 15</strong></span> Prove that <span class="math inline">\(\sqrt 2\)</span> is not a rational number.</p>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
 <p>The assertion that <span class="math inline">\(\sqrt 2\)</span> is not a rational number can be rephrased as follows:</p>
 <blockquote class="blockquote">
@@ -375,13 +634,13 @@ m^2 = 2n^2
 <section id="proof-by-mathematical-induction" class="level2">
 <h2 class="anchored" data-anchor-id="proof-by-mathematical-induction">Proof by Mathematical Induction</h2>
 <p>Mathematical induction is a technique used to prove that each statement in a collection of statements indexed by <span class="math inline">\(\mathbb N\)</span> is valid. To describe the technique, suppose <span class="math inline">\(P(1), P(2), \ldots\)</span> are statements. First, for the base case, prove that <span class="math inline">\(P(1)\)</span> is true. Then, having proven <span class="math inline">\(P(1)\)</span>, assume that <span class="math inline">\(P(k)\)</span> is true for fixed but arbitrary <span class="math inline">\(k\in \mathbb N\)</span> and then prove that <span class="math inline">\(P(k +1)\)</span> is true. The principal of mathematical induction then guarantees that <span class="math inline">\(P(n)\)</span> is true for all <span class="math inline">\(n\in \mathbb N\)</span>.</p>
-<div id="exm-proof_by_contradiction" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6</strong></span> Prove that the equality <span id="eq-first_n_sum"><span class="math display">\[
+<div id="exm-proof_by_induction" class="theorem example">
+<p><span class="theorem-title"><strong>Example 16</strong></span> Prove that the equality <span id="eq-first_n_sum"><span class="math display">\[
 \sum_{i = 1}^n i = \frac{n(n + 1)}2
 \tag{3}\]</span></span> holds whenever <span class="math inline">\(n\in \mathbb N\)</span>.</p>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -390,7 +649,7 @@ m^2 = 2n^2
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse show">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
 <p>We are asked to prove that every statment in the <span class="math inline">\(\mathbb N\)</span>-indexed collection of statements <span class="math inline">\(P(1), P(2), \ldots\)</span> is true, where for each <span class="math inline">\(n\in \mathbb N\)</span>, <span class="math inline">\(P(n)\)</span> is the assertion that equality (<a href="#eq-first_n_sum" class="quarto-xref">3</a>) holds. We proceed by way of induction.</p>
 <p><strong>Base case.</strong> We need to prove <span class="math inline">\(P(1)\)</span> which is that assertion that the equality <span class="math display">\[
