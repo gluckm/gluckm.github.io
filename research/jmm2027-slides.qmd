@@ -1,12 +1,19 @@
 ---
 title: "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities"
-author: "Your Name"
+author: "Mathew Gluck"
 format: 
   revealjs:
     theme: default
 ---
 
 ## Follow Along Online
+
+<style>
+.reveal .quarto-title-block .title {
+  font-size: 1.6em;
+  line-height: 1.15;
+}
+</style>
 
 Scan the QR code to view these slides on your device:
 
