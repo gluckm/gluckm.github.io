@@ -11,11 +11,11 @@ format:
 Scan the QR code to view these slides on your device:
 
 ::: {style="text-align: center; margin-top: 40px;"}
-{{< qrcode https://github.io width=250 height=250 colorDark="#ffffff" colorLight="#191919" >}}
+{{< qrcode https://gluckm.github.io/research/jmm2027-slides.html width=250 height=250 colorDark="#ffffff" colorLight="#191919" >}}
 :::
 
 <p style="text-align: center; font-size: 0.8em;">
-  `https://github.io`
+  `https://gluckm.github.io/research/jmm2027-slides.html`
 </p>
 
 ## First Content Slide
