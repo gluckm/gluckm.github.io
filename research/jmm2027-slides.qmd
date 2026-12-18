@@ -1,0 +1,23 @@
+---
+title: "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities"
+author: "Your Name"
+format: 
+  revealjs:
+    theme: default
+---
+
+## Follow Along Online
+
+Scan the QR code to view these slides on your device:
+
+::: {style="text-align: center; margin-top: 40px;"}
+{{< qrcode https://github.io width=250 height=250 colorDark="#ffffff" colorLight="#191919" >}}
+:::
+
+<p style="text-align: center; font-size: 0.8em;">
+  `https://github.io`
+</p>
+
+## First Content Slide
+
+* Definition of convergence: $\forall \epsilon > 0, \exists N \in \mathbb{N}$ such that...

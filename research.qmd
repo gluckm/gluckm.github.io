@@ -11,3 +11,6 @@ title: "Research"
 
 ## Preprints & Working Papers
 1. **Working Paper Title** (Year). *Submitted / In preparation*.
+
+## Selected Presentations
+1. **Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities** (2027). *Joint Mathematics Meetings*, Chicago, IL. [Slides](research/jmm2027-slides.qmd) | [Video](#)

@@ -30,5 +30,8 @@
   "courses/math352-notes/lecture00.qmd": {
     "lecture00.html": "e74a811a",
     "lecture00.tex": "a0824298"
+  },
+  "research/jmm2027-slides.qmd": {
+    "jmm2027-slides.html": "66fe8d7c"
   }
 }

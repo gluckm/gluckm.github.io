@@ -324,5 +324,33 @@
       "Lecture Notes",
       "Lecture 0: Review"
     ]
+  },
+  {
+    "objectID": "research.html#selected-presentations",
+    "href": "research.html#selected-presentations",
+    "title": "Research",
+    "section": "Selected Presentations",
+    "text": "Selected Presentations\n\nClassification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities (2027). Joint Mathematics Meetings, Chicago, IL. Slides | Video"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#follow-along-online",
+    "href": "research/jmm2027-slides.html#follow-along-online",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Follow Along Online",
+    "text": "Follow Along Online\nScan the QR code to view these slides on your device:\n\n\n\n    \n\n\nhttps://github.io"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#first-content-slide",
+    "href": "research/jmm2027-slides.html#first-content-slide",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "First Content Slide",
+    "text": "First Content Slide\n\nDefinition of convergence: \\(\\forall \\epsilon &gt; 0, \\exists N \\in \\mathbb{N}\\) such that…"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html",
+    "href": "research/jmm2027-slides.html",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "",
+    "text": "Scan the QR code to view these slides on your device:\n\n\n\n    \n\n\nhttps://github.io"
   }
 ]
