@@ -1,8 +1,12 @@
 ---
 title: "Lecture 1: Fields"
+format:
+  html: default
+  revealjs:
+    output-file: lecture1-slides.html
 ---
 
-# Overview
+# Overview {.smaller}
 Loosely speaking, a field is a number system in which equations of the form 
 \begin{equation*}
 	ax + b = 0
@@ -11,13 +15,46 @@ can be solved for $x$ whenever $a$ and $b$ are members of the field and $a$ is n
 \begin{equation*}
 	2x - 1 = 0
 \end{equation*}	
-has no solution $x\in \mathbb Z$. In particular $\mathbb Z$ is not a field. There is a standard construction of the field $\mathbb Q$ of rational numbers from $\mathbb Z$ that is a special case of the so-called "field of fractions of an integral domain". We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.
+has no solution $x\in \mathbb Z$. In particular $\mathbb Z$ is not a field. 
 
-# The Field Axioms and First Consequences
+::: {.notes}
+There is a standard construction of the field $\mathbb Q$ of rational numbers from $\mathbb Z$ that is a special case of the so-called "field of fractions of an integral domain". We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.
+:::
+
+# The Field Axioms
+
+::::{.content-hidden when-format="revealjs"}
 
 ::: {#def-field}
 ## Field
-A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ and $\cdot: F\times F\to F$ that satisfy each of the following: 
+A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ and $\cdot : F\times F\to F$ that satisfy each of the following: 
+
+**Additive Axioms**  
+
+1. $a + (b + c) = (a+ b) + c$
+2. $a + b = b + a$
+3. There exists an element $0\in F$ such that $a + 0 = a$ for all $a\in F$
+4. For each $a\in F$ there is an element $-a\in F$ such that $a + (-a) = 0$.
+
+**Multiplication Axioms**  
+
+1. $a(bc) = (ab)c$
+2. $ab = ba$
+3. There exists an element $1\in F\setminus\{0\}$ such that $a\cdot1 = a$ for all $a\in F$
+4. For each $a\in F\setminus\{0\}$ there is an element $a^{-1}\in F$ such that $a\cdot a^{-1}= 1$.
+
+**The Distributive Axiom**  
+
+1. $a(b + c) = ab + ac$ for all $a, b, c\in F$
+
+:::
+
+::::
+
+::: {.content-visible when-format="revealjs"}
+## Definition (Field, Part 1) {.smaller}
+
+A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ and $\cdot: F\times F\to F$ that satisfy each of the following:
 
 **Additive Axioms**
 
@@ -26,25 +63,68 @@ A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ a
 3. There exists an element $0\in F$ such that $a + 0 = a$ for all $a\in F$
 4. For each $a\in F$ there is an element $-a\in F$ such that $a + (-a) = 0$.
 
+:::
+
+
+::: {.content-visible when-format="revealjs"}
+## Definition (Field, Part 2) {.smaller}
+
+A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ and $\cdot: F\times F\to F$ that satisfy each of the following:
+
 **Multiplication Axioms**
 
 1. $a(bc) = (ab)c$
 2. $ab = ba$
 3. There exists an element $1\in F\setminus\{0\}$ such that $a\cdot1 = a$ for all $a\in F$
-4. For each $a\in F\setminus\{0\}$ there is an element $a^{-1}\in F$ such that $a\cdot a^{-1}$.
+4. For each $a\in F\setminus\{0\}$ there is an element $a^{-1}\in F$ such that $a\cdot a^{-1}= 1$.
+:::
 
-**Distributive Axioms**
+::: {.content-visible when-format="revealjs"}
+## Definition (Field, Part 3) {.smaller}
+
+A *field* is a set $F$ equipped with two binary operations $+: F\times F\to F$ and $\cdot: F\times F\to F$ that satisfy each of the following:
+
+**The Distributive Axiom**
 
 1. $a(b + c) = ab + ac$ for all $a, b, c\in F$
+
 :::
 
-::: {#rem-no subtraction}
-In a field, there is no subtraction, there is only addition of the additive inverse. Similarly, there is no division, there is only multiplication by the multiplicative inverse. 
+
+::::{.content-hidden when-format="revealjs"}
+
+::: {#rem-no_subtraction}
+In a field, there is no subtraction, there is only addition of the additive inverse. Any use of the phrase *subtraction* should be interpreted as *addition of the additive inverse*. Similarly, there is no division, there is only multiplication by the multiplicative inverse; any use of the phrase *division* should be interpreted as *multiplication by the multiplicative inverse*.
 :::
+
+::::
+
+---
 
 ::: {#exm-nonfields}
 Neither $\mathbb N$ nor $\mathbb Z$ are fields. 
 :::
+
+::: {#exm-rational_field}
+The set of rational numbers $\mathbb Q$ equipped with the usual addition and multiplication operations is a field. We will not prove this fact, but we will use it extensively throughout the course.
+:::
+
+::::{.content-hidden when-format="revealjs"}
+
+::: {#exm-exotic_fields}
+The following are examples of fields with which we will not be concerned in this course. It is provided simply to illustrate that there are many fields other those with which we are already familiar. 
+
+1. The set $\mathbb Z_5 = \{0, 1, 2, 3, 4\}$ equipped with addition and multiplication operations modulo 5 is a field. More generally, for any prime number $p$, the set $\mathbb Z_p = \{0, 1, 2, \dots, p-1\}$ equipped with addition and multiplication operations modulo $p$ is a field. 
+2. An *algebraic number* is any real or complex number that is a root of a non-zero polynomial in one variable with rational coefficients. for example, $\sqrt{2}$ is an algebraic number since it is a root of the polynomial $x^2 - 2$ and $i = \sqrt{-1}$ is an algebraic number since it is a root of the polynomial $x^2 + 1$. The set of algebraic numbers (equipped with suitable addition and multiplication operations) is a field. 
+3. The set of complex numbers $\mathbb C$ (equipped with the usual addition and multiplication operations) is a field.
+4. A rational function is any function that can be expressed as the quotient of two polynomials in one variable with real coefficients. For example, the function $f(x) = \frac{x^2 + 1}{x^3 - 2x + 1}$ is a rational function. The set of rational functions $\mathbb R(x)$ (equipped with suitable addition and multiplication operations) is a field.  
+:::
+
+::::
+
+# First Consequences of the Field Axioms
+
+:::: {.content-hidden when-format="revealjs"}
 
 The following lemma guarantees that addition or multiplication of a number to both sides of an equality preserves the equality. It is a simple consequence of the fact that binary operations are functions (so the outputs of any two inputs that are the same must be the same). 
 
@@ -54,13 +134,21 @@ If $F$ is a field (with binary operations $+$ and $\cdot$) then and if $a, b\in 
 
 ::: {.proof}
 Let $c\in F$. The assumption $a = b$ implies that $(a, c) = (b, c)$ as elements of $F\times F$. Since $+:F\times F\to F$ is a function, we have
-\begin{equation*}
+$$
 	a + c = +(a, c) = +(b, c) = b + c. 
-\end{equation*}
+$$
 The proof that $ac = bc$ is similar and is left as an exercise.
 :::
 
+::::
+
+---
+
+::: {.content-hidden when-format="revealjs"}
 The following theorem gives some consequences of the field axioms. 
+:::
+
+::::{.content-hidden when-format="revealjs"}
 
 ::: {#thm-field_axiom_consequences}
 ## First Consequences of the Field Axioms
@@ -73,6 +161,10 @@ If $F$ is a field then all of the following properties hold for all $a, b, c\in 
 5. (The multiplicative cancellation property). If $c\neq 0$ and if $ac = bc$ then $a = b$. 
 6. (The zero-product property.) If $a, b\in F$ satisfy $ab = 0$ then either $a= 0$ or $b = 0$. 
 :::
+
+::::
+
+::::{.content-hidden when-format="revealjs"}
 
 ::: {.proof}
 1. Starting with the equality $a = b$, we add the additive inverse of $c$ to both sides of the equation, use the associativity of addition, the definition of the additive inverse and the fact that $0$ is additively neutral: 
@@ -109,7 +201,7 @@ Using this equality together with the distributive axiom and using the fact that
 		& = 0, 
 	\end{split}
 	\end{equation*}
-	where the final equality holds since $o$ is multiplicatively annihilating. 
+	where the final equality holds since $0$ is multiplicatively annihilating. 
 4. The proof is left as an exercise. 
 5. Starting with the equality $ac = bc$, we multiply both sides of the equality by $c^{-1}$, then use the associativity of multiplication, then use the definition property of the multiplicative inverse of $c$ and the fact that $1$ is multiplicatively neutral as follows: 
 	\begin{equation*}
@@ -132,10 +224,98 @@ Using this equality together with the distributive axiom and using the fact that
 	\end{equation*}
 :::
 
-::: {#prp-field_affine_equations}
+::::
+
+:::{.content-visible when-format="revealjs"}
+## First Consequences of the Field Axioms (Part 1 of 2) {.smaller}
+If $F$ is a field then all of the following properties hold for all $a, b, c\in F$: 
+
+1. (The additive cancelation property.) If $a + c = b + c$ then $a = b$.
+2. (The annihilation property of the additive identity.) The equality $a\cdot 0= 0$ holds for all $a\in F$. 
+3. For every $a, b\in F$, the product of the additive inverse of $a$ with $b$ is equal to the additive inverse of the product $ab$. That is, $(-a)b = -ab$ 
+
+
+:::
+
+
+:::{.content-visible when-format="revealjs"}
+## First Consequences of the Field Axioms (Part 2 of 2) {.smaller}
+If $F$ is a field then all of the following properties hold for all $a, b, c\in F$: 
+
+4. For every $a, b\in F$ the product of the additive inverse of $a$ with the additive inverse of $b$ is equal to the product of $a$ with $b$. That is, $(-a)(-b) = ab$. 
+5. (The multiplicative cancellation property). If $c\neq 0$ and if $ac = bc$ then $a = b$. 
+6. (The zero-product property.) If $a, b\in F$ satisfy $ab = 0$ then either $a= 0$ or $b = 0$. 
+:::
+
+::::{.content-visible when-format="revealjs"}
+## Selected Proofs of Field Axiom Consequences (Part 1 of 2) {.smaller}
+
+Item 2. If $F$ is a field then the equality $a\cdot 0= 0$ holds for all $a\in F$
+
+::: {.proof}
+
+Indeed, for any $a\in F$ from the commutativity of addition and the fact that $0$ is additively neutral we have 
+$$
+0 + a\cdot 0 = a\cdot 0 + 0 = a\cdot 0.
+$$
+Using this equality together with the distributive axiom and using the fact that $0$ is additively neutral once more gives
+\begin{equation*}
+\begin{split}
+	0 + a\cdot0
+	& = a\cdot0\\
+	& = a\cdot(0 + 0)\\
+	& = a\cdot 0 + a\cdot 0. 
+\end{split}
+\end{equation*}
+Now applying the additive cancelation property with $a, b$ and $c$ replaced by $0$, $a\cdot0$ and $a\cdot 0$ respectively yields the asserted equality. 
+
+::: 
+
+::::
+
+::::{.content-visible when-format="revealjs"}
+## Selected Proofs of Field Axiom Consequences (Part 2 of 2) {.smaller}
+
+Item 3. If $F$ is a field then the equality $(-a)b = -ab$ holds whenever $a, b\in F$.
+
+::: {.proof}
+
+In view of the definition of $-ab$, we need to show that $ab + (-a)b = 0$. Accordingly, using the commutativity of multiplication, the distributive law and the defining property of the additive inverese of $a$ we have
+$$
+\begin{split}
+	ab + (-a)b
+	& = ba + b(-a)\\
+	& = b(a + (-a))\\
+	& = b\cdot 0\\
+	& = 0, 
+\end{split}
+$$
+where the final equality holds since $0$ is multiplicatively annihilating.
+::: 
+
+::::
+
+---
+
+## Unique Solvability of Affine Equations {.smaller}
+
+::: {.content-hidden when-format="revealjs"}
+As discussed in the overview, a field is a number system in which equations of the form $ax + b = 0$ are uniquely solvable for $x$ whenever $a$ and $b$ are members of the field and $a$ is nonzero. Such equations are called *affine equations* (you may have referred to them as *linear equations* in your calculus courses). 
+:::
+
+Recall that an equation is *uniquely solvable* if it has exactly one solution. The standard technique for establishing unique solvability involves two steps: 
+
+1. Show that the equation has a solution. This can be accomplished by guessing a solution (possibly with the assistance of some scratch work) and then verifying it via direct substitution.
+2. Show that the equation under consideration does not have more than one solution. This is typically accomplished by assuming that there are two solutions and then showing these two solutions must be equal.
+
+## {.smaller .unlisted .slide-break}
+
+::: {#prp-field_affine_equations }
 ## Unique Solvability of Affine Equations
 If $F$ is a field then for every $a, b\in F$ for which $a\neq 0$, the equation $ax + b = 0$ has exactly one solution. 
 :::
+
+:::: {.fragment}
 
 ::: {.proof}
 Fix any $a, b\in F$ with $a\neq 0$. By direct substitution, $x = -a^{-1}b$ is a solution to $ax + b = 0$. To see that the solution is unique, observe that $x, x'\in F$ are both solutions then $ax + b = ax' + b$. Therefore, 
@@ -151,31 +331,20 @@ Fix any $a, b\in F$ with $a\neq 0$. By direct substitution, $x = -a^{-1}b$ is a 
 The zero product property (see Theorem @thm-field_axiom_consequences), together with the assumption that $a\neq 0$ implies that $x = x'$. 
 :::
 
-In general fields are not a suitable setting for doing analysis (i.e., discussing any constructions based on limits). One of the possible deficiencies of a field is that equations typified by the equation 
-\begin{equation*}
-	x^2 - 2 = 0
-\end{equation*}
-may not have a solution $x$ that is in the field. The following proposition verifies this fact for the field of rational numbers. 
-
-::: {#prp-sqrt2_irrational}
-## Irrationality of $\sqrt 2$
-There is no rational number $r$ for which $r^2 = 2$. 
-:::
-
-::: {.proof}
-Proceeding by way of contradiction suppose $r\in \mathbb Q$ with $r^2 = 2$ and write $r = \frac pq$ with $p\in \mathbb Z$, $q\in \mathbb Z\setminus\{0\}$ and $\gcd(p, q) =1$. The equality $r^2 = 2$ implies that 
-$$
-	p^2 = 2q^2
-$$ {#eq-p2_2q2}
-
-and hence that $p^2$ is divisible by $2$. Since $2$ is prime and $p^2$ is divisible by $2$ we deduce that $p$ is divisible by $2$. Therefore, there is $k\in \mathbb Z$ for which $p = 2k$. Using this equality in @eq-p2_2q2 yields $2k^2 = q^2$. Thus $q^2$ is divisible by $2$. Again, since $2$ is prime we deduce that $q$ is divisible by $2$. Thus we have shown that both of $p$ and $q$ are divisible by $2$ and this contradicts the assumption that $\gcd(p, q) = 1$. 
-:::
+::::
 
 # Ordered Fields
 
+---
+
+::: {.content-hidden when-format="revealjs"}
 Many (but not all) fields of interest have, in addition to their algebraic structure, an *order structure*. 
+:::
+
+## {.smaller .unlisted .slide-break}
 
 ::: {#def-ordered_field}
+## Ordered Field
 An *ordered field* is a field $F$ together with a relation $\leq$ for which each of the following hold:
 
 1. (Every two field elements can be compared) For every pair $a, b$ at least one of the relations $a\leq b$ or $b\leq a$ holds. In particular, for every $a\in F$ there holds $a\leq a$. 
@@ -183,16 +352,26 @@ An *ordered field* is a field $F$ together with a relation $\leq$ for which each
 3. (Transitivity) If $a\leq b$ and $b\leq c$ then $a\leq c$. 
 4. (Translation preserves order relations) If $a\leq b$ then $a + c \leq b + c$.  
 5. (Scaling by nonnegative numbers preserves order relations) If $a\leq b$ and $0\leq c$ then $ac \leq bc$. 
-\end{enumerate}
+
 :::
+
+## {.smaller .unlisted .slide-break}
 
 ::: {#rem-inequalities}
 
-1. We call each of $a\leq b$ and $a<b$ \emph{inequalities}. In particular, we use the adjective inequality for $a\leq b$ despite the fact that $a\leq b$ does not prohibit the possibility that $a = b$. 
+1. We call each of $a\leq b$ and $a<b$ *inequalities*. In particular, we use the adjective inequality for $a\leq b$ despite the fact that $a\leq b$ does not prohibit the possibility that $a = b$. 
 2. We interpret $a\geq b$ to mean $b\leq a$. 
 3. We interpret $a<b$ to mean $a\leq b$ and $a\neq b$. The inequality $a>b$ is understood similarly.  
 
 :::
+
+--- 
+
+::: {#exm-rationals_ordered_field}
+The field of rational numbers $\mathbb Q$ equipped with the usual order relation $\leq$ is an ordered field.  
+:::
+
+## Consequences of the Order Axioms {.smaller}
 
 ::: {#thm-order_axiom_consequences}
 If $F$ is an ordered field (with order relation $\leq$) and $a, b, c\in F$ then the following hold:
@@ -206,6 +385,8 @@ If $F$ is an ordered field (with order relation $\leq$) and $a, b, c\in F$ then 
 7. If $0< a< b$ then $0< b^{-1}< a^{-1}$. 
 
 :::
+
+:::: {.content-hidden when-format="revealjs"}
 
 ::: {.proof}
 1. From commutativity, from the fact that order is preserved by translation (with $c = -b - a$) and from the assumed inequality $a\leq b$ we have
@@ -227,25 +408,25 @@ Therefore,
     & = -a. 
 \end{split}
 \end{equation*}
-2. If $c\leq 0$ then item \ref{item:negation_flips_inequality} guarantees that $-c\geq 0$. Therefore, from \ref{item:nonneg_scaling_preserves_order} we have
+2. If $c\leq 0$ then item 1. guarantees that $-c\geq 0$. Therefore, from item 5. of @def-ordered_field we have
 \begin{equation*}
     -ac = a(-c) \leq b(-c) = - bc. 
 \end{equation*}
-Now applying item \ref{item:negation_flips_inequality} once more yields $ac\geq bc$. 
-3. Since $b\geq 0$, upon multiplying the inequality $0\leq a$ by $b$ and using item \ref{item:nonneg_scaling_preserves_order} gives
+Now applying item 1. once more yields $ac\geq bc$. 
+3. Since $b\geq 0$, upon multiplying the inequality $0\leq a$ by $b$ and using item 5. of @def-ordered_field gives
 \begin{equation*}
     0 = 0\cdot b\leq ab. 
 \end{equation*}
-4. From \ref{item:all_comparable} we have either $a\geq 0$ or $a\leq 0$. we consider these cases separately. If $a\geq0$ then the inequality $a^2\geq 0$ follows immediately from item \ref{item:product_of_nonnegs_nonneg}. If $a\leq 0$ then item \ref{item:negation_flips_inequality} guarantees $-a\geq 0$, so item \ref{item:product_of_nonnegs_nonneg} gives
-\begin{equation*}
+4. From item 1. of @def-ordered_field we have either $a\geq 0$ or $a\leq 0$. we consider these cases separately. If $a\geq0$ then the inequality $a^2\geq 0$ follows immediately from item 3. If $a\leq 0$ then item 1. guarantees $-a\geq 0$, so item 3. gives
+$$
     0
     \leq (-a)(-a)
     = -(a(-a))
     = -(-a^2)
     = a^2. 
-\end{equation*}
-5. From item \ref{item:square_nonnegative}, and since $1\cdot 1 = 1$ we have $0\leq 1^2 = 1$. Equality cannot hold since we assume $1\neq 0$ in a field. 
-6. Proceeding by way of contradiction, suppose $a>0$ and $a^{-1}\leq 0$. Item \ref{item:negation_flips_inequality} implies that $-a^{-1}\geq 0$. Therefore, since $a\geq 0$, by \ref{item:nonneg_scaling_preserves_order} we have
+$$
+5. From item 4., and since $1\cdot 1 = 1$ we have $0\leq 1^2 = 1$. Equality cannot hold since we assume $1\neq 0$ in a field. 
+6. Proceeding by way of contradiction, suppose $a>0$ and $a^{-1}\leq 0$. Item 1. implies that $-a^{-1}\geq 0$. Therefore, since $a\geq 0$, by item 5. of @def-ordered_field we have
 \begin{equation*}
     0
     = 0(-a)^{-1}
@@ -253,8 +434,8 @@ Now applying item \ref{item:negation_flips_inequality} once more yields $ac\geq 
     = -aa^{-1}
     = 1. 
 \end{equation*}
-This, together with item \ref{item:negation_flips_inequality}, implies that $1\leq 0$, which contradicts item \ref{item:one_positive}. 
-7. We already know from item \ref{item:positve_has_positive_inverse} that $0< b^{-1}$ and $0< a^{-1}$. It remains to show that $b^{-1}< a^{-1}$. Since $a\leq b$ and since $b^{-1}a^{-1}\geq 0$, order axiom \ref{item:nonneg_scaling_preserves_order} guarantees that $ab^{-1}a^{-1}\leq bb^{-1}a^{-1}$. Therefore, 
+This, together with item 1., implies that $1\leq 0$, which contradicts item 5. of @def-ordered_field. 
+7. We already know from item 6. that $0< b^{-1}$ and $0< a^{-1}$. It remains to show that $b^{-1}< a^{-1}$. Since $a\leq b$ and since $b^{-1}a^{-1}\geq 0$, order axiom 5. of @def-ordered_field guarantees that $ab^{-1}a^{-1}\leq bb^{-1}a^{-1}$. Therefore, 
 \begin{equation*}
     b^{-1}
     = b^{-1}a^{-1}a
@@ -273,7 +454,53 @@ Moreover, equality cannot hold in this inequality. Indeed, if equality holds the
 which contradicts the assumption $a< b$. 
 :::
 
-In an ordered field we can use the order structure to define the absolute value function. I find it useful to think of the absolute value of a number as the distance from said number to the additive identity. 
+::::
+
+:::: {.content-visible when-format="revealjs"}
+## Proofs of Selected Consequences of the Order Axioms (1 of 2) {.smaller}
+Item 1. If $a, b\in F$ with $a\leq b$ then $-b\leq -a$.
+
+::: {.proof}
+From commutativity, from the fact that order is preserved by translation (with $c = -b - a$) and from the assumed inequality $a\leq b$ we have
+\begin{equation*}
+    -b - a + a
+    = a - b - a
+    \leq b -b - a
+    = -b -a + b. 
+\end{equation*}
+Therefore, 
+\begin{equation*}
+\begin{split}
+    -b
+    & = -b + 0\\
+    & = -b - a + a\\
+    & \leq - b - a + b\\
+    & = -b + b - a\\
+    & = 0 - a\\
+    & = -a. 
+\end{split}
+\end{equation*}
+::: 
+
+::::
+
+:::: {.content-visible when-format="revealjs"}
+## Proofs of Selected Consequences of the Order Axioms (2 of 2) {.smaller}
+Item 2. If $a, b, c\in F$ with $a\leq b$ and $c\leq 0$ then $bc \leq ac$.
+
+::: {.proof}
+If $c\leq 0$ then item 1. guarantees that $-c\geq 0$. Therefore, from item 5. of @def-ordered_field we have
+\begin{equation*}
+    -ac = a(-c) \leq b(-c) = - bc. 
+\end{equation*}
+Now applying item 1. once more yields $ac\geq bc$. 
+::: 
+
+::::
+
+## Absolute Value and Distance in Ordered Fields {.smaller}
+
+In an ordered field we can use the order structure to define the absolute value function. It is useful to think of the absolute value of a number as the distance from said number to the additive identity. 
 
 ::: {#def-absolute_value}
 If $F$ is an ordered field and $a\in F$ then the absolute value of $a$ is denoted $|a|$ and is defined by 
@@ -286,11 +513,13 @@ If $F$ is an ordered field and $a\in F$ then the absolute value of $a$ is denote
 :::
 
 ::: {#def-distacne_between}
-If $a$ and $b$ are elements of an ordered field $F$, the \emph{distance between $a$ and $b$} is 
-\begin{equation*}
-	\dist(a,b) = |a - b|. 
-\end{equation*}
+If $a$ and $b$ are elements of an ordered field $F$, the *distance between $a$ and $b$* is 
+$$
+	\operatorname{dist}(a,b) = |a - b|. 
+$$
 :::
+
+## Properties of Absolute Value {.smaller .unlisted .slide-break}
 
 ::: {#thm-abs_stuff}
 Let $F$ be an ordered field and let $a, b\in F$. The following hold: 
@@ -300,6 +529,8 @@ Let $F$ be an ordered field and let $a, b\in F$. The following hold:
 3. \label{item:triangle_inequality} $|a + b|\leq |a| + |b|$. 
 
 :::
+
+:::: {.content-hidden when-format="revealjs"}
 
 ::: {.proof}
 1. If $a\geq 0$ then $|a| = a\geq 0$. If $a\leq 0$ then $-a\geq 0$ so $|a| = -a\geq 0$. 
@@ -321,28 +552,65 @@ where the final equality follows since $-a\geq 0$ and $b\geq 0$. The verificatio
 
 :::
 
+::::
+
+:::: {.content-visible when-format="revealjs"}
+## Proofs of Selected Properties of Absolute Value (1 of 2) {.smaller}
+Item 1. If $a\in F$ then $|a|\geq 0$.
+
+::: {.proof}
+If $a\geq 0$ then $|a| = a\geq 0$. If $a\leq 0$ then $-a\geq 0$ so $|a| = -a\geq 0$. 
+:::
+
+::::
+
+:::: {.content-visible when-format="revealjs"}
+## Proofs of Selected Properties of Absolute Value (2 of 2) {.smaller}
+Item 2. If $a, b\in F$ then $|ab| = |a||b|$.
+
+::: {.proof} 
+If $a\geq 0$ and $b\geq 0$ then $ab\geq 0$ and thus
+\begin{equation*}
+    |ab|
+    = ab
+    = |a||b|, 
+\end{equation*}
+where the final equality follows since both $a\geq 0$ and $b\geq 0$. If $a\leq 0$ and $b\geq 0$ then $-ab = (-a)b\geq 0$ so 
+\begin{equation*}
+    |ab|
+    = -ab
+    = (-a)b
+    = |a||b|
+\end{equation*}
+where the final equality follows since $-a\geq 0$ and $b\geq 0$. The verification that $|ab|= |a||b|$ in the case $a\geq0$ and $b\leq0$ and in the case $a\leq 0$ and $b\leq 0$ is similar. The details are left to the reader. 
+:::
+
+::::
+
+## {.smaller .unlisted .slide-break}
+
 ::: {#cor-metric_triangle_inequality}
 ## Triangle Inequality
 For every three (not necessarily distinct) elements $a, b$ and $c$ of an ordered field $F$, 
 $$
-	\dist(a,c)
-	\leq \dist(a,b)+ \dist(b, c). 
+	\operatorname{dist}(a,c)
+	\leq \operatorname{dist}(a,b)+ \operatorname{dist}(b, c). 
 $$ {#eq-metric_triangle_inequality}
 :::
 
 ::: {.proof}
-This follows immediately from Definition @def-distacne_between and Theorem @thm-abs_stuff. 
+This follows immediately from @def-distacne_between and @thm-abs_stuff. 
 :::
 
 ::: {#rem-both_triangle_inequality}
-Both of item \ref{item:triangle_inequality} of Theorem \ref{theorem:abs_stuff} and  equation \eqref{eq:metric_triangle_inequality} are referred to as "the triangle inequality". 
+Both of item 3. of @thm-abs_stuff and @eq-metric_triangle_inequality are referred to as *the triangle inequality*. 
 :::
 
+## {.smaller .unlisted .slide-break}
+
 ::: {#prp-Q_archimedean}
+## Archimedean Property of the Rational Numbers
 The rational numbers are Archimedean in the sense that for every pair of positive rational numbers $p$ and $q$, there is a positive integer $n$ for which $np>q$. 
 :::
 
-To prove this proposition, we would have to understand the construction of $\mathbb Q$ from $\mathbb Z$, a topic that would take us too far astray from the main theme of the course. Thus, we will assume the validity of Proposition \ref{prop:Q_archimedean}. 
-
-# Practice Problems
-1. Evaluate $\lim_{x \to 2} (3x + 1)$.
+To prove this proposition, we would have to understand the construction of $\mathbb Q$ from $\mathbb Z$, a topic that would take us too far astray from the main theme of the course. Thus, we will assume it is valid. 

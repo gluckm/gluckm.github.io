@@ -55,7 +55,24 @@
   color: #2b6cb0;
 }
 
+/* REMOVAL OF HORIZONTAL RULES IN WEBSITE CREATED BY SLIDE BREAKS*/
+/* 1. Hide all horizontal rules created by --- */
+main hr {
+  display: none;
+}
 
+/* 2. Remove bottom borders/underlines under section headings */
+main h1,
+main h2,
+main h3,
+.quarto-title-block .quarto-title-meta {
+  border-bottom: none !important;
+}
+
+/* 3. Empty ##  used for creating slide breaks wont leave blank vertical space or hover # links in the website*/
+section.slide-break > h2 {
+  display: none;
+}
 
 
 

@@ -73,11 +73,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-</head><body class="nav-sidebar docked nav-fixed quarto-light"><div style="display:none">
-$$
-\input{macros.tex}
-$$
-</div>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -110,9 +105,9 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../../styles.css">
+</head>
 
-
-
+<body class="nav-sidebar docked nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -216,7 +211,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="lecture01.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></div>
+    <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="lecture1-slides.html"><i class="bi bi-file-slides"></i>RevealJS</a></li><li><a href="lecture01.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -239,18 +234,21 @@ window.Quarto = {
 </header>
 
 
-<section id="overview" class="level1">
-<h1>Overview</h1>
+<section id="overview" class="level1 smaller">
+<h1 class="smaller">Overview</h1>
 <p>Loosely speaking, a field is a number system in which equations of the form <span class="math display">\[\begin{equation*}
     ax + b = 0
 \end{equation*}\]</span> can be solved for <span class="math inline">\(x\)</span> whenever <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> are members of the field and <span class="math inline">\(a\)</span> is nonzero. Notice that this is not possible in the integers <span class="math inline">\(\mathbb Z\)</span>. Indeed, the equation <span class="math display">\[\begin{equation*}
     2x - 1 = 0
-\end{equation*}\]</span> has no solution <span class="math inline">\(x\in \mathbb Z\)</span>. In particular <span class="math inline">\(\mathbb Z\)</span> is not a field. There is a standard construction of the field <span class="math inline">\(\mathbb Q\)</span> of rational numbers from <span class="math inline">\(\mathbb Z\)</span> that is a special case of the so-called “field of fractions of an integral domain”. We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.</p>
+\end{equation*}\]</span> has no solution <span class="math inline">\(x\in \mathbb Z\)</span>. In particular <span class="math inline">\(\mathbb Z\)</span> is not a field.</p>
+<div class="notes">
+<p>There is a standard construction of the field <span class="math inline">\(\mathbb Q\)</span> of rational numbers from <span class="math inline">\(\mathbb Z\)</span> that is a special case of the so-called “field of fractions of an integral domain”. We will not discuss it in MATH 352. Instead we discuss the field axioms and explore their consequences.</p>
+</div>
 </section>
-<section id="the-field-axioms-and-first-consequences" class="level1">
-<h1>The Field Axioms and First Consequences</h1>
+<section id="the-field-axioms" class="level1">
+<h1>The Field Axioms</h1>
 <div id="def-field" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Field)</strong></span> A <em>field</em> is a set <span class="math inline">\(F\)</span> equipped with two binary operations <span class="math inline">\(+: F\times F\to F\)</span> and <span class="math inline">\(\cdot: F\times F\to F\)</span> that satisfy each of the following:</p>
+<p><span class="theorem-title"><strong>Definition 1 (Field)</strong></span> A <em>field</em> is a set <span class="math inline">\(F\)</span> equipped with two binary operations <span class="math inline">\(+: F\times F\to F\)</span> and <span class="math inline">\(\cdot : F\times F\to F\)</span> that satisfy each of the following:</p>
 <p><strong>Additive Axioms</strong></p>
 <ol type="1">
 <li><span class="math inline">\(a + (b + c) = (a+ b) + c\)</span></li>
@@ -263,26 +261,46 @@ window.Quarto = {
 <li><span class="math inline">\(a(bc) = (ab)c\)</span></li>
 <li><span class="math inline">\(ab = ba\)</span></li>
 <li>There exists an element <span class="math inline">\(1\in F\setminus\{0\}\)</span> such that <span class="math inline">\(a\cdot1 = a\)</span> for all <span class="math inline">\(a\in F\)</span></li>
-<li>For each <span class="math inline">\(a\in F\setminus\{0\}\)</span> there is an element <span class="math inline">\(a^{-1}\in F\)</span> such that <span class="math inline">\(a\cdot a^{-1}\)</span>.</li>
+<li>For each <span class="math inline">\(a\in F\setminus\{0\}\)</span> there is an element <span class="math inline">\(a^{-1}\in F\)</span> such that <span class="math inline">\(a\cdot a^{-1}= 1\)</span>.</li>
 </ol>
-<p><strong>Distributive Axioms</strong></p>
+<p><strong>The Distributive Axiom</strong></p>
 <ol type="1">
 <li><span class="math inline">\(a(b + c) = ab + ac\)</span> for all <span class="math inline">\(a, b, c\in F\)</span></li>
 </ol>
 </div>
-<p>::: {#rem-no subtraction} In a field, there is no subtraction, there is only addition of the additive inverse. Similarly, there is no division, there is only multiplication by the multiplicative inverse. :::</p>
+<div id="rem-no_subtraction" class="proof remark">
+<p><span class="proof-title"><em>Remark 1</em>. </span>In a field, there is no subtraction, there is only addition of the additive inverse. Any use of the phrase <em>subtraction</em> should be interpreted as <em>addition of the additive inverse</em>. Similarly, there is no division, there is only multiplication by the multiplicative inverse; any use of the phrase <em>division</em> should be interpreted as <em>multiplication by the multiplicative inverse</em>.</p>
+</div>
+<hr>
 <div id="exm-nonfields" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1</strong></span> Neither <span class="math inline">\(\mathbb N\)</span> nor <span class="math inline">\(\mathbb Z\)</span> are fields.</p>
 </div>
+<div id="exm-rational_field" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2</strong></span> The set of rational numbers <span class="math inline">\(\mathbb Q\)</span> equipped with the usual addition and multiplication operations is a field. We will not prove this fact, but we will use it extensively throughout the course.</p>
+</div>
+<div id="exm-exotic_fields" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3</strong></span> The following are examples of fields with which we will not be concerned in this course. It is provided simply to illustrate that there are many fields other those with which we are already familiar.</p>
+<ol type="1">
+<li>The set <span class="math inline">\(\mathbb Z_5 = \{0, 1, 2, 3, 4\}\)</span> equipped with addition and multiplication operations modulo 5 is a field. More generally, for any prime number <span class="math inline">\(p\)</span>, the set <span class="math inline">\(\mathbb Z_p = \{0, 1, 2, \dots, p-1\}\)</span> equipped with addition and multiplication operations modulo <span class="math inline">\(p\)</span> is a field.</li>
+<li>An <em>algebraic number</em> is any real or complex number that is a root of a non-zero polynomial in one variable with rational coefficients. for example, <span class="math inline">\(\sqrt{2}\)</span> is an algebraic number since it is a root of the polynomial <span class="math inline">\(x^2 - 2\)</span> and <span class="math inline">\(i = \sqrt{-1}\)</span> is an algebraic number since it is a root of the polynomial <span class="math inline">\(x^2 + 1\)</span>. The set of algebraic numbers (equipped with suitable addition and multiplication operations) is a field.</li>
+<li>The set of complex numbers <span class="math inline">\(\mathbb C\)</span> (equipped with the usual addition and multiplication operations) is a field.</li>
+<li>A rational function is any function that can be expressed as the quotient of two polynomials in one variable with real coefficients. For example, the function <span class="math inline">\(f(x) = \frac{x^2 + 1}{x^3 - 2x + 1}\)</span> is a rational function. The set of rational functions <span class="math inline">\(\mathbb R(x)\)</span> (equipped with suitable addition and multiplication operations) is a field.<br>
+</li>
+</ol>
+</div>
+</section>
+<section id="first-consequences-of-the-field-axioms" class="level1">
+<h1>First Consequences of the Field Axioms</h1>
 <p>The following lemma guarantees that addition or multiplication of a number to both sides of an equality preserves the equality. It is a simple consequence of the fact that binary operations are functions (so the outputs of any two inputs that are the same must be the same).</p>
 <div id="lem-adding_preserves_equality" class="theorem lemma">
 <p><span class="theorem-title"><strong>Lemma 1</strong></span> If <span class="math inline">\(F\)</span> is a field (with binary operations <span class="math inline">\(+\)</span> and <span class="math inline">\(\cdot\)</span>) then and if <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a = b\)</span>, then for all <span class="math inline">\(c\in F\)</span> we have both <span class="math inline">\(a + c = b + c\)</span> and <span class="math inline">\(ac = bc\)</span>.</p>
 </div>
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(c\in F\)</span>. The assumption <span class="math inline">\(a = b\)</span> implies that <span class="math inline">\((a, c) = (b, c)\)</span> as elements of <span class="math inline">\(F\times F\)</span>. Since <span class="math inline">\(+:F\times F\to F\)</span> is a function, we have <span class="math display">\[\begin{equation*}
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(c\in F\)</span>. The assumption <span class="math inline">\(a = b\)</span> implies that <span class="math inline">\((a, c) = (b, c)\)</span> as elements of <span class="math inline">\(F\times F\)</span>. Since <span class="math inline">\(+:F\times F\to F\)</span> is a function, we have <span class="math display">\[
     a + c = +(a, c) = +(b, c) = b + c.
-\end{equation*}\]</span> The proof that <span class="math inline">\(ac = bc\)</span> is similar and is left as an exercise.</p>
+\]</span> The proof that <span class="math inline">\(ac = bc\)</span> is similar and is left as an exercise.</p>
 </div>
+<hr>
 <p>The following theorem gives some consequences of the field axioms.</p>
 <div id="thm-field_axiom_consequences" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (First Consequences of the Field Axioms)</strong></span> If <span class="math inline">\(F\)</span> is a field then all of the following properties hold for all <span class="math inline">\(a, b, c\in F\)</span>:</p>
@@ -325,7 +343,7 @@ window.Quarto = {
      &amp; = b\cdot 0\\
      &amp; = 0,
 \end{split}
-\end{equation*}\]</span> where the final equality holds since <span class="math inline">\(o\)</span> is multiplicatively annihilating.</li>
+\end{equation*}\]</span> where the final equality holds since <span class="math inline">\(0\)</span> is multiplicatively annihilating.</li>
 <li>The proof is left as an exercise.</li>
 <li>Starting with the equality <span class="math inline">\(ac = bc\)</span>, we multiply both sides of the equality by <span class="math inline">\(c^{-1}\)</span>, then use the associativity of multiplication, then use the definition property of the multiplicative inverse of <span class="math inline">\(c\)</span> and the fact that <span class="math inline">\(1\)</span> is multiplicatively neutral as follows: <span class="math display">\[\begin{equation*}
 \begin{split}
@@ -346,9 +364,22 @@ window.Quarto = {
 \end{equation*}\]</span></li>
 </ol>
 </div>
+<hr>
+<section id="unique-solvability-of-affine-equations" class="level2 smaller">
+<h2 class="smaller anchored" data-anchor-id="unique-solvability-of-affine-equations">Unique Solvability of Affine Equations</h2>
+<p>As discussed in the overview, a field is a number system in which equations of the form <span class="math inline">\(ax + b = 0\)</span> are uniquely solvable for <span class="math inline">\(x\)</span> whenever <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> are members of the field and <span class="math inline">\(a\)</span> is nonzero. Such equations are called <em>affine equations</em> (you may have referred to them as <em>linear equations</em> in your calculus courses).</p>
+<p>Recall that an equation is <em>uniquely solvable</em> if it has exactly one solution. The standard technique for establishing unique solvability involves two steps:</p>
+<ol type="1">
+<li>Show that the equation has a solution. This can be accomplished by guessing a solution (possibly with the assistance of some scratch work) and then verifying it via direct substitution.</li>
+<li>Show that the equation under consideration does not have more than one solution. This is typically accomplished by assuming that there are two solutions and then showing these two solutions must be equal.</li>
+</ol>
+</section>
+<section id="section" class="level2 smaller unlisted slide-break">
+<h2 class="smaller unlisted slide-break anchored" data-anchor-id="section"></h2>
 <div id="prp-field_affine_equations" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 1 (Unique Solvability of Affine Equations)</strong></span> If <span class="math inline">\(F\)</span> is a field then for every <span class="math inline">\(a, b\in F\)</span> for which <span class="math inline">\(a\neq 0\)</span>, the equation <span class="math inline">\(ax + b = 0\)</span> has exactly one solution.</p>
 </div>
+<div class="fragment">
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>Fix any <span class="math inline">\(a, b\in F\)</span> with <span class="math inline">\(a\neq 0\)</span>. By direct substitution, <span class="math inline">\(x = -a^{-1}b\)</span> is a solution to <span class="math inline">\(ax + b = 0\)</span>. To see that the solution is unique, observe that <span class="math inline">\(x, x'\in F\)</span> are both solutions then <span class="math inline">\(ax + b = ax' + b\)</span>. Therefore, <span class="math display">\[\begin{equation*}
 \begin{split}
@@ -360,41 +391,44 @@ window.Quarto = {
 \end{split}
 \end{equation*}\]</span> The zero product property (see Theorem <a href="#thm-field_axiom_consequences" class="quarto-xref">Theorem&nbsp;1</a>), together with the assumption that <span class="math inline">\(a\neq 0\)</span> implies that <span class="math inline">\(x = x'\)</span>.</p>
 </div>
-<p>In general fields are not a suitable setting for doing analysis (i.e., discussing any constructions based on limits). One of the possible deficiencies of a field is that equations typified by the equation <span class="math display">\[\begin{equation*}
-    x^2 - 2 = 0
-\end{equation*}\]</span> may not have a solution <span class="math inline">\(x\)</span> that is in the field. The following proposition verifies this fact for the field of rational numbers.</p>
-<div id="prp-sqrt2_irrational" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 2 (Irrationality of <span class="math inline">\(\sqrt 2\)</span>)</strong></span> There is no rational number <span class="math inline">\(r\)</span> for which <span class="math inline">\(r^2 = 2\)</span>.</p>
 </div>
-<div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>Proceeding by way of contradiction suppose <span class="math inline">\(r\in \mathbb Q\)</span> with <span class="math inline">\(r^2 = 2\)</span> and write <span class="math inline">\(r = \frac pq\)</span> with <span class="math inline">\(p\in \mathbb Z\)</span>, <span class="math inline">\(q\in \mathbb Z\setminus\{0\}\)</span> and <span class="math inline">\(\gcd(p, q) =1\)</span>. The equality <span class="math inline">\(r^2 = 2\)</span> implies that <span id="eq-p2_2q2"><span class="math display">\[
-    p^2 = 2q^2
-\tag{1}\]</span></span></p>
-<p>and hence that <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Since <span class="math inline">\(2\)</span> is prime and <span class="math inline">\(p^2\)</span> is divisible by <span class="math inline">\(2\)</span> we deduce that <span class="math inline">\(p\)</span> is divisible by <span class="math inline">\(2\)</span>. Therefore, there is <span class="math inline">\(k\in \mathbb Z\)</span> for which <span class="math inline">\(p = 2k\)</span>. Using this equality in <a href="#eq-p2_2q2" class="quarto-xref">Equation&nbsp;1</a> yields <span class="math inline">\(2k^2 = q^2\)</span>. Thus <span class="math inline">\(q^2\)</span> is divisible by <span class="math inline">\(2\)</span>. Again, since <span class="math inline">\(2\)</span> is prime we deduce that <span class="math inline">\(q\)</span> is divisible by <span class="math inline">\(2\)</span>. Thus we have shown that both of <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span> are divisible by <span class="math inline">\(2\)</span> and this contradicts the assumption that <span class="math inline">\(\gcd(p, q) = 1\)</span>.</p>
-</div>
+</section>
 </section>
 <section id="ordered-fields" class="level1">
 <h1>Ordered Fields</h1>
+<hr>
 <p>Many (but not all) fields of interest have, in addition to their algebraic structure, an <em>order structure</em>.</p>
+<section id="section-1" class="level2 smaller unlisted slide-break">
+<h2 class="smaller unlisted slide-break anchored" data-anchor-id="section-1"></h2>
 <div id="def-ordered_field" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2</strong></span> An <em>ordered field</em> is a field <span class="math inline">\(F\)</span> together with a relation <span class="math inline">\(\leq\)</span> for which each of the following hold:</p>
+<p><span class="theorem-title"><strong>Definition 2 (Ordered Field)</strong></span> An <em>ordered field</em> is a field <span class="math inline">\(F\)</span> together with a relation <span class="math inline">\(\leq\)</span> for which each of the following hold:</p>
 <ol type="1">
 <li>(Every two field elements can be compared) For every pair <span class="math inline">\(a, b\)</span> at least one of the relations <span class="math inline">\(a\leq b\)</span> or <span class="math inline">\(b\leq a\)</span> holds. In particular, for every <span class="math inline">\(a\in F\)</span> there holds <span class="math inline">\(a\leq a\)</span>.</li>
 <li>If <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(b\leq a\)</span> then <span class="math inline">\(a = b\)</span>.</li>
 <li>(Transitivity) If <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(b\leq c\)</span> then <span class="math inline">\(a\leq c\)</span>.</li>
 <li>(Translation preserves order relations) If <span class="math inline">\(a\leq b\)</span> then <span class="math inline">\(a + c \leq b + c\)</span>.<br>
 </li>
-<li>(Scaling by nonnegative numbers preserves order relations) If <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(0\leq c\)</span> then <span class="math inline">\(ac \leq bc\)</span>. \end{enumerate}</li>
+<li>(Scaling by nonnegative numbers preserves order relations) If <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(0\leq c\)</span> then <span class="math inline">\(ac \leq bc\)</span>.</li>
 </ol>
 </div>
+</section>
+<section id="section-2" class="level2 smaller unlisted slide-break">
+<h2 class="smaller unlisted slide-break anchored" data-anchor-id="section-2"></h2>
 <div id="rem-inequalities" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em>. </span></p>
+<p><span class="proof-title"><em>Remark 2</em>. </span></p>
 <ol type="1">
-<li>We call each of <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(a&lt;b\)</span> . In particular, we use the adjective inequality for <span class="math inline">\(a\leq b\)</span> despite the fact that <span class="math inline">\(a\leq b\)</span> does not prohibit the possibility that <span class="math inline">\(a = b\)</span>.</li>
+<li>We call each of <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(a&lt;b\)</span> <em>inequalities</em>. In particular, we use the adjective inequality for <span class="math inline">\(a\leq b\)</span> despite the fact that <span class="math inline">\(a\leq b\)</span> does not prohibit the possibility that <span class="math inline">\(a = b\)</span>.</li>
 <li>We interpret <span class="math inline">\(a\geq b\)</span> to mean <span class="math inline">\(b\leq a\)</span>.</li>
 <li>We interpret <span class="math inline">\(a&lt;b\)</span> to mean <span class="math inline">\(a\leq b\)</span> and <span class="math inline">\(a\neq b\)</span>. The inequality <span class="math inline">\(a&gt;b\)</span> is understood similarly.</li>
 </ol>
 </div>
+<hr>
+<div id="exm-rationals_ordered_field" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4</strong></span> The field of rational numbers <span class="math inline">\(\mathbb Q\)</span> equipped with the usual order relation <span class="math inline">\(\leq\)</span> is an ordered field.</p>
+</div>
+</section>
+<section id="consequences-of-the-order-axioms" class="level2 smaller">
+<h2 class="smaller anchored" data-anchor-id="consequences-of-the-order-axioms">Consequences of the Order Axioms</h2>
 <div id="thm-order_axiom_consequences" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 2</strong></span> If <span class="math inline">\(F\)</span> is an ordered field (with order relation <span class="math inline">\(\leq\)</span>) and <span class="math inline">\(a, b, c\in F\)</span> then the following hold:</p>
 <ol type="1">
@@ -426,28 +460,28 @@ window.Quarto = {
 &amp; = -a.
 \end{split}
 \end{equation*}\]</span></li>
-<li>If <span class="math inline">\(c\leq 0\)</span> then item <span class="math inline">\(\ref{item:negation_flips_inequality}\)</span> guarantees that <span class="math inline">\(-c\geq 0\)</span>. Therefore, from <span class="math inline">\(\ref{item:nonneg_scaling_preserves_order}\)</span> we have <span class="math display">\[\begin{equation*}
+<li>If <span class="math inline">\(c\leq 0\)</span> then item 1. guarantees that <span class="math inline">\(-c\geq 0\)</span>. Therefore, from item 5. of <a href="#def-ordered_field" class="quarto-xref">Definition&nbsp;2</a> we have <span class="math display">\[\begin{equation*}
 -ac = a(-c) \leq b(-c) = - bc.
-\end{equation*}\]</span> Now applying item <span class="math inline">\(\ref{item:negation_flips_inequality}\)</span> once more yields <span class="math inline">\(ac\geq bc\)</span>.</li>
-<li>Since <span class="math inline">\(b\geq 0\)</span>, upon multiplying the inequality <span class="math inline">\(0\leq a\)</span> by <span class="math inline">\(b\)</span> and using item <span class="math inline">\(\ref{item:nonneg_scaling_preserves_order}\)</span> gives <span class="math display">\[\begin{equation*}
+\end{equation*}\]</span> Now applying item 1. once more yields <span class="math inline">\(ac\geq bc\)</span>.</li>
+<li>Since <span class="math inline">\(b\geq 0\)</span>, upon multiplying the inequality <span class="math inline">\(0\leq a\)</span> by <span class="math inline">\(b\)</span> and using item 5. of <a href="#def-ordered_field" class="quarto-xref">Definition&nbsp;2</a> gives <span class="math display">\[\begin{equation*}
 0 = 0\cdot b\leq ab.
 \end{equation*}\]</span></li>
-<li>From <span class="math inline">\(\ref{item:all_comparable}\)</span> we have either <span class="math inline">\(a\geq 0\)</span> or <span class="math inline">\(a\leq 0\)</span>. we consider these cases separately. If <span class="math inline">\(a\geq0\)</span> then the inequality <span class="math inline">\(a^2\geq 0\)</span> follows immediately from item <span class="math inline">\(\ref{item:product_of_nonnegs_nonneg}\)</span>. If <span class="math inline">\(a\leq 0\)</span> then item <span class="math inline">\(\ref{item:negation_flips_inequality}\)</span> guarantees <span class="math inline">\(-a\geq 0\)</span>, so item <span class="math inline">\(\ref{item:product_of_nonnegs_nonneg}\)</span> gives <span class="math display">\[\begin{equation*}
+<li>From item 1. of <a href="#def-ordered_field" class="quarto-xref">Definition&nbsp;2</a> we have either <span class="math inline">\(a\geq 0\)</span> or <span class="math inline">\(a\leq 0\)</span>. we consider these cases separately. If <span class="math inline">\(a\geq0\)</span> then the inequality <span class="math inline">\(a^2\geq 0\)</span> follows immediately from item 3. If <span class="math inline">\(a\leq 0\)</span> then item 1. guarantees <span class="math inline">\(-a\geq 0\)</span>, so item 3. gives <span class="math display">\[
 0
 \leq (-a)(-a)
 = -(a(-a))
 = -(-a^2)
 = a^2.
-\end{equation*}\]</span></li>
-<li>From item <span class="math inline">\(\ref{item:square_nonnegative}\)</span>, and since <span class="math inline">\(1\cdot 1 = 1\)</span> we have <span class="math inline">\(0\leq 1^2 = 1\)</span>. Equality cannot hold since we assume <span class="math inline">\(1\neq 0\)</span> in a field.</li>
-<li>Proceeding by way of contradiction, suppose <span class="math inline">\(a&gt;0\)</span> and <span class="math inline">\(a^{-1}\leq 0\)</span>. Item <span class="math inline">\(\ref{item:negation_flips_inequality}\)</span> implies that <span class="math inline">\(-a^{-1}\geq 0\)</span>. Therefore, since <span class="math inline">\(a\geq 0\)</span>, by <span class="math inline">\(\ref{item:nonneg_scaling_preserves_order}\)</span> we have <span class="math display">\[\begin{equation*}
+\]</span></li>
+<li>From item 4., and since <span class="math inline">\(1\cdot 1 = 1\)</span> we have <span class="math inline">\(0\leq 1^2 = 1\)</span>. Equality cannot hold since we assume <span class="math inline">\(1\neq 0\)</span> in a field.</li>
+<li>Proceeding by way of contradiction, suppose <span class="math inline">\(a&gt;0\)</span> and <span class="math inline">\(a^{-1}\leq 0\)</span>. Item 1. implies that <span class="math inline">\(-a^{-1}\geq 0\)</span>. Therefore, since <span class="math inline">\(a\geq 0\)</span>, by item 5. of <a href="#def-ordered_field" class="quarto-xref">Definition&nbsp;2</a> we have <span class="math display">\[\begin{equation*}
 0
 = 0(-a)^{-1}
 \leq a(-a^{-1})
 = -aa^{-1}
 = 1.
-\end{equation*}\]</span> This, together with item <span class="math inline">\(\ref{item:negation_flips_inequality}\)</span>, implies that <span class="math inline">\(1\leq 0\)</span>, which contradicts item <span class="math inline">\(\ref{item:one_positive}\)</span>.</li>
-<li>We already know from item <span class="math inline">\(\ref{item:positve_has_positive_inverse}\)</span> that <span class="math inline">\(0&lt; b^{-1}\)</span> and <span class="math inline">\(0&lt; a^{-1}\)</span>. It remains to show that <span class="math inline">\(b^{-1}&lt; a^{-1}\)</span>. Since <span class="math inline">\(a\leq b\)</span> and since <span class="math inline">\(b^{-1}a^{-1}\geq 0\)</span>, order axiom <span class="math inline">\(\ref{item:nonneg_scaling_preserves_order}\)</span> guarantees that <span class="math inline">\(ab^{-1}a^{-1}\leq bb^{-1}a^{-1}\)</span>. Therefore, <span class="math display">\[\begin{equation*}
+\end{equation*}\]</span> This, together with item 1., implies that <span class="math inline">\(1\leq 0\)</span>, which contradicts item 5. of <a href="#def-ordered_field" class="quarto-xref">Definition&nbsp;2</a>.</li>
+<li>We already know from item 6. that <span class="math inline">\(0&lt; b^{-1}\)</span> and <span class="math inline">\(0&lt; a^{-1}\)</span>. It remains to show that <span class="math inline">\(b^{-1}&lt; a^{-1}\)</span>. Since <span class="math inline">\(a\leq b\)</span> and since <span class="math inline">\(b^{-1}a^{-1}\geq 0\)</span>, order axiom 5. of <a href="#def-ordered_field" class="quarto-xref">Definition&nbsp;2</a> guarantees that <span class="math inline">\(ab^{-1}a^{-1}\leq bb^{-1}a^{-1}\)</span>. Therefore, <span class="math display">\[\begin{equation*}
 b^{-1}
 = b^{-1}a^{-1}a
 = ab^{-1}a^{-1}
@@ -462,7 +496,10 @@ a
 \end{equation*}\]</span> which contradicts the assumption <span class="math inline">\(a&lt; b\)</span>.</li>
 </ol>
 </div>
-<p>In an ordered field we can use the order structure to define the absolute value function. I find it useful to think of the absolute value of a number as the distance from said number to the additive identity.</p>
+</section>
+<section id="absolute-value-and-distance-in-ordered-fields" class="level2 smaller">
+<h2 class="smaller anchored" data-anchor-id="absolute-value-and-distance-in-ordered-fields">Absolute Value and Distance in Ordered Fields</h2>
+<p>In an ordered field we can use the order structure to define the absolute value function. It is useful to think of the absolute value of a number as the distance from said number to the additive identity.</p>
 <div id="def-absolute_value" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3</strong></span> If <span class="math inline">\(F\)</span> is an ordered field and <span class="math inline">\(a\in F\)</span> then the absolute value of <span class="math inline">\(a\)</span> is denoted <span class="math inline">\(|a|\)</span> and is defined by <span class="math display">\[\begin{equation*}
     |a| = \begin{cases}
@@ -472,10 +509,13 @@ a
 \end{equation*}\]</span></p>
 </div>
 <div id="def-distacne_between" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4</strong></span> If <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> are elements of an ordered field <span class="math inline">\(F\)</span>, the is <span class="math display">\[\begin{equation*}
-    \dist(a,b) = |a - b|.
-\end{equation*}\]</span></p>
+<p><span class="theorem-title"><strong>Definition 4</strong></span> If <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> are elements of an ordered field <span class="math inline">\(F\)</span>, the <em>distance between <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span></em> is <span class="math display">\[
+    \operatorname{dist}(a,b) = |a - b|.
+\]</span></p>
 </div>
+</section>
+<section id="properties-of-absolute-value" class="level2 smaller unlisted slide-break">
+<h2 class="smaller unlisted slide-break anchored" data-anchor-id="properties-of-absolute-value">Properties of Absolute Value</h2>
 <div id="thm-abs_stuff" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 3</strong></span> Let <span class="math inline">\(F\)</span> be an ordered field and let <span class="math inline">\(a, b\in F\)</span>. The following hold:</p>
 <ol type="1">
@@ -501,30 +541,31 @@ a
 <li>Exercise.</li>
 </ol>
 </div>
+</section>
+<section id="section-3" class="level2 smaller unlisted slide-break">
+<h2 class="smaller unlisted slide-break anchored" data-anchor-id="section-3"></h2>
 <div id="cor-metric_triangle_inequality" class="theorem corollary">
 <p><span class="theorem-title"><strong>Corollary 1 (Triangle Inequality)</strong></span> For every three (not necessarily distinct) elements <span class="math inline">\(a, b\)</span> and <span class="math inline">\(c\)</span> of an ordered field <span class="math inline">\(F\)</span>, <span id="eq-metric_triangle_inequality"><span class="math display">\[
-    \dist(a,c)
-    \leq \dist(a,b)+ \dist(b, c).
-\tag{2}\]</span></span></p>
+    \operatorname{dist}(a,c)
+    \leq \operatorname{dist}(a,b)+ \operatorname{dist}(b, c).
+\tag{1}\]</span></span></p>
 </div>
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>This follows immediately from Definition <a href="#def-distacne_between" class="quarto-xref">Definition&nbsp;4</a> and Theorem <a href="#thm-abs_stuff" class="quarto-xref">Theorem&nbsp;3</a>.</p>
+<p><span class="proof-title"><em>Proof</em>. </span>This follows immediately from <a href="#def-distacne_between" class="quarto-xref">Definition&nbsp;4</a> and <a href="#thm-abs_stuff" class="quarto-xref">Theorem&nbsp;3</a>.</p>
 </div>
 <div id="rem-both_triangle_inequality" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em>. </span>Both of item <span class="math inline">\(\ref{item:triangle_inequality}\)</span> of Theorem <span class="math inline">\(\ref{theorem:abs_stuff}\)</span> and equation <span class="math inline">\(\eqref{eq:metric_triangle_inequality}\)</span> are referred to as “the triangle inequality”.</p>
+<p><span class="proof-title"><em>Remark 3</em>. </span>Both of item 3. of <a href="#thm-abs_stuff" class="quarto-xref">Theorem&nbsp;3</a> and <a href="#eq-metric_triangle_inequality" class="quarto-xref">Equation&nbsp;1</a> are referred to as <em>the triangle inequality</em>.</p>
 </div>
-<div id="prp-Q_archimedean" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 3</strong></span> The rational numbers are Archimedean in the sense that for every pair of positive rational numbers <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span>, there is a positive integer <span class="math inline">\(n\)</span> for which <span class="math inline">\(np&gt;q\)</span>.</p>
-</div>
-<p>To prove this proposition, we would have to understand the construction of <span class="math inline">\(\mathbb Q\)</span> from <span class="math inline">\(\mathbb Z\)</span>, a topic that would take us too far astray from the main theme of the course. Thus, we will assume the validity of Proposition <span class="math inline">\(\ref{prop:Q_archimedean}\)</span>.</p>
 </section>
-<section id="practice-problems" class="level1">
-<h1>Practice Problems</h1>
-<ol type="1">
-<li>Evaluate <span class="math inline">\(\lim_{x \to 2} (3x + 1)\)</span>.</li>
-</ol>
+<section id="section-4" class="level2 smaller unlisted slide-break">
+<h2 class="smaller unlisted slide-break anchored" data-anchor-id="section-4"></h2>
+<div id="prp-Q_archimedean" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 2 (Archimedean Property of the Rational Numbers)</strong></span> The rational numbers are Archimedean in the sense that for every pair of positive rational numbers <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span>, there is a positive integer <span class="math inline">\(n\)</span> for which <span class="math inline">\(np&gt;q\)</span>.</p>
+</div>
+<p>To prove this proposition, we would have to understand the construction of <span class="math inline">\(\mathbb Q\)</span> from <span class="math inline">\(\mathbb Z\)</span>, a topic that would take us too far astray from the main theme of the course. Thus, we will assume it is valid.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

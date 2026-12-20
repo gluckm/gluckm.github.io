@@ -21,7 +21,8 @@
   },
   "courses/math352-notes/lecture01.qmd": {
     "lecture01.html": "66ca3072",
-    "lecture01.tex": "b655a16d"
+    "lecture01.tex": "b655a16d",
+    "lecture1-slides.html": "63d1dacb"
   },
   "courses/math352.qmd": {
     "math352.html": "41f43faa",

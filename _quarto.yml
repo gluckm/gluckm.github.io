@@ -39,13 +39,7 @@ format:
     theme: cosmo
     toc: false
     css: styles.css
-    include-in-header:
-      - text: |
-          <div style="display:none">
-          $$
-          \input{macros.tex}
-          $$
-          </div>
+
   pdf:
     documentclass: article
     include-in-header:
