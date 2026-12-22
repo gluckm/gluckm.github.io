@@ -564,5 +564,96 @@
       "Lecture Notes",
       "Lecture 0: Review"
     ]
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#classification",
+    "href": "research/jmm2027-slides.html#classification",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Classification",
+    "text": "Classification\n\nTheorem 2 Every solution to (1) satisfying the volume lower bound \\[\n\\frac{n - \\mu}{2n - \\mu}&lt; \\frac{V}{|\\mathbb S^n|}\n\\] and the decay assumption \\(u = \\circ(|x|^2)\\) as \\(|x|\\to\\infty\\) is of the form \\[\nu(x)\n= \\log\\frac{2d}{d^2+ |x - \\bar x|^2} - \\frac 1{2\\varrho}\\log\\left(H|\\mathbb S^n|^{1 - \\frac\\mu n}\\right),\n\\] for some \\((\\bar x, d)\\in \\mathbb R^n\\times (0, \\infty)\\) for which where \\(H = H(n, \\mu)\\) is the sharp constant in the HLS inequality with exponents \\(n/\\varrho\\) and \\(2n/\\mu\\). Moreover \\[\nI_\\mu[e^{\\varrho u}]\n= H^{\\frac n{2\\varrho}}|\\mathbb S^n|^{\\frac{n - \\mu2}{2\\varrho}}e^{\\mu u/2}\n\\]"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#view-the-slide-deck",
+    "href": "research/jmm2027-slides.html#view-the-slide-deck",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "View the Slide Deck",
+    "text": "View the Slide Deck\n\nScan the QR code to view these slides on your device:\n\n\n\n    \n\n\nhttps://gluckm.github.io/research/jmm2027-slides.html"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#the-main-problem",
+    "href": "research/jmm2027-slides.html#the-main-problem",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "The main problem",
+    "text": "The main problem\nLet \\(\\mu\\in (0, n)\\) and \\(\\varrho = n - \\frac\\mu 2\\). \\[\n\\begin{cases}\n(-\\Delta)^{n/2}u = (n - 1)!I_\\mu[e^{\\varrho u}]e^{\\varrho u} & \\text{ in }\\mathbb R^n\\\\\ne^u\\in L^n(\\mathbb R^n)\n\\end{cases}\n\\tag{1}\\]\n\\[\nI_\\mu[f](x) = \\int_{\\mathbb R^n}\\frac{f(y)}{|x- y|^\\mu}\\; \\mathrm d y\n\\] Total volume analog: \\[\nV = \\int_{\\mathbb R^n}I_\\mu[e^{\\varrho u}]e^{\\varrho u}.\n\\]"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#asymptotics-as-xtoinfty",
+    "href": "research/jmm2027-slides.html#asymptotics-as-xtoinfty",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Asymptotics as \\(|x|\\to\\infty\\)",
+    "text": "Asymptotics as \\(|x|\\to\\infty\\)\n\nTheorem 1 Every solution to problem (1) satisfies \\[\nu(x) = p(x) - \\frac{2V}{|\\mathbb S^n|}\\log|x| + o(\\log|x|)\n\\] as \\(|x|\\to\\infty\\) for some polynomial \\(p\\) with \\(\\deg p\\leq n - 1\\) that is bounded above."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#compare-main-problem-to-local-counterpart",
+    "href": "research/jmm2027-slides.html#compare-main-problem-to-local-counterpart",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Compare main problem to local counterpart",
+    "text": "Compare main problem to local counterpart\nINCOMPLETE."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#motivation",
+    "href": "research/jmm2027-slides.html#motivation",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Motivation",
+    "text": "Motivation"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#mu-independence",
+    "href": "research/jmm2027-slides.html#mu-independence",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "\\(\\mu\\)-independence",
+    "text": "\\(\\mu\\)-independence\n\nCorollary 1 If \\(u\\) is a solution to (1) satisfying the volume lower bound \\[\n\\frac{n - \\mu}{2n - \\mu}&lt; \\frac{V}{|\\mathbb S^n|}\n\\] and the decay assumption \\(u = \\circ(|x|^2)\\) as \\(|x|\\to\\infty\\) then the right-hand side of the PDE is \\[\nI_\\mu[e^{\\varrho u}](x)e^{\\varrho u(x)}\n= \\left(\\frac{2d}{d^2 + |x - \\bar x|^2}\\right)^n.\n\\] Consequently \\(V = |\\mathbb S^n|\\)."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#mu-independence-spherical-solutions",
+    "href": "research/jmm2027-slides.html#mu-independence-spherical-solutions",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "\\(\\mu\\)-independence, Spherical Solutions",
+    "text": "\\(\\mu\\)-independence, Spherical Solutions\n\nCorollary 1 If \\(u\\) is a solution to (1) satisfying the volume lower bound \\[\n\\frac{n - \\mu}{2n - \\mu}&lt; \\frac{V}{|\\mathbb S^n|}\n\\] and the decay assumption \\(u = \\circ(|x|^2)\\) as \\(|x|\\to\\infty\\) then the right-hand side of the PDE is \\[\nI_\\mu[e^{\\varrho u}](x)e^{\\varrho u(x)}\n= \\left(\\frac{2d}{d^2 + |x - \\bar x|^2}\\right)^n.\n\\] Consequently \\(V = |\\mathbb S^n|\\)."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#cca",
+    "href": "research/jmm2027-slides.html#cca",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "CCA",
+    "text": "CCA\nThe notation doesn’t agree with the classification notation. Come back to fix.\n\nTheorem 3 Suppose \\(\\omega\\subset\\Omega_1\\subset\\Omega_2\\subset\\ldots\\). If \\(u_k:\\Omega_k\\to \\mathbb R\\) and \\(h_k:\\omega\\to[0, \\infty)\\) satisfy \\[\n\\begin{cases}\n-\\Delta u_k = h_k I_\\mu[e^{\\lambda u_k}\\chi_{\\Omega_k}]e^{\\lambda u_k}& \\text{ in }\\omega\\\\\n\\sup_k\\left\\{\\|h_k\\|_{L^\\infty(\\omega)} + \\|e^{u_k}\\|_{L^1(\\Omega_k)}\\right\\}\\leq C_0\n\\end{cases}\n\\] then there is a subsequence of \\((u_{k_\\ell})_{\\ell = 1}^\\infty\\subset (u_k)_{k = 1}^\\infty\\) for which one of the following alternatives holds:\n\n\\((u_{k_\\ell})_{\\ell = 1}^\\infty\\) is bounded in \\(L^\\infty_{\\mathrm{loc}}(\\omega)\\)\n\\(u_{k_\\ell}\\to-\\infty\\) locall uniformly on \\(\\omega\\)\nthere is a finite nonempty set \\(S = \\{a^1, \\ldots, a^m\\}\\subset\\omega\\) such that for all \\(i\\in \\{1, \\ldots, m\\}\\), there is a sequence \\((x^i_\\ell)_{\\ell = 1}^\\infty\\subset\\omega\\) with \\(x^i_\\ell\\to a^i\\) and \\(u_{k_\\ell}(x^i_\\ell)\\to\\infty\\). Moreover, \\(u_{k_\\ell}\\to-\\infty\\) locally uniformly on \\(\\omega\\setminus S\\) and \\[\nh_{k_\\ell}I_\\mu[e^{\\lambda u_{k_\\ell}}]e^{\\lambda u_{k_\\ell}}\\rightharpoonup \\sum_{i = 1}^m\\alpha_i\\delta_{a^i}\n\\] weak-\\(*\\) in the sense of measures on \\(\\omega\\) with \\(\\alpha_i\\geq 4\\pi\\) for all \\(i\\)."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#quantization-in-the-blowup-regime",
+    "href": "research/jmm2027-slides.html#quantization-in-the-blowup-regime",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Quantization in the Blowup Regime",
+    "text": "Quantization in the Blowup Regime\nThe notation doesn’t agree with the classification notation. Come back to fix.\n\nTheorem 4 Let \\(\\omega\\subset\\Omega\\) be bounded domains in \\(\\mathbb R^2\\). Let \\(h\\in C^0(\\overline\\omega)\\) and suppose \\((h_k)_{k = 1}^\\infty\\) are nonnegative functions for which \\(h_k\\to h\\) in \\(C^0(\\overline\\omega)\\). If \\((u_k)_{k = 1}^\\infty\\) is a sequence of solutions to \\[\n-\\Delta u_k = h_k I_\\mu[e^{\\lambda u_k}\\chi_\\Omega]e^{\\lambda u_k}\n\\quad \\text{ in }\\omega\n\\] for which \\(\\sup_k\\|e^{u_k}\\|_{L^1(\\Omega)}&lt; \\infty\\) and if blowup occurs in the CCA then for each \\(i\\in \\{1, \\ldots, m\\}\\) there is \\(N_i\\in \\mathbb N\\) for whcich \\(\\alpha_i = 8\\pi N_i\\)."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#concentrationcompactness-alternative-cca",
+    "href": "research/jmm2027-slides.html#concentrationcompactness-alternative-cca",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Concentration–Compactness Alternative (CCA)",
+    "text": "Concentration–Compactness Alternative (CCA)\n\nThe notation doesn’t agree with the classification notation. Come back to fix.\n\n\nTheorem 3 Suppose \\(\\omega\\subset\\Omega_1\\subset\\Omega_2\\subset\\ldots\\). If \\(u_k:\\Omega_k\\to \\mathbb R\\) and \\(h_k:\\omega\\to[0, \\infty)\\) satisfy \\[\n\\begin{cases}\n-\\Delta u_k = h_k I_\\mu[e^{\\lambda u_k}\\chi_{\\Omega_k}]e^{\\lambda u_k}& \\text{ in }\\omega\\\\\n\\sup_k\\left\\{\\|h_k\\|_{L^\\infty(\\omega)} + \\|e^{u_k}\\|_{L^1(\\Omega_k)}\\right\\}\\leq C_0\n\\end{cases}\n\\] then up to a subsequence \\((u_{k_\\ell})_{\\ell = 1}^\\infty\\), one of three alternatives holds:\n\nCompactness: \\((u_{k_\\ell})\\) is bounded in \\(L^\\infty_{\\mathrm{loc}}(\\omega)\\).\nVanishing: \\(u_{k_\\ell}\\to-\\infty\\) locally uniformly on \\(\\omega\\).\nBlow-up / Concentration: \\((u_{k_\\ell})\\) concentrates at a finite nonempty set \\(S = \\{a^1, \\ldots, a^m\\}\\subset\\omega\\) (details next slide)."
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#cca-blow-up-alternative-case-3",
+    "href": "research/jmm2027-slides.html#cca-blow-up-alternative-case-3",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "CCA: Blow-up Alternative (Case 3)",
+    "text": "CCA: Blow-up Alternative (Case 3)\nWhen concentration occurs at \\(S = \\{a^1, \\ldots, a^m\\} \\subset \\omega\\):\n\nBlow-up points: For each \\(i \\in \\{1, \\ldots, m\\}\\), there exists \\(x^i_\\ell \\to a^i\\) in \\(\\omega\\) such that \\[\nu_{k_\\ell}(x^i_\\ell) \\to \\infty.\n\\]\nAway from \\(S\\): \\(u_{k_\\ell} \\to -\\infty\\) locally uniformly on \\(\\omega \\setminus S\\).\nQuantization of mass: In the weak-\\(*\\) sense of measures on \\(\\omega\\), \\[\nh_{k_\\ell}I_\\mu[e^{\\lambda u_{k_\\ell}}]e^{\\lambda u_{k_\\ell}} \\rightharpoonup \\sum_{i = 1}^m \\alpha_i \\delta_{a^i} \\quad \\text{with } \\alpha_i \\geq 4\\pi \\text{ for all } i.\n\\]"
+  },
+  {
+    "objectID": "research/jmm2027-slides.html#callout-testing",
+    "href": "research/jmm2027-slides.html#callout-testing",
+    "title": "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities",
+    "section": "Callout Testing",
+    "text": "Callout Testing\n\n\n\n\n\n\nRemark on Notation\n\n\nHere \\(I_\\mu\\) denotes the Riesz potential of order \\(\\mu \\in (0, n)\\).\n\n\n\n\n\n\n\n\n\nKey Quantization Threshold\n\n\nEvery concentration point \\(a^i \\in S\\) carries mass \\(\\alpha_i \\geq 4\\pi\\)."
   }
 ]

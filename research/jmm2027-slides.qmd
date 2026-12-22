@@ -1,12 +1,159 @@
 ---
 title: "Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities"
-author: "Mathew Gluck"
-format: 
+author: 
+  - name: "Mathew Gluck"
+    affiliations:
+      - name: "School of Mathematical and Statistical Sciences"
+      - name: "Southern Illinois University Carbondale"
+date: Jan. ??, 2027
+format:
   revealjs:
-    theme: default
+    theme: [default, siu-theme.scss]
+    smaller: true
+    slide-number: true
+    progress: true
 ---
 
-## Follow Along Online
+
+
+# Background and Motivation
+
+## Callout Testing
+
+::: {.callout-note}
+## Remark on Notation
+Here $I_\mu$ denotes the Riesz potential of order $\mu \in (0, n)$.
+:::
+
+::: {.callout-important}
+## Key Quantization Threshold
+Every concentration point $a^i \in S$ carries mass $\alpha_i \geq 4\pi$.
+:::
+
+
+## The main problem 
+Let $\mu\in (0, n)$ and $\varrho = n - \frac\mu 2$. 
+$$
+\begin{cases}
+(-\Delta)^{n/2}u = (n - 1)!I_\mu[e^{\varrho u}]e^{\varrho u} & \text{ in }\mathbb R^n\\
+e^u\in L^n(\mathbb R^n)
+\end{cases}
+$$ {#eq-entire-nonlocal}
+
+$$
+I_\mu[f](x) = \int_{\mathbb R^n}\frac{f(y)}{|x- y|^\mu}\; \mathrm d y
+$$
+Total volume analog:
+$$
+V = \int_{\mathbb R^n}I_\mu[e^{\varrho u}]e^{\varrho u}. 
+$$
+
+## Compare main problem to local counterpart
+
+INCOMPLETE.
+
+# Asymptotics and Classification Results
+
+## Asymptotics as $|x|\to\infty$
+
+::: {#thm-asymptotics-at-infty}
+Every solution to problem (-@eq-entire-nonlocal) satisfies
+$$
+u(x) = p(x) - \frac{2V}{|\mathbb S^n|}\log|x| + o(\log|x|)
+$$
+as $|x|\to\infty$ for some polynomial $p$ with $\deg p\leq n - 1$ that is bounded above. 
+:::
+
+## Classification
+
+::: {#thm-classification}
+Every solution to (-@eq-entire-nonlocal) satisfying the volume lower bound
+$$
+\frac{n - \mu}{2n - \mu}< \frac{V}{|\mathbb S^n|}
+$$
+and the decay assumption $u = \circ(|x|^2)$ as $|x|\to\infty$ is of the form 
+$$
+u(x)
+= \log\frac{2d}{d^2+ |x - \bar x|^2} - \frac 1{2\varrho}\log\left(H|\mathbb S^n|^{1 - \frac\mu n}\right),
+$$
+for some $(\bar x, d)\in \mathbb R^n\times (0, \infty)$ for which where $H = H(n, \mu)$ is the sharp constant in the HLS inequality with exponents $n/\varrho$ and $2n/\mu$. Moreover 
+$$
+I_\mu[e^{\varrho u}]
+= H^{\frac n{2\varrho}}|\mathbb S^n|^{\frac{n - \mu2}{2\varrho}}e^{\mu u/2} 
+$$
+:::
+
+## $\mu$-independence, Spherical Solutions
+
+::: {#cor-mu-independence}
+If $u$ is a solution to (-@eq-entire-nonlocal) satisfying the volume lower bound
+$$
+\frac{n - \mu}{2n - \mu}< \frac{V}{|\mathbb S^n|}
+$$
+and the decay assumption $u = \circ(|x|^2)$ as $|x|\to\infty$ then the right-hand side of the PDE is 
+$$
+I_\mu[e^{\varrho u}](x)e^{\varrho u(x)}
+= \left(\frac{2d}{d^2 + |x - \bar x|^2}\right)^n. 
+$$
+Consequently $V = |\mathbb S^n|$. 
+:::
+
+# CCAs and Blowup Analysis in Two Dimensions
+
+## Concentration–Compactness Alternative (CCA)
+
+::: {.notes}
+The notation doesn't agree with the classification notation. Come back to fix.
+:::
+
+::: {#thm-CCA}
+Suppose $\omega\subset\Omega_1\subset\Omega_2\subset\ldots$. If $u_k:\Omega_k\to \mathbb R$ and $h_k:\omega\to[0, \infty)$ satisfy
+$$
+\begin{cases}
+-\Delta u_k = h_k I_\mu[e^{\lambda u_k}\chi_{\Omega_k}]e^{\lambda u_k}& \text{ in }\omega\\
+\sup_k\left\{\|h_k\|_{L^\infty(\omega)} + \|e^{u_k}\|_{L^1(\Omega_k)}\right\}\leq C_0
+\end{cases}
+$$
+then up to a subsequence $(u_{k_\ell})_{\ell = 1}^\infty$, one of three alternatives holds:
+
+1. **Compactness:** $(u_{k_\ell})$ is bounded in $L^\infty_{\mathrm{loc}}(\omega)$.
+2. **Vanishing:** $u_{k_\ell}\to-\infty$ locally uniformly on $\omega$.
+3. **Blow-up / Concentration:** $(u_{k_\ell})$ concentrates at a finite nonempty set $S = \{a^1, \ldots, a^m\}\subset\omega$ *(details next slide)*.
+:::
+
+---
+
+## CCA: Blow-up Alternative (Case 3)
+
+When concentration occurs at $S = \{a^1, \ldots, a^m\} \subset \omega$:
+
+* **Blow-up points:** For each $i \in \{1, \ldots, m\}$, there exists $x^i_\ell \to a^i$ in $\omega$ such that
+  $$
+  u_{k_\ell}(x^i_\ell) \to \infty.
+  $$
+
+* **Away from $S$:** $u_{k_\ell} \to -\infty$ locally uniformly on $\omega \setminus S$.
+
+* **Quantization of mass:** In the weak-$*$ sense of measures on $\omega$,
+  $$
+  h_{k_\ell}I_\mu[e^{\lambda u_{k_\ell}}]e^{\lambda u_{k_\ell}} \rightharpoonup \sum_{i = 1}^m \alpha_i \delta_{a^i} \quad \text{with } \alpha_i \geq 4\pi \text{ for all } i.
+  $$
+
+
+## Quantization in the Blowup Regime
+
+The notation doesn't agree with the classification notation. Come back to fix. 
+
+::: {#thm-quantization}
+Let $\omega\subset\Omega$ be bounded domains in $\mathbb R^2$. Let $h\in C^0(\overline\omega)$ and suppose $(h_k)_{k = 1}^\infty$ are nonnegative functions for which $h_k\to h$ in $C^0(\overline\omega)$. If $(u_k)_{k = 1}^\infty$ is a sequence of solutions to 
+$$
+-\Delta u_k = h_k I_\mu[e^{\lambda u_k}\chi_\Omega]e^{\lambda u_k}
+\quad \text{ in }\omega
+$$
+for which $\sup_k\|e^{u_k}\|_{L^1(\Omega)}< \infty$ and if blowup occurs in the CCA then for each $i\in \{1, \ldots, m\}$ there is $N_i\in \mathbb N$ for whcich $\alpha_i = 8\pi N_i$. 
+:::
+
+## View the Slide Deck
 
 <style>
 .reveal .quarto-title-block .title {
@@ -24,7 +171,3 @@ Scan the QR code to view these slides on your device:
 <p style="text-align: center; font-size: 0.8em;">
   `https://gluckm.github.io/research/jmm2027-slides.html`
 </p>
-
-## First Content Slide
-
-* Definition of convergence: $\forall \epsilon > 0, \exists N \in \mathbb{N}$ such that...

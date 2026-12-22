@@ -11,6 +11,7 @@
   <meta name="generator" content="quarto-1.10.18">
 
   <meta name="author" content="Mathew Gluck">
+  <meta name="dcterms.date" content="2027-01-01">
   <title>Mathew Gluck – Classification theorems, concentration compactness alternatives and blowup analysis for elliptic equations with nonlocal exponential nonlinearities</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -36,7 +37,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-3d7c088de0131649fd580565cd3b5d5c.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -141,12 +142,166 @@
 <div class="quarto-title-author-name">
 Mathew Gluck
 </div>
-</div>
+        <p class="quarto-title-affiliation">
+            School of Mathematical and Statistical Sciences
+          </p>
+        <p class="quarto-title-affiliation">
+            Southern Illinois University Carbondale
+          </p>
+    </div>
 </div>
 
+  <p class="date">2027-01-01</p>
 </section>
-<section id="follow-along-online" class="slide level2">
-<h2>Follow Along Online</h2>
+<section>
+<section id="background-and-motivation" class="title-slide slide level1 center">
+<h1>Background and Motivation</h1>
+
+</section>
+<section id="callout-testing" class="slide level2">
+<h2>Callout Testing</h2>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Remark on Notation</strong></p>
+</div>
+<div class="callout-content">
+<p>Here <span class="math inline">\(I_\mu\)</span> denotes the Riesz potential of order <span class="math inline">\(\mu \in (0, n)\)</span>.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-important callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Key Quantization Threshold</strong></p>
+</div>
+<div class="callout-content">
+<p>Every concentration point <span class="math inline">\(a^i \in S\)</span> carries mass <span class="math inline">\(\alpha_i \geq 4\pi\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="the-main-problem" class="slide level2">
+<h2>The main problem</h2>
+<p>Let <span class="math inline">\(\mu\in (0, n)\)</span> and <span class="math inline">\(\varrho = n - \frac\mu 2\)</span>. <span id="eq-entire-nonlocal"><span class="math display">\[
+\begin{cases}
+(-\Delta)^{n/2}u = (n - 1)!I_\mu[e^{\varrho u}]e^{\varrho u} &amp; \text{ in }\mathbb R^n\\
+e^u\in L^n(\mathbb R^n)
+\end{cases}
+\tag{1}\]</span></span></p>
+<p><span class="math display">\[
+I_\mu[f](x) = \int_{\mathbb R^n}\frac{f(y)}{|x- y|^\mu}\; \mathrm d y
+\]</span> Total volume analog: <span class="math display">\[
+V = \int_{\mathbb R^n}I_\mu[e^{\varrho u}]e^{\varrho u}.
+\]</span></p>
+</section>
+<section id="compare-main-problem-to-local-counterpart" class="slide level2">
+<h2>Compare main problem to local counterpart</h2>
+<p>INCOMPLETE.</p>
+</section></section>
+<section>
+<section id="asymptotics-and-classification-results" class="title-slide slide level1 center">
+<h1>Asymptotics and Classification Results</h1>
+
+</section>
+<section id="asymptotics-as-xtoinfty" class="slide level2">
+<h2>Asymptotics as <span class="math inline">\(|x|\to\infty\)</span></h2>
+<div id="thm-asymptotics-at-infty" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 1</strong></span> Every solution to problem (<a href="#/eq-entire-nonlocal" class="quarto-xref">1</a>) satisfies <span class="math display">\[
+u(x) = p(x) - \frac{2V}{|\mathbb S^n|}\log|x| + o(\log|x|)
+\]</span> as <span class="math inline">\(|x|\to\infty\)</span> for some polynomial <span class="math inline">\(p\)</span> with <span class="math inline">\(\deg p\leq n - 1\)</span> that is bounded above.</p>
+</div>
+</section>
+<section id="classification" class="slide level2">
+<h2>Classification</h2>
+<div id="thm-classification" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 2</strong></span> Every solution to (<a href="#/eq-entire-nonlocal" class="quarto-xref">1</a>) satisfying the volume lower bound <span class="math display">\[
+\frac{n - \mu}{2n - \mu}&lt; \frac{V}{|\mathbb S^n|}
+\]</span> and the decay assumption <span class="math inline">\(u = \circ(|x|^2)\)</span> as <span class="math inline">\(|x|\to\infty\)</span> is of the form <span class="math display">\[
+u(x)
+= \log\frac{2d}{d^2+ |x - \bar x|^2} - \frac 1{2\varrho}\log\left(H|\mathbb S^n|^{1 - \frac\mu n}\right),
+\]</span> for some <span class="math inline">\((\bar x, d)\in \mathbb R^n\times (0, \infty)\)</span> for which where <span class="math inline">\(H = H(n, \mu)\)</span> is the sharp constant in the HLS inequality with exponents <span class="math inline">\(n/\varrho\)</span> and <span class="math inline">\(2n/\mu\)</span>. Moreover <span class="math display">\[
+I_\mu[e^{\varrho u}]
+= H^{\frac n{2\varrho}}|\mathbb S^n|^{\frac{n - \mu2}{2\varrho}}e^{\mu u/2}
+\]</span></p>
+</div>
+</section>
+<section id="mu-independence-spherical-solutions" class="slide level2">
+<h2><span class="math inline">\(\mu\)</span>-independence, Spherical Solutions</h2>
+<div id="cor-mu-independence" class="theorem corollary">
+<p><span class="theorem-title"><strong>Corollary 1</strong></span> If <span class="math inline">\(u\)</span> is a solution to (<a href="#/eq-entire-nonlocal" class="quarto-xref">1</a>) satisfying the volume lower bound <span class="math display">\[
+\frac{n - \mu}{2n - \mu}&lt; \frac{V}{|\mathbb S^n|}
+\]</span> and the decay assumption <span class="math inline">\(u = \circ(|x|^2)\)</span> as <span class="math inline">\(|x|\to\infty\)</span> then the right-hand side of the PDE is <span class="math display">\[
+I_\mu[e^{\varrho u}](x)e^{\varrho u(x)}
+= \left(\frac{2d}{d^2 + |x - \bar x|^2}\right)^n.
+\]</span> Consequently <span class="math inline">\(V = |\mathbb S^n|\)</span>.</p>
+</div>
+</section></section>
+<section>
+<section id="ccas-and-blowup-analysis-in-two-dimensions" class="title-slide slide level1 center">
+<h1>CCAs and Blowup Analysis in Two Dimensions</h1>
+
+</section>
+<section id="concentrationcompactness-alternative-cca" class="slide level2">
+<h2>Concentration–Compactness Alternative (CCA)</h2>
+<aside class="notes">
+<p>The notation doesn’t agree with the classification notation. Come back to fix.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<div id="thm-CCA" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 3</strong></span> Suppose <span class="math inline">\(\omega\subset\Omega_1\subset\Omega_2\subset\ldots\)</span>. If <span class="math inline">\(u_k:\Omega_k\to \mathbb R\)</span> and <span class="math inline">\(h_k:\omega\to[0, \infty)\)</span> satisfy <span class="math display">\[
+\begin{cases}
+-\Delta u_k = h_k I_\mu[e^{\lambda u_k}\chi_{\Omega_k}]e^{\lambda u_k}&amp; \text{ in }\omega\\
+\sup_k\left\{\|h_k\|_{L^\infty(\omega)} + \|e^{u_k}\|_{L^1(\Omega_k)}\right\}\leq C_0
+\end{cases}
+\]</span> then up to a subsequence <span class="math inline">\((u_{k_\ell})_{\ell = 1}^\infty\)</span>, one of three alternatives holds:</p>
+<ol type="1">
+<li><strong>Compactness:</strong> <span class="math inline">\((u_{k_\ell})\)</span> is bounded in <span class="math inline">\(L^\infty_{\mathrm{loc}}(\omega)\)</span>.</li>
+<li><strong>Vanishing:</strong> <span class="math inline">\(u_{k_\ell}\to-\infty\)</span> locally uniformly on <span class="math inline">\(\omega\)</span>.</li>
+<li><strong>Blow-up / Concentration:</strong> <span class="math inline">\((u_{k_\ell})\)</span> concentrates at a finite nonempty set <span class="math inline">\(S = \{a^1, \ldots, a^m\}\subset\omega\)</span> <em>(details next slide)</em>.</li>
+</ol>
+</div>
+</section>
+<section id="cca-blow-up-alternative-case-3" class="slide level2">
+<h2>CCA: Blow-up Alternative (Case 3)</h2>
+<p>When concentration occurs at <span class="math inline">\(S = \{a^1, \ldots, a^m\} \subset \omega\)</span>:</p>
+<ul>
+<li><p><strong>Blow-up points:</strong> For each <span class="math inline">\(i \in \{1, \ldots, m\}\)</span>, there exists <span class="math inline">\(x^i_\ell \to a^i\)</span> in <span class="math inline">\(\omega\)</span> such that <span class="math display">\[
+u_{k_\ell}(x^i_\ell) \to \infty.
+\]</span></p></li>
+<li><p><strong>Away from <span class="math inline">\(S\)</span>:</strong> <span class="math inline">\(u_{k_\ell} \to -\infty\)</span> locally uniformly on <span class="math inline">\(\omega \setminus S\)</span>.</p></li>
+<li><p><strong>Quantization of mass:</strong> In the weak-<span class="math inline">\(*\)</span> sense of measures on <span class="math inline">\(\omega\)</span>, <span class="math display">\[
+h_{k_\ell}I_\mu[e^{\lambda u_{k_\ell}}]e^{\lambda u_{k_\ell}} \rightharpoonup \sum_{i = 1}^m \alpha_i \delta_{a^i} \quad \text{with } \alpha_i \geq 4\pi \text{ for all } i.
+\]</span></p></li>
+</ul>
+</section>
+<section id="quantization-in-the-blowup-regime" class="slide level2">
+<h2>Quantization in the Blowup Regime</h2>
+<p>The notation doesn’t agree with the classification notation. Come back to fix.</p>
+<div id="thm-quantization" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 4</strong></span> Let <span class="math inline">\(\omega\subset\Omega\)</span> be bounded domains in <span class="math inline">\(\mathbb R^2\)</span>. Let <span class="math inline">\(h\in C^0(\overline\omega)\)</span> and suppose <span class="math inline">\((h_k)_{k = 1}^\infty\)</span> are nonnegative functions for which <span class="math inline">\(h_k\to h\)</span> in <span class="math inline">\(C^0(\overline\omega)\)</span>. If <span class="math inline">\((u_k)_{k = 1}^\infty\)</span> is a sequence of solutions to <span class="math display">\[
+-\Delta u_k = h_k I_\mu[e^{\lambda u_k}\chi_\Omega]e^{\lambda u_k}
+\quad \text{ in }\omega
+\]</span> for which <span class="math inline">\(\sup_k\|e^{u_k}\|_{L^1(\Omega)}&lt; \infty\)</span> and if blowup occurs in the CCA then for each <span class="math inline">\(i\in \{1, \ldots, m\}\)</span> there is <span class="math inline">\(N_i\in \mathbb N\)</span> for whcich <span class="math inline">\(\alpha_i = 8\pi N_i\)</span>.</p>
+</div>
+</section>
+<section id="view-the-slide-deck" class="slide level2">
+<h2>View the Slide Deck</h2>
 <style>
 .reveal .quarto-title-block .title {
   font-size: 1.6em;
@@ -169,15 +324,9 @@ Mathew Gluck
 <p style="text-align: center; font-size: 0.8em;">
 <code>https://gluckm.github.io/research/jmm2027-slides.html</code>
 </p>
-</section>
-<section id="first-content-slide" class="slide level2">
-<h2>First Content Slide</h2>
-<ul>
-<li>Definition of convergence: <span class="math inline">\(\forall \epsilon &gt; 0, \exists N \in \mathbb{N}\)</span> such that…</li>
-</ul>
 
 
-</section>
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
@@ -214,7 +363,7 @@ Mathew Gluck
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
 'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
-'smaller': false,
+'smaller': true,
  
         // Display controls in the bottom right corner
         controls: false,
@@ -234,7 +383,7 @@ Mathew Gluck
         progress: true,
 
         // Display the page number of the current slide
-        slideNumber: false,
+        slideNumber: 'c/t',
 
         // 'all', 'print', or 'speaker'
         showSlideNumber: 'all',

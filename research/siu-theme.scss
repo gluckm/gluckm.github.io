@@ -1,0 +1,175 @@
+/*-- scss:defaults --*/
+
+// Official SIU Carbondale Brand Palette
+$siu-maroon:  #6C0633;
+$siu-black:   #171717;
+$siu-grey:    #353334;
+$siu-oyster:  #E0DDD7;
+$siu-sand:    #EDE5DA;
+$siu-ocean:   #005370;
+$siu-mustard: #D2A416;
+
+// Callout Brand Colors (automatically styles borders, headers, and icons)
+$callout-color-note:      $siu-ocean;
+$callout-color-important: $siu-maroon;
+$callout-color-tip:       #2E6B4E;
+$callout-color-warning:   $siu-mustard;
+
+$callout-border-width:    6px;
+$callout-border-scale:    0%;
+$callout-icon-scale:      0%;
+$callout-margin-top:      0.6rem;
+$callout-margin-bottom:   0.6rem;
+
+/*-- scss:rules --*/
+
+// Refine callout card appearance on slides
+.reveal .callout {
+  background-color: #FAF9F7;
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 1px 3px rgba(23, 23, 23, 0.06);
+
+  .callout-header {
+    font-weight: 700;
+    padding-top: 0.35em;
+    padding-bottom: 0.35em;
+  }
+
+  .callout-body-container {
+    padding-top: 0.35em;
+    padding-bottom: 0.35em;
+    color: $siu-black;
+  }
+}
+
+// Base Reveal.js Variables
+$body-bg: #FFFFFF;
+$body-color: $siu-black;
+$presentation-heading-color: $siu-maroon;
+$link-color: $siu-ocean;
+$link-color-hover: $siu-maroon;
+$selection-bg: $siu-maroon;
+$selection-color: #FFFFFF;
+
+// Typography & Sizing
+$presentation-font-size-root: 34px;
+$presentation-heading-font-weight: 700;
+$code-color: $siu-maroon;
+$code-block-bg: #F8F7F5;
+$code-block-border-color: $siu-oyster;
+
+/*-- scss:rules --*/
+
+.reveal .slides section#title-slide {
+  background-color: $siu-maroon;
+  color: #FFFFFF;
+  text-align: left;
+  padding: 1.2em 2em;
+
+  h1.title {
+    color: #FFFFFF;
+    font-size: 1.5em;
+    line-height: 1.15;
+    border-bottom: 4px solid $siu-oyster;
+    padding-bottom: 0.3em;
+    margin-bottom: 0.35em;
+  }
+
+  .subtitle {
+    color: $siu-sand;
+    font-size: 1.05em;
+    font-weight: 500;
+    margin-bottom: 1em;
+    text-align: left;
+  }
+
+  // Force flex container and child blocks to the left edge
+  .quarto-title-authors {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    margin-top: 0.8em;
+  }
+
+  .quarto-title-author {
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+    text-align: left;
+  }
+
+  .quarto-title-author-name,
+  .quarto-title-affiliation,
+  .author,
+  .institute,
+  .date {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    text-align: left !important;
+  }
+
+  .quarto-title-author-name,
+  .author {
+    color: #FFFFFF !important;
+    font-size: 0.9em;
+    font-weight: 600;
+    margin-bottom: 0.15em;
+  }
+
+  .quarto-title-affiliation,
+  .institute {
+    color: $siu-sand !important;
+    font-size: 0.72em;
+    line-height: 1.3;
+  }
+
+  .date {
+    color: $siu-oyster;
+    font-size: 0.75em;
+    margin-top: 0.6em;
+  }
+}
+
+
+// Section Divider Slides (# Level 1 Headings)
+.reveal .slides section.title-slide,
+.reveal .slides section[data-background-color] h1,
+.reveal .slides section > h1 {
+  color: $siu-maroon;
+  border-bottom: 3px solid $siu-maroon;
+  padding-bottom: 0.2em;
+}
+
+// Standard Slide Headings (## Level 2 Headings)
+.reveal .slides section h2 {
+  color: $siu-maroon;
+  border-bottom: 2px solid $siu-oyster;
+  padding-bottom: 0.25em;
+  margin-bottom: 0.6em;
+}
+
+// Theorem, Definition, and Proof Callout Boxes
+.reveal .theorem,
+.reveal .definition,
+.reveal .lemma,
+.reveal .proposition {
+  background-color: #FAF9F7;
+  border-left: 6px solid $siu-maroon;
+  padding: 0.6em 0.9em;
+  margin: 0.5em 0;
+  border-radius: 0 4px 4px 0;
+}
+
+// Progress Bar & Slide Number
+.reveal .progress {
+  color: $siu-maroon;
+  height: 5px;
+}
+
+.reveal .slide-number {
+  color: $siu-grey;
+  font-weight: 600;
+}
